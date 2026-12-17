@@ -90,10 +90,10 @@ Mọi trang được tải bằng `curl`, giãn cách 3 giây giữa các lần 
 
 Trong yêu cầu đầu tiên bạn dặn không sửa code. Ở tin nhắn sau, bạn yêu cầu thêm 3 mục vào web và để Tarot dựa vào đó giải bài, nên `index.html` đã được sửa như sau:
 
-- Thêm **ngày / tháng / năm sinh** (3 ô chọn), **giới tính** (Nam / Nữ), **vấn đề muốn hỏi**: 6 ô Tình duyên, Gia đình, Công việc, Học tập, Tài chính, Sức khoẻ (bạn ghi "5 ô" nhưng liệt kê 6 mục, nên làm đủ 6), và **tình trạng của bạn**: danh sách thay đổi theo vấn đề đã chọn, có thêm mục "Khác". Nút Trải Bài chỉ mở khi đã điền đủ.
+- Thêm **ngày / tháng / năm sinh** (3 ô chọn), **giới tính** (Nam / Nữ), **vấn đề muốn hỏi**: 6 ô Tình duyên, Gia đình, Công việc, Học tập, Tài chính, Sức khoẻ (bạn ghi "5 ô" nhưng liệt kê 6 mục, nên làm đủ 6), và **tâm sự về hoàn cảnh của bạn**: ô viết tự do, gợi ý mẫu thay đổi theo vấn đề đã chọn. Nút Trải Bài chỉ mở khi đã điền đủ.
 - Lời giải từng lá hiện **đúng mục theo chủ đề** lấy từ kho (gia đình, học tập, sức khỏe…), kèm lời khuyên. Riêng chủ đề tình duyên có thêm "về phía người ấy".
 - Lời kết dùng:
-  - **tình trạng** người hỏi;
+  - **hoàn cảnh** người hỏi tâm sự;
   - mức **Có/Không** của từng lá để đánh giá thuận hay nghịch;
   - **cung hoàng đạo** và **lá chủ mệnh** tính từ ngày sinh;
   - **giới tính**, để đọc lá Hoàng Gia (lá này nói về bạn hay về người ấy);

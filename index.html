@@ -301,8 +301,8 @@
         </div>
       </div>
       <div class="field">
-        <div class="flbl">Tình trạng của bạn</div>
-        <select id="status" class="wide" disabled><option value="">— Chọn vấn đề muốn hỏi trước —</option></select>
+        <label class="flbl" for="status">Tâm sự về hoàn cảnh của bạn</label>
+        <textarea id="status" rows="3" maxlength="400" placeholder="Hãy kể ngắn gọn hoàn cảnh hiện tại của bạn…"></textarea>
       </div>
     </div>
     <label for="q">✦ Câu Hỏi Của Bạn ✦</label>
@@ -775,14 +775,17 @@ function chipGroup(id,key,after){
 }
 chipGroup('gender','gender');
 chipGroup('topic','topic',()=>{
-  const T=TOPICS[prof.topic];
-  stEl.innerHTML='<option value="">— Chọn tình trạng hiện tại —</option>'+T.st.map(s=>`<option>${s}</option>`).join('')+'<option>Khác</option>';
-  stEl.disabled=false;prof.status='';
+  stEl.placeholder={tinh_duyen:'Ví dụ: Mình đang tìm hiểu một người được hai tháng nhưng chưa biết người ấy nghĩ gì…',
+    gia_dinh:'Ví dụ: Dạo này mình và bố mẹ hay bất đồng chuyện công việc, không khí trong nhà khá nặng nề…',
+    cong_viec:'Ví dụ: Mình làm ở công ty hiện tại 3 năm, thấy áp lực và đang tính chuyện đổi việc…',
+    hoc_tap:'Ví dụ: Mình sắp thi cuối kỳ, ôn bài mãi mà vẫn thấy chưa chắc…',
+    tai_chinh:'Ví dụ: Thu nhập của mình ổn nhưng chi tiêu nhiều, đang muốn tiết kiệm để mua nhà…',
+    suc_khoe:'Ví dụ: Mấy tháng nay mình hay mệt, ngủ không sâu, muốn thay đổi nếp sinh hoạt…'}[prof.topic];
   qEl.placeholder={tinh_duyen:'Ví dụ: Chuyện tình cảm của tôi trong ba tháng tới sẽ ra sao?',gia_dinh:'Ví dụ: Làm sao để không khí trong nhà êm ấm hơn?',
     cong_viec:'Ví dụ: Tôi có nên đổi việc trong năm nay không?',hoc_tap:'Ví dụ: Kỳ thi sắp tới của tôi sẽ thế nào?',
     tai_chinh:'Ví dụ: Tình hình tiền bạc của tôi vài tháng tới ra sao?',suc_khoe:'Ví dụ: Tôi nên chăm sóc năng lượng của mình thế nào?'}[prof.topic];
 });
-stEl.addEventListener('change',()=>{prof.status=stEl.value;checkQ()});
+stEl.addEventListener('input',()=>{prof.status=stEl.value.trim().length>=MIN_Q?stEl.value.trim():'';checkQ()});
 
 /* Lá bài chủ mệnh (birth card): cộng ngày + tháng + năm, rồi cộng các chữ số tới khi ≤ 22 (22 = Kẻ Khờ) */
 function birthCard(){
@@ -812,7 +815,7 @@ function checkQ(){
   if(!(prof.d&&prof.m&&prof.y))miss.push('ngày sinh');
   if(!prof.gender)miss.push('giới tính');
   if(!prof.topic)miss.push('vấn đề muốn hỏi');
-  else if(!prof.status)miss.push('tình trạng');
+  if(!prof.status)miss.push('tâm sự về hoàn cảnh');
   askMsg.textContent= ok ? '✦ Các vì sao đã lắng nghe bạn – hãy trải bài ✦'
     : miss.length ? 'Hãy chọn thêm: '+miss.join(', ')
     : (n===0 ? 'Hãy nhập câu hỏi để mở khoá bộ bài' : 'Hãy viết câu hỏi rõ ràng hơn một chút…');
@@ -922,7 +925,7 @@ function topicText(c,rev){
 }
 function profileLine(){
   const z=zodiac(),bc=DECK[birthCard()];
-  return `${prof.gender==='nam'?'Nam':'Nữ'} · sinh ngày ${prof.d}/${prof.m}/${prof.y} · cung <b>${z.name}</b> (nguyên tố ${z.el}) · lá chủ mệnh <b>${bc.vi}</b><br>Tình trạng: <b>${esc(prof.status)}</b>`;
+  return `${prof.gender==='nam'?'Nam':'Nữ'} · sinh ngày ${prof.d}/${prof.m}/${prof.y} · cung <b>${z.name}</b> (nguyên tố ${z.el}) · lá chủ mệnh <b>${bc.vi}</b><br>Tâm sự: <i>« ${esc(prof.status)} »</i>`;
 }
 /* Lá Hoàng Gia: Vua & Hiệp Sĩ mang năng lượng dương, Hoàng Hậu & Tiểu Đồng mang năng lượng âm */
 function courtNote(c){
@@ -1006,7 +1009,7 @@ function summary(){
 
 /* Lời nhắn theo tình trạng: dựa vào số lá xuôi và lá ở vị trí Tương Lai */
 function statusLine(){
-  const s=prof.status,T=TOPICS[prof.topic].t.toLowerCase();
+  const T=TOPICS[prof.topic].t.toLowerCase();
   /* Điểm thuận/nghịch: lá "Có" xuôi +1, "Không" xuôi −1, "Tùy điều kiện" 0; lá ngược thường là trì hoãn nên −0.5 (bảng Có/Không 78 lá) */
   const yn=p=>{const k=KB[p.card.en];const v=k?{'Có':1,'Không':-1}[k.co_khong]||0:(p.rev?-1:1);return p.rev?Math.min(v,0)-.5:v};
   const score=picks.reduce((a,p,i)=>a+yn(p)*(i===2?1.5:1),0);
@@ -1015,7 +1018,7 @@ function statusLine(){
     'thuận':`năng lượng của trải bài đang mở ra theo hướng tích cực. Hãy chủ động nắm lấy cơ hội trong chuyện ${T}.`,
     'giữa':`năng lượng của trải bài đan xen thuận và nghịch: có cơ hội nhưng cũng có điều cần điều chỉnh. Hãy đi chậm và quan sát kỹ.`,
     'nghịch':`trải bài cho thấy nhiều trở lực. Đây chưa phải lúc vội vàng – hãy chăm sóc bản thân và gỡ từng nút thắt trong chuyện ${T}.`}[tone];
-  return `Với tình trạng hiện tại – <b>${esc(s.toLowerCase())}</b> – ${msg}`+(prof.topic==='suc_khoe'?' <i>(Tarot chỉ nói về năng lượng và thói quen, không thay thế lời khuyên của bác sĩ.)</i>':'');
+  return `Với hoàn cảnh bạn đã tâm sự, ${msg}`+(prof.topic==='suc_khoe'?' <i>(Tarot chỉ nói về năng lượng và thói quen, không thay thế lời khuyên của bác sĩ.)</i>':'');
 }
 
 function showReading(){
