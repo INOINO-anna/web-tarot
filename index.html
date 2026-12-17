@@ -968,89 +968,74 @@ function cardBlock(p,pos){
 }
 
 function summary(){
-  const names=picks.map(p=>`<b>${p.card.en}${p.rev?' (ngược)':''}</b>`),out=[];
-  const T=TOPICS[prof.topic];
-  out.push(`Với câu hỏi về <b>${T.t.toLowerCase()}</b> <i>« ${esc(question)} »</i>, câu chuyện của bạn đi từ ${names[0]} trong quá khứ, qua ${names[1]} ở hiện tại, và đang hướng tới ${names[2]} trong tương lai.`);
-  out.push(statusLine());
-  const z=zodiac(),bcN=birthCard(),bc=DECK[bcN];
-  const same=picks.filter(p=>!p.card.major&&SUIT_EL[p.card.suit.key]===z.el).length;
-  if(picks.some(p=>p.card===bc)) out.push(`Lá chủ mệnh của bạn – <b>${bc.vi}</b> – xuất hiện trong trải bài: đây là thông điệp đặc biệt gắn với chính con người bạn, hãy đọc nó thật kỹ.`);
-  else if(picks.some(p=>p.card===DECK[z.card])) out.push(`Lá <b>${DECK[z.card].vi}</b> – lá bài của cung ${z.name} – xuất hiện: năng lượng bẩm sinh của bạn đang được gọi tên.`);
-  if(same>=1) out.push(`Bạn thuộc cung <b>${z.name}</b> (nguyên tố ${z.el}); ${same>1?'nhiều lá':'một lá'} trong trải bài cùng nguyên tố với bạn – đây là thế mạnh tự nhiên, bạn sẽ dễ thuận theo dòng chảy này.`);
-  const majors=picks.filter(p=>p.card.major).length;
-  if(majors===0) out.push('Không có lá Ẩn Chính nào xuất hiện – mọi việc nằm trong tầm tay bạn, được định đoạt bởi chính những lựa chọn hằng ngày.');
-  else if(majors===1){const i=picks.findIndex(p=>p.card.major);out.push(`Một lá Ẩn Chính xuất hiện ở vị trí <b>${POS3[i].t}</b> – đó là bài học lớn của linh hồn mà bạn cần lưu tâm nhất.`)}
-  else out.push('Nhiều lá Ẩn Chính cùng xuất hiện – đây là giai đoạn mang tính định mệnh, những lực lượng lớn của vũ trụ đang dẫn dắt cuộc đời bạn.');
-  const cnt={};picks.forEach(p=>{if(!p.card.major)cnt[p.card.suit.key]=(cnt[p.card.suit.key]||0)+1});
-  const SUIT_MSG={wands:'Nguyên tố <b>Lửa</b> (Wands) chiếm ưu thế: đam mê, hành động và ý chí là chìa khoá lúc này.',
-    cups:'Nguyên tố <b>Nước</b> (Cups) chiếm ưu thế: cảm xúc và các mối quan hệ đang là trung tâm câu chuyện.',
-    swords:'Nguyên tố <b>Khí</b> (Swords) chiếm ưu thế: suy nghĩ, lựa chọn và những sự thật cần đối diện.',
-    pentacles:'Nguyên tố <b>Đất</b> (Pentacles) chiếm ưu thế: công việc, tiền bạc và nền tảng vật chất được nhấn mạnh.'};
-  for(const k in cnt) if(cnt[k]>=2) out.push(SUIT_MSG[k]);
-  /* Các cặp lá kết hợp đã học (kho dữ liệu) */
-  const seen=new Set();
-  picks.forEach(p=>(KB[p.card.en]?.ket_hop||[]).forEach(kh=>{
-    const other=kh.la.find(n=>n!==p.card.en);
-    if(picks.some(q=>q.card.en===other)&&!seen.has(kh.la.join('+'))){seen.add(kh.la.join('+'));
-      out.push(`Cặp <b>${kh.la.map(n=>KB[n]?.vi||n).join(' + ')}</b> cùng xuất hiện: ${kh.y}`)}
-  }));
-  /* Gợi ý thời gian theo bộ của lá Tương Lai (Biddy Tarot) */
-  const f=picks[2].card;
-  if(!f.major){const TM={wands:['ngày','mùa xuân'],swords:['tuần','mùa thu'],cups:['tháng','mùa hè'],pentacles:['năm','mùa đông']}[f.suit.key];
-    const n=['ACE','II','III','IV','V','VI','VII','VIII','IX','X'].indexOf(f.top)+1;
-    out.push(`Về thời điểm: lá Tương Lai thuộc bộ ${f.suit.vi}, gợi ý mốc ${n?`khoảng ${n} ${TM[0]}`:`tính theo ${TM[0]} (lá Hoàng Gia – còn tuỳ vào một người khác)`} hoặc rộng hơn là ${TM[1]}${picks[2].rev?'; lá ngược cho thấy việc có thể đến chậm hơn cho tới khi bạn thay đổi điều gì đó':''}.`)}
-  const revs=picks.filter(p=>p.rev).length;
-  if(revs===0) out.push('Cả ba lá đều xuôi – năng lượng đang chảy thông suốt, hãy tự tin tiến bước.');
-  else if(revs===1){const i=picks.findIndex(p=>p.rev);out.push(`Lá ngược ở vị trí <b>${POS3[i].t}</b> chỉ ra nơi năng lượng đang bị tắc nghẽn – hãy dành cho nó sự chú ý đặc biệt.`)}
-  else out.push('Nhiều lá ngược cho thấy năng lượng đang bị kìm hãm hoặc hướng vào bên trong; hãy chậm lại, tự vấn và chữa lành trước khi bứt phá.');
-  out.push(picks[2].rev
-    ? 'Tương lai chưa bao giờ được định sẵn – lá ngược ở vị trí này là lời cảnh báo để bạn kịp điều chỉnh hướng đi ngay từ hôm nay.'
-    : `Hãy giữ vững hướng đi; tương lai đang mở ra theo năng lượng của ${names[2]}. Hãy tin rằng các vì sao đang soi đường cho bạn.`);
   return `<div class="divider"><span>✦ ☉ ✦</span></div>
-    <section class="summary"><h2>Lời Kết Của Các Vì Sao</h2>${synthesis()}${out.map(s=>`<p>${s}</p>`).join('')}</section>`;
+    <section class="summary"><h2>Lời Kết Của Các Vì Sao</h2><p>${finalMessage()}</p></section>`;
 }
 
-/* Điểm thuận/nghịch: lá "Có" xuôi +1, "Không" xuôi −1, "Tùy điều kiện" 0; lá ngược thường là trì hoãn nên −0.5 (bảng Có/Không 78 lá) */
 function ynOf(p){const k=KB[p.card.en];const v=k?{'Có':1,'Không':-1}[k.co_khong]||0:(p.rev?-1:1);return p.rev?Math.min(v,0)-.5:v}
 function toneOf(){const sc=picks.reduce((a,p,i)=>a+ynOf(p)*(i===2?1.5:1),0);return sc>=1.5?'thuận':sc<=-1.5?'nghịch':'giữa'}
-/* Gộp 3 lá thành MỘT ý nghĩa chung: mạch chuyện Quá Khứ → Hiện Tại → Tương Lai + điểm mấu chốt + lời khuyên chung */
-function synthesis(){
-  const T=TOPICS[prof.topic].t.toLowerCase();
-  const kw=p=>{const k=kbOf(p.card,p.rev);const t=k?k.tu_khoa:(p.rev?p.card.rv:p.card.up).k;return String(t).split(/[,;·]/).map(x=>x.trim()).filter(Boolean).slice(0,2).join(', ')};
-  const first=t=>String(t||'').split(/(?<=[.!?])\s/)[0];
-  const [a,b,c]=picks.map(kw),[y0,,y2]=picks.map(ynOf);
-  const pos=v=>v>0,neg=v=>v<0;
-  let arc;
-  if(y2>y0+.5) arc=`từ chỗ <i>${a}</i> trong quá khứ, bạn đang đi qua <i>${b}</i>, và câu chuyện có xu hướng <b>chuyển biến tốt lên</b> thành <i>${c}</i>.`;
-  else if(y2<y0-.5) arc=`từ <i>${a}</i>, qua <i>${b}</i>, mọi việc đang <b>có nguy cơ trượt về</b> <i>${c}</i> nếu bạn giữ nguyên cách làm hiện tại.`;
-  else if(pos(y0)&&pos(y2)) arc=`một dòng năng lượng <b>thuận nối dài</b>: <i>${a}</i> làm nền, <i>${b}</i> là đà hiện tại, dẫn tới <i>${c}</i>.`;
-  else if(neg(y0)&&neg(y2)) arc=`bạn đã và đang đi qua một <b>giai đoạn nhiều thử thách</b> (<i>${a}</i>, rồi <i>${b}</i>); <i>${c}</i> phía trước là lời nhắc phải thay đổi để thoát khỏi vòng lặp.`;
-  else arc=`câu chuyện đi từ <i>${a}</i>, qua <i>${b}</i>, tới <i>${c}</i> – <b>chưa ngã ngũ</b>, kết quả phụ thuộc nhiều vào lựa chọn của bạn từ bây giờ.`;
-  const pk=kbOf(picks[1].card,picks[1].rev),fk=kbOf(picks[2].card,picks[2].rev);
-  const key=pk?first(pk.y_nghia):first((picks[1].rev?picks[1].card.rv:picks[1].card.up).m);
-  const adv=fk&&fk.loi_khuyen?fk.loi_khuyen:'';
-  const verdict={'thuận':`Tóm lại: chuyện ${T} của bạn đang <b>thuận</b> – hãy chủ động nắm lấy.`,
-    'giữa':`Tóm lại: chuyện ${T} của bạn <b>còn lưng chừng</b> – thận trọng từng bước sẽ nghiêng cán cân về phía bạn.`,
-    'nghịch':`Tóm lại: chuyện ${T} của bạn đang <b>gặp trở lực</b> – lúc này nên chậm lại, sửa mình trước khi tiến.`}[toneOf()];
-  return `<div class="core"><div class="core-t">Ý nghĩa chung của 3 lá</div>
-    <p>Ghép ba lá lại, chuyện ${T} của bạn là ${arc}</p>
-    <p>Điểm mấu chốt nằm ở hiện tại – <b>${picks[1].card.vi||picks[1].card.en}</b>: ${esc(key)}</p>
-    ${adv?`<p>Lời khuyên chung: ${esc(adv)}</p>`:''}
-    <p class="verdict">${verdict}</p></div>`;
+
+/* Lời kết: MỘT đoạn 5 câu nối 3 lá thành một câu chuyện, gắn với câu hỏi, chủ đề, ngày sinh và lời tâm sự.
+   Lá 1 = điều đã đặt nền / còn níu chân, lá 2 = điều cần nhìn lại / buông, lá 3 = kết quả nếu đi tiếp. */
+const FINAL_ACT={
+  tinh_duyen:['chủ động bày tỏ lòng mình một cách chân thành, đừng để cơ hội trôi qua trong im lặng','giữ lòng rộng mở nhưng hãy nhìn vào hành động hơn là lời nói, rồi mới quyết định bước tiếp','chăm sóc chính mình trước, chưa vội níu kéo hay hứa hẹn điều gì'],
+  gia_dinh:['chủ động một bữa cơm, một lời hỏi han để kéo mọi người lại gần nhau','nói chuyện thẳng thắn mà nhẹ nhàng với người thân, lắng nghe trước khi giải thích','lùi lại một bước cho mọi thứ lắng xuống, tránh tranh cãi khi lòng còn nóng'],
+  cong_viec:['mạnh dạn nhận việc mới hoặc đưa ra ý tưởng của mình','lập kế hoạch rõ ràng và chuẩn bị sẵn đường lui trước mọi thay đổi lớn','giữ vững chỗ đứng hiện tại, bồi thêm kỹ năng và chờ thời điểm chín muồi'],
+  hoc_tap:['giữ nhịp học đều đặn và tin vào sức mình','dồn sức vào phần còn yếu, chia nhỏ mục tiêu cho từng ngày','lập lại lịch ôn, ngủ đủ giấc và đừng ngại nhờ thầy cô, bạn bè giúp sức'],
+  tai_chinh:['đặt tiền vào mục tiêu đã tính kỹ và tiếp tục tích luỹ đều tay','ghi chép chi tiêu, cắt bớt khoản chưa cần và giữ một quỹ dự phòng','tạm gác mọi khoản đầu tư hay vay mượn mạo hiểm, giữ chặt những gì thiết yếu'],
+  suc_khoe:['giữ nếp sống đang tốt và thêm một chút vận động mỗi ngày','chỉnh lại giờ ngủ, bớt màn hình buổi tối và lắng nghe cơ thể nhiều hơn','thật sự nghỉ ngơi và giảm tải mọi áp lực']
+};
+const SIT_LABEL=['chuyện cũ chưa nguôi','người bạn đang để tâm','những va chạm gần đây','ý định đổi việc','hành trình tìm việc','những áp lực đang mang','việc làm ăn của mình','kỳ thi trước mặt','nỗi lo tiền bạc','kế hoạch tài chính','những người thân trong nhà','sự mệt mỏi bạn đang chịu'];
+function finalMessage(){
+  const T=TOPICS[prof.topic].t.toLowerCase(),tone=toneOf(),ti={'thuận':0,'giữa':1,'nghịch':2}[tone];
+  const z=zodiac(),bc=DECK[birthCard()];
+  const nm=p=>`<b>${p.card.vi||p.card.en}</b>`;
+  const kw=p=>{const k=kbOf(p.card,p.rev);const t=k?k.tu_khoa:(p.rev?p.card.rv:p.card.up).k;
+    let w=String(t).split(/[,;·]/).map(x=>x.trim().toLowerCase()).filter(Boolean);
+    /* ngoài chủ đề tình duyên, bỏ bớt từ khoá thuần tình ái để lời kết bám đúng chủ đề người hỏi chọn */
+    if(prof.topic!=='tinh_duyen'){const f=w.filter(x=>!/tình yêu|tỏ tình|lãng mạn|người yêu|hôn nhân|cưới|cầu hôn|quyến rũ|tình cảm|ngoại tình|người thứ ba/.test(x));if(f.length)w=f}
+    return w.slice(0,2).join(' và ')};
+  const [P,N,F]=picks,[a,b,c]=picks.map(kw);
+  /* sắc thái của từ khoá đang hiện: lá xuôi theo bảng Có/Không; lá ngược của lá "Có" là trở ngại,
+     lá ngược của lá "Không" thường là hồi phục nên coi là trung tính */
+  const val=p=>{const v={'Có':1,'Không':-1}[KB[p.card.en]?.co_khong]||0;return p.rev?(v>0?-1:0):v};
+  const [vP,vN,vF]=picks.map(val);
+  /* lời tâm sự */
+  const st=(prof.status||'').toLowerCase();
+  const si=SITUATIONS.findIndex(r=>new RegExp('(?<![\\p{L}])(?:'+r[0].source+')(?![\\p{L}])','u').test(st));
+  const sit=si>=0?`, lòng còn vương ${SIT_LABEL[si]}`:(st?', mang theo những điều bạn vừa tâm sự':'');
+  /* sợi dây chung */
+  const cnt={};picks.forEach(p=>{if(!p.card.major)cnt[p.card.suit.key]=(cnt[p.card.suit.key]||0)+1});
+  const dom=Object.keys(cnt).find(k=>cnt[k]>=2);
+  const majors=picks.filter(p=>p.card.major).length;
+  const thread=picks.some(p=>p.card===bc)?`một câu chuyện có chính lá chủ mệnh ${nm({card:bc})} của bạn hiện diện`
+    :majors>=2?'những bài học lớn của số phận nối tiếp nhau'
+    :dom?{wands:'một ngọn lửa ý chí cháy xuyên suốt',cups:'một dòng nước cảm xúc chảy xuyên suốt',swords:'một làn gió của suy tư thổi xuyên suốt',pentacles:'một mạch đất bền bỉ chạy xuyên suốt'}[dom]
+    :'một câu chuyện liền mạch';
+  /* câu hỏi Có/Không? */
+  const yn=/có nên|nên hay không|có .+ không|được không|liệu/i.test(question);
+  const ans=yn?[' – câu trả lời của các vì sao nghiêng về phía «có».',' – câu trả lời là «có thể», nếu bạn đủ kiên nhẫn đi từng bước.',' – nên lúc này câu trả lời là «chưa», nhưng «chưa» không có nghĩa là «không bao giờ».'][ti]
+    :[`, và chuyện ${T} của bạn đang dần sáng lên.`,`, và kết cục chuyện ${T} vẫn nằm trong tay bạn.`,(vF>=0?` – dù chuyện ${T} vẫn cần thêm thời gian để lắng lại.`:`, nên chuyện ${T} cần thêm thời gian để lắng lại.`)][ti];
+  /* thời điểm theo bộ của lá thứ ba */
+  const f=F.card;let when='từ hôm nay';
+  if(!f.major){const u={wands:'ngày',swords:'tuần',cups:'tháng',pentacles:'năm'}[f.suit.key];
+    const n=['ACE','II','III','IV','V','VI','VII','VIII','IX','X'].indexOf(f.top)+1;when=u==='năm'?'trên chặng đường dài sắp tới':n?`trong khoảng ${n} ${u} tới`:`trong vài ${u} tới`}
+  const out=[
+    `Bạn – người con cung ${z.name} mang lá chủ mệnh ${nm({card:bc})} – đã hỏi các vì sao về ${T}: <i>«&nbsp;${esc(question)}&nbsp;»</i>${sit}.`,
+    `Ba lá bài trả lời bằng ${thread}: `+[`những ngày đã qua để lại trong bạn ${a} – lá ${nm(P)} là nền móng bạn đang đứng.`,
+      `những ngày đã qua in lại dấu vết của ${a} – lá ${nm(P)}${P.rev?' ngược':''} là khởi điểm của chặng này.`,
+      `nơi quá khứ, ${a} của lá ${nm(P)}${P.rev?' ngược':''} vẫn còn níu nhẹ bước chân bạn.`][1-vP],
+    [`Ngay lúc này, ${nm(N)} mời bạn đón lấy ${b} – đó chính là cánh cửa đang khẽ mở trước mặt.`,
+     `Ngay lúc này, ${nm(N)}${N.rev?' ngược':''} lặng lẽ nhắc bạn nhìn lại thật kỹ ${b}, bởi mấu chốt của mọi chuyện nằm ở đó.`,
+     `Ngay lúc này, ${nm(N)}${N.rev?' ngược':''} thì thầm rằng điều cần buông xuống là ${b}, để lòng nhẹ đi mà bước tiếp.`][1-vN],
+    [`Nếu đi trọn chặng đường ấy, ${nm(F)} hé mở ${c} ở phía trước`,
+     `Nếu bước tiếp với tâm thế ấy, ${nm(F)}${F.rev?' ngược':''} cho thấy phía trước là ${c}`,
+     `Nếu vẫn giữ nguyên lối cũ, ${nm(F)}${F.rev?' ngược':''} báo trước ${c}, nhưng tương lai chưa bao giờ khép lại`][1-vF]+ans,
+    `Vì vậy, ${when}, hãy ${FINAL_ACT[prof.topic][ti]}${prof.topic==='suc_khoe'?', và nếu mệt mỏi kéo dài hãy gặp bác sĩ để yên tâm':''}.`
+  ];
+  return out.join(' ');
 }
 
-/* Lời nhắn theo tình trạng: dựa vào số lá xuôi và lá ở vị trí Tương Lai */
-function statusLine(){
-  const T=TOPICS[prof.topic].t.toLowerCase();
-  /* Điểm thuận/nghịch: lá "Có" xuôi +1, "Không" xuôi −1, "Tùy điều kiện" 0; lá ngược thường là trì hoãn nên −0.5 (bảng Có/Không 78 lá) */
-  const tone=toneOf();
-  const msg={
-    'thuận':`năng lượng của trải bài đang mở ra theo hướng tích cực. Hãy chủ động nắm lấy cơ hội trong chuyện ${T}.`,
-    'giữa':`năng lượng của trải bài đan xen thuận và nghịch: có cơ hội nhưng cũng có điều cần điều chỉnh. Hãy đi chậm và quan sát kỹ.`,
-    'nghịch':`trải bài cho thấy nhiều trở lực. Đây chưa phải lúc vội vàng – hãy chăm sóc bản thân và gỡ từng nút thắt trong chuyện ${T}.`}[tone];
-  const sit=situationNote(tone);
-  return `Với hoàn cảnh bạn đã tâm sự, ${msg}`+(sit?' '+sit:'')+(prof.topic==='suc_khoe'?' <i>(Tarot chỉ nói về năng lượng và thói quen, không thay thế lời khuyên của bác sĩ.)</i>':'');
-}
 
 /* Đọc lời tâm sự: tìm từ khoá về hoàn cảnh để nói thêm một câu sát với người hỏi.
    Mỗi mục: [mẫu tìm, lời khi bài thuận, lời khi bài giữa, lời khi bài nghịch] */
@@ -1068,12 +1053,6 @@ const SITUATIONS=[
   [/bố|mẹ|ba|má|anh chị|em trai|em gái|con cái|mẹ chồng|bố chồng|nhà chồng|nhà vợ/,'Không khí gia đình có thể ấm lại nếu bạn chủ động một lời hỏi han.','Mỗi người một suy nghĩ; hãy nói chuyện nhẹ nhàng và chấp nhận khác biệt.','Tạm giữ khoảng cách để mọi người bình tâm, rồi hãy nói chuyện lại.'],
   [/mệt|mất ngủ|khó ngủ|ngủ không|uể oải|kiệt sức|lo âu|buồn/,'Năng lượng đang hồi phục; duy trì giấc ngủ và vận động nhẹ mỗi ngày.','Cơ thể đang nhắc bạn chậm lại; điều chỉnh giờ ngủ và bớt màn hình buổi tối.','Đây là tín hiệu cần nghỉ ngơi thật sự; nếu kéo dài, hãy đi khám để yên tâm.']
 ];
-function situationNote(tone){
-  const t=(prof.status||'').toLowerCase(),i={'thuận':1,'giữa':2,'nghịch':3}[tone];
-  /* chỉ khớp nguyên từ (tránh 'thi' khớp nhầm trong 'thích', 'ôn' trong 'không') */
-  const hits=SITUATIONS.filter(r=>new RegExp('(?<![\\p{L}])(?:'+r[0].source+')(?![\\p{L}])','u').test(t)).slice(0,2);
-  return hits.map(r=>r[i]).join(' ');
-}
 
 function showReading(){
   readingEl.innerHTML=`<div class="seal">☿</div>
