@@ -1018,7 +1018,31 @@ function statusLine(){
     'thuận':`năng lượng của trải bài đang mở ra theo hướng tích cực. Hãy chủ động nắm lấy cơ hội trong chuyện ${T}.`,
     'giữa':`năng lượng của trải bài đan xen thuận và nghịch: có cơ hội nhưng cũng có điều cần điều chỉnh. Hãy đi chậm và quan sát kỹ.`,
     'nghịch':`trải bài cho thấy nhiều trở lực. Đây chưa phải lúc vội vàng – hãy chăm sóc bản thân và gỡ từng nút thắt trong chuyện ${T}.`}[tone];
-  return `Với hoàn cảnh bạn đã tâm sự, ${msg}`+(prof.topic==='suc_khoe'?' <i>(Tarot chỉ nói về năng lượng và thói quen, không thay thế lời khuyên của bác sĩ.)</i>':'');
+  const sit=situationNote(tone);
+  return `Với hoàn cảnh bạn đã tâm sự, ${msg}`+(sit?' '+sit:'')+(prof.topic==='suc_khoe'?' <i>(Tarot chỉ nói về năng lượng và thói quen, không thay thế lời khuyên của bác sĩ.)</i>':'');
+}
+
+/* Đọc lời tâm sự: tìm từ khoá về hoàn cảnh để nói thêm một câu sát với người hỏi.
+   Mỗi mục: [mẫu tìm, lời khi bài thuận, lời khi bài giữa, lời khi bài nghịch] */
+const SITUATIONS=[
+  [/chia tay|đổ vỡ|ly hôn|li hôn|bỏ nhau|người cũ|ex/,'Chuyện đã qua đang khép lại để nhường chỗ cho điều mới; bạn có thể mở lòng trở lại.','Vết thương cũ cần thêm thời gian; đừng vội quay lại hay vội bắt đầu khi lòng chưa yên.','Bài khuyên bạn buông dần chuyện cũ và chăm sóc chính mình trước khi nghĩ tới ai khác.'],
+  [/crush|thầm thương|tìm hiểu|thích (một|1) người|tỏ tình|chưa biết người ấy/,'Tín hiệu khá sáng: một bước chủ động, chân thành từ bạn có thể được đón nhận.','Mọi thứ còn mập mờ; hãy quan sát thêm hành động của người ấy thay vì chỉ đoán.','Lúc này chưa thuận để tỏ bày; giữ khoảng cách vừa phải sẽ bảo vệ cảm xúc của bạn.'],
+  [/cãi|mâu thuẫn|bất đồng|ghen|lạnh nhạt|xa cách|người thứ ba|ngoại tình/,'Mâu thuẫn có thể gỡ được nếu hai bên chịu nói thẳng và lắng nghe.','Cần một cuộc nói chuyện bình tĩnh; ai cũng có phần đúng phần sai.','Căng thẳng còn kéo dài; tránh quyết định lúc nóng giận, hãy để mọi thứ lắng xuống trước.'],
+  [/đổi việc|nghỉ việc|chuyển việc|xin nghỉ|nhảy việc/,'Thời điểm khá thuận cho một bước chuyển, miễn là bạn đã có kế hoạch rõ ràng.','Hãy chuẩn bị kỹ (tìm hiểu nơi mới, dự phòng tài chính) trước khi rời chỗ cũ.','Chưa nên rời đi vội; hãy tìm cách giảm áp lực ở chỗ hiện tại trong lúc chuẩn bị.'],
+  [/tìm việc|thất nghiệp|phỏng vấn|xin việc|nộp hồ sơ|mất việc/,'Cơ hội đang tới gần; hãy chủ động gửi hồ sơ và giữ tinh thần tự tin.','Có thể phải thử nhiều nơi; mỗi lần phỏng vấn là một lần rút kinh nghiệm.','Đường tìm việc còn chậm; dùng thời gian này để học thêm kỹ năng sẽ giúp bạn về sau.'],
+  [/áp lực|sếp|đồng nghiệp|quá tải|stress|căng thẳng|bị chèn ép/,'Áp lực sẽ dịu dần khi bạn sắp xếp lại việc ưu tiên.','Hãy đặt giới hạn rõ ràng và chia bớt việc; đừng ôm hết một mình.','Năng lượng đang cạn; nghỉ ngơi và tìm người tin cậy để chia sẻ là việc cần làm trước.'],
+  [/kinh doanh|buôn bán|mở quán|mở shop|khởi nghiệp|làm chủ/,'Việc kinh doanh có đà đi lên; giữ chữ tín và kiểm soát chi phí.','Lời lãi còn chập chờn; hãy thử từng bước nhỏ thay vì dồn hết vốn.','Thận trọng với việc mở rộng hay bỏ thêm vốn lúc này.'],
+  [/thi|đi thi|ôn thi|ôn bài|kiểm tra|điểm|đại học|tốt nghiệp|học lại|thi trượt/,'Công sức ôn luyện sẽ được đền đáp; giữ nhịp học đều tay.','Kết quả phụ thuộc vào sự đều đặn những ngày tới; tập trung vào phần còn yếu.','Đừng hoảng; lập lại kế hoạch ôn tập rõ ràng và ngủ đủ sẽ giúp bạn hơn là thức khuya.'],
+  [/nợ|vay|thiếu tiền|hết tiền|khó khăn|cháy túi/,'Tình hình tiền bạc có dấu hiệu dễ thở hơn; ưu tiên trả dần các khoản nợ.','Hãy ghi chép chi tiêu và cắt bớt khoản chưa cần thiết.','Tránh vay thêm hay đầu tư liều; giữ chặt những khoản thiết yếu.'],
+  [/đầu tư|chứng khoán|coin|vàng|đất|mua nhà|tiết kiệm/,'Kế hoạch tài chính có nền tảng tốt; kiên nhẫn sẽ mang lại kết quả.','Hãy tìm hiểu kỹ và chia nhỏ rủi ro trước khi xuống tiền.','Chưa phải lúc mạo hiểm; bảo toàn vốn quan trọng hơn lợi nhuận nhanh.'],
+  [/bố|mẹ|ba|má|anh chị|em trai|em gái|con cái|mẹ chồng|bố chồng|nhà chồng|nhà vợ/,'Không khí gia đình có thể ấm lại nếu bạn chủ động một lời hỏi han.','Mỗi người một suy nghĩ; hãy nói chuyện nhẹ nhàng và chấp nhận khác biệt.','Tạm giữ khoảng cách để mọi người bình tâm, rồi hãy nói chuyện lại.'],
+  [/mệt|mất ngủ|khó ngủ|ngủ không|uể oải|kiệt sức|lo âu|buồn/,'Năng lượng đang hồi phục; duy trì giấc ngủ và vận động nhẹ mỗi ngày.','Cơ thể đang nhắc bạn chậm lại; điều chỉnh giờ ngủ và bớt màn hình buổi tối.','Đây là tín hiệu cần nghỉ ngơi thật sự; nếu kéo dài, hãy đi khám để yên tâm.']
+];
+function situationNote(tone){
+  const t=(prof.status||'').toLowerCase(),i={'thuận':1,'giữa':2,'nghịch':3}[tone];
+  /* chỉ khớp nguyên từ (tránh 'thi' khớp nhầm trong 'thích', 'ôn' trong 'không') */
+  const hits=SITUATIONS.filter(r=>new RegExp('(?<![\\p{L}])(?:'+r[0].source+')(?![\\p{L}])','u').test(t)).slice(0,2);
+  return hits.map(r=>r[i]).join(' ');
 }
 
 function showReading(){

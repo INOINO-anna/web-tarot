@@ -93,7 +93,7 @@ Trong yêu cầu đầu tiên bạn dặn không sửa code. Ở tin nhắn sau,
 - Thêm **ngày / tháng / năm sinh** (3 ô chọn), **giới tính** (Nam / Nữ), **vấn đề muốn hỏi**: 6 ô Tình duyên, Gia đình, Công việc, Học tập, Tài chính, Sức khoẻ (bạn ghi "5 ô" nhưng liệt kê 6 mục, nên làm đủ 6), và **tâm sự về hoàn cảnh của bạn**: ô viết tự do, gợi ý mẫu thay đổi theo vấn đề đã chọn. Nút Trải Bài chỉ mở khi đã điền đủ.
 - Lời giải từng lá hiện **đúng mục theo chủ đề** lấy từ kho (gia đình, học tập, sức khỏe…), kèm lời khuyên. Riêng chủ đề tình duyên có thêm "về phía người ấy".
 - Lời kết dùng:
-  - **hoàn cảnh** người hỏi tâm sự;
+  - **hoàn cảnh** người hỏi tâm sự (trang tìm từ khoá như "đổi việc", "chia tay", "thi", "nợ", "mất ngủ"… để thêm lời khuyên sát hoàn cảnh, mức độ theo độ thuận/nghịch của trải bài);
   - mức **Có/Không** của từng lá để đánh giá thuận hay nghịch;
   - **cung hoàng đạo** và **lá chủ mệnh** tính từ ngày sinh;
   - **giới tính**, để đọc lá Hoàng Gia (lá này nói về bạn hay về người ấy);
