@@ -1,0 +1,1163 @@
+{
+  "nhom": "Ẩn Phụ – Bộ Cốc (Cups)",
+  "so_la": 14,
+  "cards": [
+    {
+      "id": 36,
+      "ten_tieng_anh": "Ace of Cups",
+      "ten_tieng_viet": "Át Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 1,
+      "con_so_va_bieu_tuong": "Số 1 – hạt giống của nguyên tố Nước. Bàn tay từ mây nâng chiếc cốc tràn năm dòng nước, chim bồ câu ngậm bánh thánh: cảm xúc mới tuôn chảy.",
+      "xuoi": {
+        "tu_khoa": "tình yêu mới, cảm xúc tuôn trào, trắc ẩn, chữa lành, trực giác",
+        "y_nghia": "Một khởi đầu mới trong cảm xúc: tình yêu, lòng trắc ẩn và sự sáng tạo bắt đầu tuôn chảy.",
+        "tinh_yeu": "Lá bài tuyệt đẹp cho tình yêu: một mối tình mới, lời tỏ tình hoặc tình cảm được làm mới.",
+        "gia_dinh": "Tình thương trong nhà được khơi lại; có thể có tin vui về thành viên mới.",
+        "cong_viec": "Cảm hứng và niềm vui mới trong công việc; hợp với nghề sáng tạo, chăm sóc.",
+        "hoc_tap": "Học bằng niềm yêu thích; cảm hứng giúp bạn tiếp thu dễ dàng, nhất là môn nghệ thuật, ngôn ngữ.",
+        "tai_chinh": "Khởi đầu tốt đẹp: một khoản thu nhỏ bất ngờ hoặc một món quà.",
+        "suc_khoe": "Tinh thần được chữa lành, cảm xúc tích cực giúp cơ thể thư thái; uống đủ nước, nghỉ ngơi.",
+        "cam_xuc": "Người kia mở lòng, có tình cảm chân thành và mới mẻ với bạn.",
+        "loi_khuyen": "Mở lòng đón nhận và cho đi yêu thương."
+      },
+      "nguoc": {
+        "tu_khoa": "cảm xúc bị chặn, kìm nén, trống rỗng, tự ti, tình cảm chưa đáp lại",
+        "y_nghia": "Cảm xúc đang bị chặn lại: bạn kìm nén, khép lòng hoặc thấy trống rỗng.",
+        "tinh_yeu": "Tình cảm bị chặn lại, chưa được đáp lại hoặc bạn chưa sẵn sàng yêu.",
+        "gia_dinh": "Người trong nhà ít bày tỏ tình cảm, không khí lạnh nhạt.",
+        "cong_viec": "Mất cảm hứng, làm việc như cái máy, không thấy ý nghĩa.",
+        "hoc_tap": "Học không có hứng; cảm xúc tiêu cực ảnh hưởng sự tập trung.",
+        "tai_chinh": "Chi tiêu để bù đắp cảm xúc: mua sắm khi buồn, tiêu xài khi cô đơn.",
+        "suc_khoe": "Cảm xúc dồn nén làm bạn mệt mỏi; hãy cho phép mình được buồn và chia sẻ.",
+        "cam_xuc": "Người kia đang bối rối hoặc tắc nghẽn cảm xúc, khó bày tỏ.",
+        "loi_khuyen": "Cho phép mình cảm nhận, rồi mới chữa lành được."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Empress",
+            "Ace of Cups"
+          ],
+          "chu_de": "Nuôi dưỡng",
+          "y_nghia": "Tràn đầy yêu thương, sáng tạo; có thể là tin vui về con cái.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Page of Cups",
+            "Ace of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Năng lượng cảm xúc tươi mới, ngọt ngào và đầy hy vọng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Ace of Wands",
+            "Ace of Cups"
+          ],
+          "chu_de": "Khởi đầu",
+          "y_nghia": "Khởi đầu kép: đam mê gặp cảm xúc.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Star",
+            "Ace of Cups"
+          ],
+          "chu_de": "Chữa lành",
+          "y_nghia": "Chữa lành sâu sắc và đầy hy vọng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=23",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/ace-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 37,
+      "ten_tieng_anh": "Two of Cups",
+      "ten_tieng_viet": "Hai Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 2,
+      "con_so_va_bieu_tuong": "Số 2 – sự kết đôi. Một nam một nữ trao cốc cho nhau, phía trên là biểu tượng quyền trượng Hermes và đầu sư tử có cánh: kết nối và đồng điệu.",
+      "xuoi": {
+        "tu_khoa": "kết đôi, đồng điệu, gắn kết, hợp tác, tôn trọng lẫn nhau",
+        "y_nghia": "Một mối kết nối hai chiều, tôn trọng và đồng điệu – trong tình yêu, tình bạn hay hợp tác.",
+        "tinh_yeu": "Sự đồng điệu và gắn kết; có thể là khởi đầu mối tình hoặc bước tiến tới cam kết.",
+        "gia_dinh": "Hòa giải, các thành viên thấu hiểu nhau; quan hệ vợ chồng gắn bó.",
+        "cong_viec": "Hợp tác thuận lợi, đối tác ăn ý.",
+        "hoc_tap": "Học cặp, học nhóm hiệu quả; gặp bạn đồng hành tốt.",
+        "tai_chinh": "Tài chính chung thuận lợi: góp vốn, chia sẻ chi phí công bằng.",
+        "suc_khoe": "Sự hỗ trợ từ người thân, bạn bè giúp tinh thần vững vàng; cân bằng cảm xúc.",
+        "cam_xuc": "Người kia cảm nhận sự hấp dẫn lẫn nhau, muốn xây dựng mối quan hệ hài hòa với bạn.",
+        "loi_khuyen": "Trân trọng sự kết nối và giữ sự tôn trọng hai chiều."
+      },
+      "nguoc": {
+        "tu_khoa": "bất hòa, mất kết nối, hiểu lầm, chia rẽ, mất cân bằng",
+        "y_nghia": "Sự kết nối bị rạn: hiểu lầm, mất cân bằng hoặc một bên rút lui.",
+        "tinh_yeu": "Bất hòa, hiểu lầm hoặc tình cảm một chiều.",
+        "gia_dinh": "Mâu thuẫn, bất đồng làm các thành viên xa cách.",
+        "cong_viec": "Hợp tác trục trặc, đối tác không đồng lòng.",
+        "hoc_tap": "Bất đồng với bạn học, nhóm không ăn ý.",
+        "tai_chinh": "Mâu thuẫn tiền bạc trong các mối quan hệ, chia tiền không đều.",
+        "suc_khoe": "Căng thẳng quan hệ ảnh hưởng tâm trạng và giấc ngủ.",
+        "cam_xuc": "Người kia thấy mất cân bằng, thiếu kết nối với bạn.",
+        "loi_khuyen": "Nói chuyện để hiểu, đừng để hiểu lầm kéo dài."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Lovers",
+            "Two of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hai người cùng chung tình cảm và sẵn sàng cam kết, không còn mập mờ.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "Two of Cups",
+            "Ten of Cups"
+          ],
+          "chu_de": "Tình yêu & gia đình",
+          "y_nghia": "Từ khởi đầu một mối quan hệ đến sự viên mãn của gia đình.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Three of Swords",
+            "Two of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Đau lòng và kết nối đi cùng nhau; thứ tự lá cho biết là hàn gắn hay rạn vỡ.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Temperance",
+            "Two of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hòa hợp và đồng hành; mối quan hệ cân bằng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=24",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/two-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 38,
+      "ten_tieng_anh": "Three of Cups",
+      "ten_tieng_viet": "Ba Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 3,
+      "con_so_va_bieu_tuong": "Số 3 – sự lan tỏa. Ba người phụ nữ nâng cốc nhảy múa giữa vườn trái cây: tình bạn, ăn mừng và niềm vui được sẻ chia.",
+      "xuoi": {
+        "tu_khoa": "tình bạn, ăn mừng, sum họp, niềm vui, cộng đồng",
+        "y_nghia": "Niềm vui được sẻ chia cùng bạn bè, cộng đồng; dịp vui và sự sum họp.",
+        "tinh_yeu": "Những dịp vui vẻ, có thể gặp người mới qua bạn bè; tình cảm được mọi người chúc phúc.",
+        "gia_dinh": "Gia đình sum họp, có tiệc vui, đám cưới, sinh nhật.",
+        "cong_viec": "Tinh thần đồng đội tốt, có thành quả đáng ăn mừng.",
+        "hoc_tap": "Học nhóm vui và hiệu quả; ăn mừng kết quả tốt.",
+        "tai_chinh": "Chi cho niềm vui chung: tiệc, quà, du lịch cùng bạn bè.",
+        "suc_khoe": "Kết nối xã hội giúp tinh thần phấn chấn; chú ý tiết chế khi tiệc tùng.",
+        "cam_xuc": "Người kia thấy vui vẻ, thoải mái khi ở bên bạn và bạn bè.",
+        "loi_khuyen": "Ăn mừng cùng những người bạn quý."
+      },
+      "nguoc": {
+        "tu_khoa": "tiệc tùng quá đà, người thứ ba, bè phái, cô lập, đàm tiếu",
+        "y_nghia": "Niềm vui chung bị phá: tiệc tùng quá đà, bè phái hoặc cảm giác bị gạt ra ngoài.",
+        "tinh_yeu": "Cảnh báo người thứ ba, hoặc bạn bè can thiệp quá nhiều vào chuyện riêng.",
+        "gia_dinh": "Có người trong nhà cảm thấy bị gạt ra ngoài; dễ có chuyện nói ra nói vào.",
+        "cong_viec": "Bè phái, đàm tiếu, tinh thần đồng đội đi xuống.",
+        "hoc_tap": "Ham vui, xao nhãng việc học vì bạn bè.",
+        "tai_chinh": "Chi tiêu quá đà cho ăn chơi, cho bạn vay mượn rồi khó đòi.",
+        "suc_khoe": "Tiệc tùng, thức khuya làm cơ thể mệt; cần tiết chế.",
+        "cam_xuc": "Người kia cảm thấy cô lập hoặc chưa được thỏa mãn về cảm xúc.",
+        "loi_khuyen": "Vui có chừng mực và chọn bạn mà chơi."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Three of Cups",
+            "Three of Swords"
+          ],
+          "chu_de": "Cảnh báo",
+          "y_nghia": "Người thứ ba hoặc rắc rối trong tình bạn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=25",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/three-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 39,
+      "ten_tieng_anh": "Four of Cups",
+      "ten_tieng_viet": "Bốn Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 4,
+      "con_so_va_bieu_tuong": "Số 4 – sự đứng yên. Người ngồi dưới gốc cây khoanh tay, nhìn ba chiếc cốc trước mặt, bỏ qua chiếc cốc thứ tư được trao từ mây: thờ ơ và chán nản.",
+      "xuoi": {
+        "tu_khoa": "chán nản, thờ ơ, không hài lòng, thu mình, bỏ lỡ cơ hội",
+        "y_nghia": "Bạn đang chán nản, không hài lòng dù xung quanh không thiếu gì; có thể đang bỏ lỡ một cơ hội.",
+        "tinh_yeu": "Cảm giác nhàm chán hoặc thờ ơ trong tình cảm.",
+        "gia_dinh": "Bạn thấy chán không khí trong nhà, muốn thu mình; có thể bỏ qua sự quan tâm của người thân.",
+        "cong_viec": "Chán công việc lặp lại, không còn thử thách.",
+        "hoc_tap": "Mất hứng học, thấy mọi thứ nhàm chán; thử đổi cách học.",
+        "tai_chinh": "Không hài lòng với tài chính dù khá ổn định.",
+        "suc_khoe": "Tinh thần uể oải, thiếu năng lượng; dành thời gian suy ngẫm nhưng đừng thu mình quá lâu.",
+        "cam_xuc": "Người kia có phần thờ ơ, chưa hài lòng hoặc tách biệt về cảm xúc.",
+        "loi_khuyen": "Ngẩng lên nhìn – có thể cơ hội đang ở ngay trước mặt."
+      },
+      "nguoc": {
+        "tu_khoa": "thức tỉnh, động lực mới, nắm bắt cơ hội, thoát bế tắc, cởi mở",
+        "y_nghia": "Bạn bắt đầu thoát khỏi sự trì trệ và sẵn sàng đón nhận điều mới.",
+        "tinh_yeu": "Hứng khởi trong tình cảm đang quay lại.",
+        "gia_dinh": "Bạn mở lòng trở lại với gia đình, chủ động kết nối.",
+        "cong_viec": "Động lực mới; bạn sẵn sàng nhận thử thách.",
+        "hoc_tap": "Hứng thú học trở lại; tìm được mục tiêu mới.",
+        "tai_chinh": "Bắt đầu quan tâm trở lại đến tài chính của mình.",
+        "suc_khoe": "Năng lượng dần hồi phục; tinh thần tích cực hơn.",
+        "cam_xuc": "Người kia dần thoát khỏi sự trì trệ cảm xúc, cởi mở hơn với bạn.",
+        "loi_khuyen": "Nắm lấy cơ hội vừa nhận ra."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=26",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/four-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 40,
+      "ten_tieng_anh": "Five of Cups",
+      "ten_tieng_viet": "Năm Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 5,
+      "con_so_va_bieu_tuong": "Số 5 – mất mát. Người khoác áo choàng đen cúi nhìn ba chiếc cốc đổ, quên mất hai chiếc cốc còn đứng phía sau: hối tiếc và nỗi buồn.",
+      "xuoi": {
+        "tu_khoa": "mất mát, hối tiếc, đau buồn, thất vọng, chỉ nhìn mặt tiêu cực",
+        "y_nghia": "Bạn đang buồn vì mất mát hay thất vọng; nhưng vẫn còn những điều quý giá chưa mất.",
+        "tinh_yeu": "Nỗi buồn: chia tay, thất vọng về người yêu hoặc hối tiếc chuyện cũ.",
+        "gia_dinh": "Gia đình có nỗi buồn hoặc mất mát; cần ở bên nhau, an ủi nhau.",
+        "cong_viec": "Thất bại, thất vọng: dự án không thành, mất cơ hội.",
+        "hoc_tap": "Kết quả thi không như mong đợi; buồn nhưng hãy rút kinh nghiệm.",
+        "tai_chinh": "Mất mát hoặc thua lỗ; nhìn lại để không lặp lại.",
+        "suc_khoe": "Nỗi buồn ảnh hưởng năng lượng; cho phép mình buồn, nhưng tìm người để chia sẻ.",
+        "cam_xuc": "Người kia mang nỗi buồn, hối tiếc về chuyện đã qua giữa hai người.",
+        "loi_khuyen": "Khóc cho điều đã mất, rồi quay lại nhìn điều còn lại."
+      },
+      "nguoc": {
+        "tu_khoa": "chấp nhận, tha thứ, hồi phục, buông bỏ, tiến về phía trước",
+        "y_nghia": "Bạn đang hồi phục sau tổn thương, chấp nhận và bước tiếp.",
+        "tinh_yeu": "Bạn đang chữa lành sau tổn thương tình cảm.",
+        "gia_dinh": "Gia đình dần vượt qua nỗi buồn, tha thứ cho nhau.",
+        "cong_viec": "Vượt qua thất bại, tìm thấy hướng đi mới.",
+        "hoc_tap": "Rút ra bài học từ thất bại cũ và lấy lại tinh thần.",
+        "tai_chinh": "Dần phục hồi sau tổn thất.",
+        "suc_khoe": "Tinh thần hồi phục, năng lượng quay trở lại.",
+        "cam_xuc": "Người kia đang chấp nhận, tha thứ và chữa lành cảm xúc.",
+        "loi_khuyen": "Tha thứ cho mình và người, rồi bước tiếp."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Five of Cups",
+            "Six of Cups"
+          ],
+          "chu_de": "Quá khứ",
+          "y_nghia": "Sức kéo của quá khứ: tiếc nuối và hoài niệm.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=27",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/five-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 41,
+      "ten_tieng_anh": "Six of Cups",
+      "ten_tieng_viet": "Sáu Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 6,
+      "con_so_va_bieu_tuong": "Số 6 – sự hài hòa từ quá khứ. Cậu bé trao cho cô bé chiếc cốc đầy hoa trong khu vườn cũ: hoài niệm và sự hồn nhiên.",
+      "xuoi": {
+        "tu_khoa": "hoài niệm, tuổi thơ, hồn nhiên, người cũ, sự tử tế",
+        "y_nghia": "Ký ức đẹp và sự hồn nhiên quay về; quá khứ có thể mang lại bài học hoặc niềm vui.",
+        "tinh_yeu": "Tình cảm ngọt ngào, trong sáng; có thể gặp lại người cũ hoặc thanh mai trúc mã.",
+        "gia_dinh": "Ký ức tuổi thơ, sum họp, thăm quê, gặp lại người thân lâu ngày.",
+        "cong_viec": "Kinh nghiệm và mối quan hệ cũ giúp ích cho bạn.",
+        "hoc_tap": "Ôn lại kiến thức cũ sẽ có ích; học cùng bạn cũ.",
+        "tai_chinh": "Món quà, khoản thừa kế hoặc sự giúp đỡ từ gia đình.",
+        "suc_khoe": "Tìm lại niềm vui đơn giản như hồi nhỏ: chơi, đi dạo, nghỉ ngơi; tinh thần thư thái.",
+        "cam_xuc": "Người kia có cảm giác thân quen, ấm áp và hoài niệm khi nghĩ về bạn.",
+        "loi_khuyen": "Mang sự hồn nhiên của quá khứ vào hiện tại."
+      },
+      "nguoc": {
+        "tu_khoa": "mắc kẹt quá khứ, so sánh với người cũ, không chịu lớn, lý tưởng hóa quá khứ",
+        "y_nghia": "Bạn đang sống quá nhiều trong quá khứ, khó tiến về phía trước.",
+        "tinh_yeu": "Mắc kẹt với người cũ hoặc so sánh người hiện tại với quá khứ.",
+        "gia_dinh": "Vết thương tuổi thơ hoặc chuyện cũ chưa được hóa giải.",
+        "cong_viec": "Bám vào cách làm cũ, không chịu thích nghi.",
+        "hoc_tap": "Học theo lối mòn cũ không còn hiệu quả.",
+        "tai_chinh": "Chi tiêu vì hoài niệm hoặc giữ khoản đầu tư cũ vì tiếc.",
+        "suc_khoe": "Hoài niệm và nỗi buồn cũ làm bạn trĩu nặng; tập trung vào hiện tại.",
+        "cam_xuc": "Người kia lý tưởng hóa quá khứ, có chút tiếc nuối hoặc buồn.",
+        "loi_khuyen": "Trân trọng quá khứ nhưng sống cho hiện tại."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Six of Cups",
+            "Knight of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hoài niệm hòa cùng lãng mạn; có thể là người cũ quay lại hoặc tình cảm dịu dàng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Judgement",
+            "Six of Cups"
+          ],
+          "chu_de": "Quá khứ",
+          "y_nghia": "Người hoặc chuyện cũ quay trở lại.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Five of Cups",
+            "Six of Cups"
+          ],
+          "chu_de": "Quá khứ",
+          "y_nghia": "Sức kéo của quá khứ: tiếc nuối và hoài niệm.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=28",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/six-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 42,
+      "ten_tieng_anh": "Seven of Cups",
+      "ten_tieng_viet": "Bảy Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 7,
+      "con_so_va_bieu_tuong": "Số 7 – ảo tưởng và lựa chọn. Một người đứng trước bảy chiếc cốc trên mây chứa đầy những thứ kỳ ảo: nhiều lựa chọn nhưng khó phân biệt thật và ảo.",
+      "xuoi": {
+        "tu_khoa": "nhiều lựa chọn, mơ mộng, ảo tưởng, thiếu tập trung, tưởng tượng",
+        "y_nghia": "Có nhiều lựa chọn hấp dẫn nhưng không phải cái nào cũng thật; cần tỉnh táo để chọn.",
+        "tinh_yeu": "Mơ hồ, ảo tưởng trong tình cảm; có thể đang lý tưởng hóa người kia.",
+        "gia_dinh": "Các thành viên mỗi người một mong muốn; khó thống nhất lựa chọn chung.",
+        "cong_viec": "Nhiều ý tưởng và cơ hội nhưng thiếu tập trung.",
+        "hoc_tap": "Phân vân giữa nhiều ngành, nhiều khóa học; mơ mộng nhiều hơn hành động.",
+        "tai_chinh": "Cơ hội đầu tư nghe hấp dẫn nhưng thiếu cơ sở; cảnh giác.",
+        "suc_khoe": "Đầu óc mông lung, khó ngủ vì suy nghĩ nhiều; tránh tìm đến những cách \"thoát ly\" không lành mạnh.",
+        "cam_xuc": "Người kia bối rối, choáng ngợp bởi cảm xúc, chưa rõ mình muốn gì.",
+        "loi_khuyen": "Chọn một điều thực tế và tập trung vào nó."
+      },
+      "nguoc": {
+        "tu_khoa": "tỉnh táo, rõ ràng, xác định ưu tiên, quyết định, thoát ảo tưởng",
+        "y_nghia": "Bạn đang dần thấy rõ điều mình thật sự muốn và xác định được ưu tiên.",
+        "tinh_yeu": "Bạn hiểu rõ hơn điều mình muốn trong tình yêu.",
+        "gia_dinh": "Gia đình đã thống nhất được hướng đi.",
+        "cong_viec": "Xác định được ưu tiên và mục tiêu rõ ràng.",
+        "hoc_tap": "Đã chọn được hướng học, tập trung hơn.",
+        "tai_chinh": "Tỉnh táo hơn với các quyết định tài chính.",
+        "suc_khoe": "Đầu óc sáng suốt hơn, giấc ngủ cải thiện.",
+        "cam_xuc": "Người kia vẫn còn bối rối nhưng đang cố làm rõ cảm xúc.",
+        "loi_khuyen": "Giữ sự tỉnh táo và hành động."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Seven of Cups",
+            "Seven of Swords"
+          ],
+          "chu_de": "Cảnh báo tình cảm",
+          "y_nghia": "Ảo tưởng lẫn sự né tránh, thiếu thật lòng; cần đòi hỏi sự minh bạch trước khi đầu tư thêm cảm xúc.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=29",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/seven-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 43,
+      "ten_tieng_anh": "Eight of Cups",
+      "ten_tieng_viet": "Tám Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 8,
+      "con_so_va_bieu_tuong": "Số 8 – sự rời đi. Người chống gậy lặng lẽ bỏ lại tám chiếc cốc xếp chồng, đi về phía núi dưới ánh trăng: tìm ý nghĩa sâu xa hơn.",
+      "xuoi": {
+        "tu_khoa": "rời đi, buông bỏ, tìm ý nghĩa, thất vọng, hành trình nội tâm",
+        "y_nghia": "Bạn sẵn sàng rời bỏ điều không còn mang lại ý nghĩa để tìm kiếm điều sâu sắc hơn.",
+        "tinh_yeu": "Có thể rời bỏ một mối quan hệ không còn hạnh phúc.",
+        "gia_dinh": "Có người cần rời nhà một thời gian (đi học, đi làm xa) hoặc bạn muốn tạm xa để tìm lại mình.",
+        "cong_viec": "Muốn nghỉ việc, chuyển ngành hoặc từ bỏ một dự án.",
+        "hoc_tap": "Từ bỏ ngành hay khóa học không phù hợp để theo đuổi điều mình thật sự muốn.",
+        "tai_chinh": "Sẵn sàng từ bỏ nguồn thu ổn định để theo đuổi điều ý nghĩa hơn.",
+        "suc_khoe": "Cần rời xa môi trường gây mệt mỏi; một chuyến đi hay khoảng lặng giúp bạn hồi phục.",
+        "cam_xuc": "Người kia đang rút lui, suy ngẫm, có thể cảm thấy chưa được thỏa mãn.",
+        "loi_khuyen": "Can đảm rời đi khi điều cũ không còn nuôi dưỡng bạn."
+      },
+      "nguoc": {
+        "tu_khoa": "lưỡng lự, không dứt khoát, sợ rời đi, níu kéo, trì trệ",
+        "y_nghia": "Bạn muốn đi nhưng chưa dám, hoặc cứ đi rồi lại quay về.",
+        "tinh_yeu": "Muốn chia tay nhưng không dứt khoát, hoặc chia tay rồi lại quay lại.",
+        "gia_dinh": "Bạn muốn thay đổi nhưng ngại làm gia đình buồn.",
+        "cong_viec": "Muốn nghỉ việc nhưng chưa dám; giữ hai lựa chọn mà không cam kết.",
+        "hoc_tap": "Chán ngành học nhưng chưa dám đổi.",
+        "tai_chinh": "Vẫn duy trì khoản chi gắn với lối sống cũ dù đã muốn thay đổi.",
+        "suc_khoe": "Ở lại trong môi trường gây kiệt sức; cần quyết định vì sức khỏe của mình.",
+        "cam_xuc": "Người kia bối rối, miễn cưỡng, giằng co giữa đi và ở.",
+        "loi_khuyen": "Quyết định dứt khoát, rồi bước đi."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Eight of Cups",
+            "Six of Swords"
+          ],
+          "chu_de": "Chuyển tiếp",
+          "y_nghia": "Rời bỏ điều không còn nuôi dưỡng mình để sang giai đoạn bình yên hơn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Hermit",
+            "Eight of Cups"
+          ],
+          "chu_de": "Rút lui",
+          "y_nghia": "Rời xa để tìm ý nghĩa sâu xa hơn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=30",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/eight-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 44,
+      "ten_tieng_anh": "Nine of Cups",
+      "ten_tieng_viet": "Chín Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 9,
+      "con_so_va_bieu_tuong": "Số 9 – sự mãn nguyện. Người đàn ông khoanh tay ngồi trước hàng chín chiếc cốc, nét mặt hài lòng: lá bài \"ước nguyện\".",
+      "xuoi": {
+        "tu_khoa": "ước nguyện thành hiện thực, mãn nguyện, hài lòng, sung túc, tận hưởng",
+        "y_nghia": "Lá bài ước nguyện: mong muốn của bạn có khả năng thành hiện thực; hãy tận hưởng.",
+        "tinh_yeu": "Mãn nguyện trong tình cảm; điều bạn mong đợi đang đến.",
+        "gia_dinh": "Gia đình đầy đủ, vui vẻ; ước nguyện chung được thực hiện.",
+        "cong_viec": "Thành công và được công nhận.",
+        "hoc_tap": "Đạt được mục tiêu học tập; hài lòng với kết quả.",
+        "tai_chinh": "Sung túc và ổn định.",
+        "suc_khoe": "Cảm giác hài lòng giúp tinh thần khỏe; nhớ tiết chế ăn uống khi tận hưởng.",
+        "cam_xuc": "Người kia thấy mãn nguyện, hạnh phúc khi có bạn.",
+        "loi_khuyen": "Biết đủ và trân trọng những gì đang có."
+      },
+      "nguoc": {
+        "tu_khoa": "ước nguyện chưa thành, không thỏa mãn, tham lam, hưởng thụ quá đà, thất vọng",
+        "y_nghia": "Điều mong muốn chưa đến, hoặc đến mà bạn vẫn thấy chưa đủ.",
+        "tinh_yeu": "Không hài lòng trong tình cảm; kỳ vọng quá cao.",
+        "gia_dinh": "Kỳ vọng của gia đình chưa được đáp ứng; dễ thất vọng.",
+        "cong_viec": "Thành công chưa như mong đợi, hoặc thành công mà không thấy thỏa mãn.",
+        "hoc_tap": "Kết quả chưa như mong muốn; đặt lại mục tiêu thực tế.",
+        "tai_chinh": "Chi tiêu để tạo hình ảnh giàu có, mua sắm để lấp chỗ trống.",
+        "suc_khoe": "Hưởng thụ quá đà (ăn uống, thức khuya); tiết chế lại.",
+        "cam_xuc": "Người kia thất vọng vì kỳ vọng chưa được đáp ứng.",
+        "loi_khuyen": "Tìm hạnh phúc ở bên trong, không chỉ ở thứ bên ngoài."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=31",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/nine-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 45,
+      "ten_tieng_anh": "Ten of Cups",
+      "ten_tieng_viet": "Mười Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 10,
+      "con_so_va_bieu_tuong": "Số 10 – sự viên mãn của cảm xúc. Một gia đình dang tay dưới cầu vồng mười chiếc cốc, hai đứa trẻ nhảy múa: hạnh phúc gia đình trọn vẹn.",
+      "xuoi": {
+        "tu_khoa": "hạnh phúc gia đình, viên mãn, hòa hợp, bình yên, gắn bó lâu dài",
+        "y_nghia": "Hạnh phúc trọn vẹn, bình yên và sự hòa hợp với những người thân yêu.",
+        "tinh_yeu": "Mối quan hệ viên mãn, có thể tiến tới hôn nhân, xây dựng gia đình.",
+        "gia_dinh": "Lá đẹp nhất cho gia đình: hòa thuận, hạnh phúc, sum vầy.",
+        "cong_viec": "Môi trường làm việc như gia đình thứ hai; đồng nghiệp gắn bó.",
+        "hoc_tap": "Có sự ủng hộ từ gia đình; học trong không khí vui vẻ.",
+        "tai_chinh": "Tài chính ổn định lâu dài, đủ chăm lo cho gia đình.",
+        "suc_khoe": "Tinh thần hạnh phúc, cảm giác an toàn giúp cơ thể khỏe mạnh.",
+        "cam_xuc": "Người kia coi bạn là nguồn hạnh phúc, mơ về tương lai chung.",
+        "loi_khuyen": "Trân trọng và vun đắp hạnh phúc gia đình."
+      },
+      "nguoc": {
+        "tu_khoa": "bất hòa gia đình, kỳ vọng không thành, chia ly, hạnh phúc bề ngoài, xa cách",
+        "y_nghia": "Hạnh phúc không như kỳ vọng; có bất hòa hoặc khoảng cách trong các mối quan hệ thân thiết.",
+        "tinh_yeu": "Mối quan hệ không như kỳ vọng; khác biệt về mục tiêu lâu dài.",
+        "gia_dinh": "Xung đột gia đình, xa cách hoặc chỉ hạnh phúc bề ngoài.",
+        "cong_viec": "Mất cân bằng giữa công việc và gia đình.",
+        "hoc_tap": "Áp lực từ gia đình ảnh hưởng việc học.",
+        "tai_chinh": "Mâu thuẫn tài chính trong gia đình hoặc chi tiêu để giữ hình ảnh.",
+        "suc_khoe": "Căng thẳng gia đình ảnh hưởng tinh thần; tìm không gian riêng để cân bằng.",
+        "cam_xuc": "Người kia có cảm xúc phức tạp, chưa thấy viên mãn trong mối quan hệ.",
+        "loi_khuyen": "Hạnh phúc thật cần sự chân thành, không cần hoàn hảo."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Four of Wands",
+            "Ten of Cups"
+          ],
+          "chu_de": "Tình yêu & hôn nhân",
+          "y_nghia": "Tin vui về đính hôn, cưới hỏi, về chung một nhà; gia đình hòa thuận, sum vầy.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "Two of Cups",
+            "Ten of Cups"
+          ],
+          "chu_de": "Tình yêu & gia đình",
+          "y_nghia": "Từ khởi đầu một mối quan hệ đến sự viên mãn của gia đình.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=32",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/ten-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 46,
+      "ten_tieng_anh": "Page of Cups",
+      "ten_tieng_viet": "Người hầu Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 11,
+      "con_so_va_bieu_tuong": "Lá Tiểu Đồng – người học trò của Nước. Chàng trai trẻ ngạc nhiên nhìn chú cá nhô lên từ chiếc cốc: tin vui tình cảm và trí tưởng tượng.",
+      "xuoi": {
+        "tu_khoa": "tin vui, tỏ tình, hồn nhiên, sáng tạo, nhạy cảm",
+        "y_nghia": "Một tin vui về tình cảm hoặc ý tưởng sáng tạo bất ngờ; hãy đón nhận bằng sự hồn nhiên.",
+        "tinh_yeu": "Lời tỏ tình, tin nhắn ngọt ngào hoặc khởi đầu mối tình trong sáng.",
+        "gia_dinh": "Tin vui trong nhà, có thể về con cái hay em bé; trẻ con mang lại niềm vui.",
+        "cong_viec": "Ý tưởng sáng tạo và cơ hội học hỏi.",
+        "hoc_tap": "Hợp với môn nghệ thuật, văn chương; học bằng cảm hứng.",
+        "tai_chinh": "Khoản thu nhỏ hoặc món quà bất ngờ.",
+        "suc_khoe": "Chăm sóc cảm xúc bằng hoạt động sáng tạo: vẽ, viết, nghe nhạc.",
+        "cam_xuc": "Người kia tò mò, rung động và cởi mở với bạn.",
+        "loi_khuyen": "Lắng nghe trái tim và trí tưởng tượng của bạn."
+      },
+      "nguoc": {
+        "tu_khoa": "non nớt cảm xúc, giận dỗi, mơ mộng, ghen vô cớ, sáng tạo bị tắc",
+        "y_nghia": "Cảm xúc non nớt: dễ tổn thương, giận dỗi, mơ mộng không thực tế.",
+        "tinh_yeu": "Ghen tuông vô cớ, giận dỗi trẻ con hoặc yêu một hình ảnh lý tưởng.",
+        "gia_dinh": "Người trẻ trong nhà nhạy cảm, dễ tổn thương; cần được lắng nghe.",
+        "cong_viec": "Sáng tạo bị tắc, ý tưởng chưa chín.",
+        "hoc_tap": "Mơ mộng nhiều, khó tập trung.",
+        "tai_chinh": "Quyết định tài chính non nớt, tin mẹo làm giàu nhanh.",
+        "suc_khoe": "Cảm xúc thất thường làm năng lượng lên xuống.",
+        "cam_xuc": "Người kia còn non nớt hoặc bối rối về cảm xúc.",
+        "loi_khuyen": "Trưởng thành trong cách thể hiện cảm xúc."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Page of Cups",
+            "Ace of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Năng lượng cảm xúc tươi mới, ngọt ngào và đầy hy vọng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=33",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/page-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 47,
+      "ten_tieng_anh": "Knight of Cups",
+      "ten_tieng_viet": "Hiệp sĩ Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 12,
+      "con_so_va_bieu_tuong": "Lá Hiệp Sĩ – sự chuyển động của Nước. Chàng hiệp sĩ cưỡi ngựa trắng thong thả, tay nâng chiếc cốc như trao lời mời: lãng mạn và lý tưởng.",
+      "xuoi": {
+        "tu_khoa": "lãng mạn, lời mời, quyến rũ, lý tưởng, theo trái tim",
+        "y_nghia": "Một lời mời từ trái tim đang đến; hãy theo đuổi điều bạn yêu bằng sự chân thành.",
+        "tinh_yeu": "Lá của lãng mạn: lời tỏ tình, cầu hôn hoặc một người lãng mạn xuất hiện.",
+        "gia_dinh": "Có lời mời, tin vui hay sự kiện tình cảm trong gia đình (cầu hôn, đám hỏi).",
+        "cong_viec": "Thuận cho ngành nghệ thuật, sáng tạo, ngoại giao.",
+        "hoc_tap": "Học theo đam mê; hợp với môn sáng tạo.",
+        "tai_chinh": "Cẩn thận ra quyết định tài chính theo cảm xúc.",
+        "suc_khoe": "Chăm sóc tinh thần qua nghệ thuật và sự lãng mạn của cuộc sống; giữ nhịp sống nhẹ nhàng.",
+        "cam_xuc": "Người kia lãng mạn, lý tưởng và say mê bạn.",
+        "loi_khuyen": "Theo trái tim nhưng giữ đôi chân trên mặt đất."
+      },
+      "nguoc": {
+        "tu_khoa": "hứa suông, thất thường, ảo tưởng, thiếu trách nhiệm, ghen tuông",
+        "y_nghia": "Lãng mạn thành ảo tưởng; lời hứa nhiều mà hành động ít.",
+        "tinh_yeu": "Người lãng mạn lúc đầu nhưng thiếu trách nhiệm, dễ thay lòng hoặc ghen tuông.",
+        "gia_dinh": "Có người hứa hẹn nhiều với gia đình mà không làm.",
+        "cong_viec": "Dự án nhiều ý tưởng thiếu thực thi; đối tác hứa nhiều làm ít.",
+        "hoc_tap": "Mơ mộng, thiếu kiên trì với việc học.",
+        "tai_chinh": "Lời mời vay mượn, đầu tư đầy cảm xúc nhưng thiếu cơ sở.",
+        "suc_khoe": "Cảm xúc thất thường ảnh hưởng giấc ngủ; tránh trốn chạy bằng thói quen xấu.",
+        "cam_xuc": "Người kia bất ổn, bối rối về cảm xúc dành cho bạn.",
+        "loi_khuyen": "Đánh giá người khác qua hành động, không qua lời nói."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Six of Cups",
+            "Knight of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hoài niệm hòa cùng lãng mạn; có thể là người cũ quay lại hoặc tình cảm dịu dàng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Knight of Cups",
+            "The Lovers"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Cặp rất lãng mạn: lời tỏ tình hay lời cầu hôn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=34",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/knight-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 48,
+      "ten_tieng_anh": "Queen of Cups",
+      "ten_tieng_viet": "Hoàng hậu Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 13,
+      "con_so_va_bieu_tuong": "Lá Hoàng Hậu – phần nuôi dưỡng của Nước. Nữ hoàng ngồi bên bờ biển, chăm chú nhìn chiếc cốc có nắp được chạm khắc: trực giác và lòng trắc ẩn.",
+      "xuoi": {
+        "tu_khoa": "thấu cảm, trực giác, dịu dàng, chăm sóc, an toàn cảm xúc",
+        "y_nghia": "Lòng trắc ẩn và trực giác là sức mạnh của bạn lúc này; thấu cảm nhưng vẫn giữ ranh giới lành mạnh.",
+        "tinh_yeu": "Dịu dàng, thấu hiểu và chăm sóc; tình cảm sâu sắc và an toàn.",
+        "gia_dinh": "Người mẹ hay người phụ nữ trong nhà là chỗ dựa cảm xúc; gia đình được chăm sóc chu đáo.",
+        "cong_viec": "Thuận cho nghề chăm sóc, tư vấn, nghệ thuật, giáo dục.",
+        "hoc_tap": "Học bằng trực giác và sự cảm thụ; hợp môn xã hội, nghệ thuật.",
+        "tai_chinh": "Chi tiêu cho việc chăm sóc bản thân và người khác ở mức hợp lý.",
+        "suc_khoe": "Chăm sóc sức khỏe cảm xúc: nghỉ ngơi, tự vỗ về bản thân, gần nước (bơi, tắm biển).",
+        "cam_xuc": "Người kia thấy bạn ấm áp, giàu lòng trắc ẩn và muốn gắn bó.",
+        "loi_khuyen": "Chăm sóc người khác nhưng đừng quên chính mình."
+      },
+      "nguoc": {
+        "tu_khoa": "phụ thuộc cảm xúc, thất thường, thao túng, quá nhạy cảm, thiếu ranh giới",
+        "y_nghia": "Cảm xúc lấn át lý trí; bạn dễ bị tổn thương hoặc gánh hộ cảm xúc của người khác.",
+        "tinh_yeu": "Phụ thuộc cảm xúc, ghen tuông hoặc thao túng.",
+        "gia_dinh": "Bạn gánh cảm xúc của cả nhà đến mức kiệt sức; cần ranh giới.",
+        "cong_viec": "Bị cuốn vào rắc rối cảm xúc của đồng nghiệp.",
+        "hoc_tap": "Cảm xúc thất thường làm gián đoạn việc học.",
+        "tai_chinh": "Chi tiền vì cảm xúc: giúp người khác vượt quá khả năng, mua sắm để an ủi.",
+        "suc_khoe": "Kiệt sức cảm xúc; dành thời gian cho riêng mình để hồi phục.",
+        "cam_xuc": "Người kia bất ổn cảm xúc, bối rối về tình cảm dành cho bạn.",
+        "loi_khuyen": "Đặt ranh giới để giữ trái tim mình an toàn."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Queen of Cups",
+            "King of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hai người trưởng thành về cảm xúc, quan tâm và hòa hợp.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=35",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/queen-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 49,
+      "ten_tieng_anh": "King of Cups",
+      "ten_tieng_viet": "Đức vua Cốc",
+      "nhom_bai": "Ẩn Phụ – Bộ Cốc (Cups)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 14,
+      "con_so_va_bieu_tuong": "Lá Vị Vua – sự làm chủ của Nước. Nhà vua ngồi trên ngai đá giữa biển động, vẫn điềm tĩnh: trưởng thành cảm xúc và lòng nhân ái.",
+      "xuoi": {
+        "tu_khoa": "điềm tĩnh, trưởng thành cảm xúc, nhân ái, thấu hiểu, khéo léo",
+        "y_nghia": "Bạn giữ được bình tĩnh giữa sóng gió; cân bằng cảm xúc và lý trí là chìa khóa.",
+        "tinh_yeu": "Sự chín chắn và ổn định; người yêu biết lắng nghe, bao dung.",
+        "gia_dinh": "Người lớn trong nhà điềm tĩnh, biết hòa giải; gia đình có chỗ dựa vững vàng.",
+        "cong_viec": "Lãnh đạo có tâm, biết lắng nghe, giữ bình tĩnh trong khủng hoảng.",
+        "hoc_tap": "Học với tâm thế bình tĩnh; tìm được người hướng dẫn tận tâm.",
+        "tai_chinh": "Ra quyết định tài chính với cái đầu bình tĩnh.",
+        "suc_khoe": "Cân bằng cảm xúc giúp cơ thể khỏe; thiền, hít thở sâu là gợi ý tốt.",
+        "cam_xuc": "Người kia quan tâm thật lòng, chín chắn và ổn định trong tình cảm với bạn.",
+        "loi_khuyen": "Giữ đầu lạnh và trái tim ấm."
+      },
+      "nguoc": {
+        "tu_khoa": "kìm nén cảm xúc, lạnh nhạt, thất thường, thao túng, thiếu trưởng thành",
+        "y_nghia": "Cảm xúc bị kìm nén hoặc thất thường, ảnh hưởng tiêu cực đến các quyết định.",
+        "tinh_yeu": "Lạnh nhạt, thất thường hoặc thao túng cảm xúc.",
+        "gia_dinh": "Người lớn trong nhà khó gần, cảm xúc thất thường; dễ gây căng thẳng.",
+        "cong_viec": "Cảm xúc ảnh hưởng tiêu cực đến các quyết định.",
+        "hoc_tap": "Căng thẳng kìm nén làm giảm khả năng tập trung.",
+        "tai_chinh": "Dùng tiền để giải quyết vấn đề cảm xúc hoặc giữ thể diện.",
+        "suc_khoe": "Cảm xúc dồn nén có thể khiến bạn căng thẳng, mất ngủ; hãy tìm người tâm sự.",
+        "cam_xuc": "Người kia có cảm xúc phức tạp, khó bày tỏ hoặc thiếu ổn định.",
+        "loi_khuyen": "Thừa nhận cảm xúc thay vì giấu chúng đi."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Queen of Cups",
+            "King of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hai người trưởng thành về cảm xúc, quan tâm và hòa hợp.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=36",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/king-of-cups-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    }
+  ]
+}

@@ -1,0 +1,1068 @@
+{
+  "nhom": "Ẩn Phụ – Bộ Kiếm (Swords)",
+  "so_la": 14,
+  "cards": [
+    {
+      "id": 50,
+      "ten_tieng_anh": "Ace of Swords",
+      "ten_tieng_viet": "Át Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 1,
+      "con_so_va_bieu_tuong": "Số 1 – hạt giống của nguyên tố Khí. Bàn tay từ mây giơ cao thanh kiếm xuyên qua vương miện: sự thật, minh bạch và đột phá trong suy nghĩ.",
+      "xuoi": {
+        "tu_khoa": "sự thật, minh bạch, đột phá, ý tưởng mới, rõ ràng",
+        "y_nghia": "Một khoảnh khắc sáng tỏ: bạn nhìn thấy sự thật và có ý tưởng đột phá để cắt qua rối rắm.",
+        "tinh_yeu": "Sự rõ ràng và thẳng thắn; nói thật lòng giúp mối quan hệ tiến lên.",
+        "gia_dinh": "Một cuộc nói chuyện thẳng thắn giúp gỡ hiểu lầm trong nhà.",
+        "cong_viec": "Ý tưởng đột phá, minh bạch; hợp để trình bày kế hoạch, ra quyết định.",
+        "hoc_tap": "Hiểu ra vấn đề, tư duy sáng suốt; rất tốt cho thi cử, nghiên cứu.",
+        "tai_chinh": "Quyết định tài chính dựa trên lý trí và thông tin rõ ràng.",
+        "suc_khoe": "Đầu óc minh mẫn; tìm hiểu đúng thông tin giúp bạn chăm sóc bản thân tốt hơn.",
+        "cam_xuc": "Người kia rõ ràng và thành thật với cảm xúc dành cho bạn.",
+        "loi_khuyen": "Nói sự thật một cách rõ ràng và tử tế."
+      },
+      "nguoc": {
+        "tu_khoa": "bối rối, hiểu lầm, lời nói gây tổn thương, thông tin sai, bế tắc",
+        "y_nghia": "Suy nghĩ rối ren, thông tin sai lệch hoặc lời nói sắc như dao gây tổn thương.",
+        "tinh_yeu": "Lời nói gây tổn thương, hiểu lầm hoặc giao tiếp kém.",
+        "gia_dinh": "Lời qua tiếng lại làm tổn thương nhau; cần bình tĩnh trước khi nói.",
+        "cong_viec": "Ý tưởng bị bác, kế hoạch không rõ, tranh luận không đi đến đâu.",
+        "hoc_tap": "Học không hiểu bài, tư duy rối; quay lại kiến thức nền.",
+        "tai_chinh": "Quyết định tài chính dựa trên thông tin sai hoặc trong lúc hoảng loạn.",
+        "suc_khoe": "Căng thẳng đầu óc, suy nghĩ nhiều làm mệt mỏi; cho não được nghỉ.",
+        "cam_xuc": "Người kia bối rối, có hiểu lầm trong cách họ nghĩ về bạn.",
+        "loi_khuyen": "Làm rõ thông tin trước khi kết luận."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=51",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/ace-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 51,
+      "ten_tieng_anh": "Two of Swords",
+      "ten_tieng_viet": "Hai Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 2,
+      "con_so_va_bieu_tuong": "Số 2 – thế cân bằng căng thẳng. Người phụ nữ bịt mắt ngồi khoanh hai thanh kiếm trước ngực, phía sau là biển và trăng non: thế khó xử, quyết định bị trì hoãn.",
+      "xuoi": {
+        "tu_khoa": "phân vân, bế tắc, né tránh, thế khó xử, quyết định khó",
+        "y_nghia": "Bạn đang đứng giữa hai lựa chọn và trì hoãn quyết định; né tránh không làm vấn đề biến mất.",
+        "tinh_yeu": "Bế tắc hoặc quyết định khó: chọn giữa hai người, hoặc nên tiếp tục hay dừng.",
+        "gia_dinh": "Bạn bị kẹt giữa hai người thân đang mâu thuẫn; khó đứng về phía nào.",
+        "cong_viec": "Phân vân trước quyết định quan trọng: chọn dự án hay hướng đi.",
+        "hoc_tap": "Phân vân chọn ngành, chọn trường; cần thêm thông tin.",
+        "tai_chinh": "Chưa nên quyết định tài chính lớn khi còn phân vân.",
+        "suc_khoe": "Căng thẳng do kìm nén; hít thở sâu và cho phép mình cảm nhận.",
+        "cam_xuc": "Người kia giằng co giữa sự thu hút và nỗi băn khoăn, chưa quyết định.",
+        "loi_khuyen": "Tháo khăn bịt mắt, nhìn thẳng vào lựa chọn."
+      },
+      "nguoc": {
+        "tu_khoa": "quá tải thông tin, hoang mang, sự thật lộ ra, buộc phải chọn, bối rối",
+        "y_nghia": "Những điều bị né tránh đang lộ ra; quyết định không thể trì hoãn thêm.",
+        "tinh_yeu": "Vấn đề bị né tránh đang lộ ra.",
+        "gia_dinh": "Mâu thuẫn trong nhà không thể lờ đi được nữa.",
+        "cong_viec": "Một quyết định không thể trì hoãn thêm.",
+        "hoc_tap": "Quá nhiều thông tin khiến bạn rối; chọn lọc lại.",
+        "tai_chinh": "Cần đưa ra quyết định tài chính đã trì hoãn bấy lâu.",
+        "suc_khoe": "Lo âu vì quá tải; giảm bớt nguồn thông tin gây căng thẳng.",
+        "cam_xuc": "Người kia bối rối, khó đối diện cảm xúc của mình.",
+        "loi_khuyen": "Chọn một hướng – không chọn cũng là một lựa chọn."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Justice",
+            "Two of Swords"
+          ],
+          "chu_de": "Quyết định",
+          "y_nghia": "Một quyết định cần được đưa ra công bằng, không né tránh.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=52",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/two-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 52,
+      "ten_tieng_anh": "Three of Swords",
+      "ten_tieng_viet": "Ba Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 3,
+      "con_so_va_bieu_tuong": "Số 3 – nỗi đau. Ba thanh kiếm đâm xuyên trái tim đỏ giữa trời mưa: tổn thương, tan vỡ và nỗi buồn.",
+      "xuoi": {
+        "tu_khoa": "đau lòng, tan vỡ, tổn thương, chia ly, sự thật đau đớn",
+        "y_nghia": "Một nỗi đau hoặc sự thật khó chấp nhận; đau nhưng cần thiết để chữa lành.",
+        "tinh_yeu": "Nỗi đau tình cảm: chia tay, phản bội, cãi vã lớn hay lời nói làm tổn thương.",
+        "gia_dinh": "Lời nói hay chuyện buồn làm tổn thương nhau trong gia đình.",
+        "cong_viec": "Thất vọng: dự án thất bại, bị chỉ trích nặng, mâu thuẫn với đồng nghiệp.",
+        "hoc_tap": "Kết quả không như mong đợi, bị phê bình; buồn nhưng đừng bỏ cuộc.",
+        "tai_chinh": "Mất mát tài chính gây đau lòng, có thể do bị lừa hoặc đầu tư thất bại.",
+        "suc_khoe": "Nỗi buồn ảnh hưởng sức khỏe tinh thần; cho mình thời gian khóc và tìm người chia sẻ.",
+        "cam_xuc": "Người kia đang đau lòng, vật lộn với cảm giác tổn thương hoặc phản bội.",
+        "loi_khuyen": "Cho phép mình đau, rồi bắt đầu chữa lành."
+      },
+      "nguoc": {
+        "tu_khoa": "chữa lành, tha thứ, hồi phục, buông bỏ nỗi đau, vượt qua",
+        "y_nghia": "Giai đoạn hàn gắn sau tổn thương; nỗi đau dần nhẹ đi.",
+        "tinh_yeu": "Giai đoạn hàn gắn sau tổn thương.",
+        "gia_dinh": "Gia đình dần tha thứ cho nhau sau tổn thương.",
+        "cong_viec": "Hồi phục sau thất bại hoặc mâu thuẫn.",
+        "hoc_tap": "Lấy lại tinh thần sau thất bại.",
+        "tai_chinh": "Dần vượt qua tổn thất tài chính.",
+        "suc_khoe": "Tinh thần hồi phục; tiếp tục chăm sóc vết thương lòng.",
+        "cam_xuc": "Người kia đang chữa lành, buông bỏ nỗi đau cũ.",
+        "loi_khuyen": "Đừng mở lại vết thương đã bắt đầu lành."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Three of Swords",
+            "Ten of Swords"
+          ],
+          "chu_de": "Đau lòng",
+          "y_nghia": "Nỗi đau chạm đáy; một kết thúc đau đớn trong tình cảm hay công việc.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Three of Swords",
+            "Two of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Đau lòng và kết nối đi cùng nhau; thứ tự lá cho biết là hàn gắn hay rạn vỡ.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Three of Cups",
+            "Three of Swords"
+          ],
+          "chu_de": "Cảnh báo",
+          "y_nghia": "Người thứ ba hoặc rắc rối trong tình bạn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=53",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/three-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 53,
+      "ten_tieng_anh": "Four of Swords",
+      "ten_tieng_viet": "Bốn Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 4,
+      "con_so_va_bieu_tuong": "Số 4 – sự tĩnh lặng. Hiệp sĩ nằm yên trên quan tài đá trong nhà thờ, ba thanh kiếm treo trên tường, một thanh dưới người: nghỉ ngơi và hồi phục.",
+      "xuoi": {
+        "tu_khoa": "nghỉ ngơi, tĩnh dưỡng, hồi phục, suy ngẫm, tạm dừng",
+        "y_nghia": "Đã đến lúc nghỉ ngơi và hồi phục sau những trận chiến trong lòng.",
+        "tinh_yeu": "Một hoặc cả hai cần không gian riêng để suy nghĩ.",
+        "gia_dinh": "Gia đình cần thời gian yên tĩnh sau căng thẳng; tạm dừng tranh luận.",
+        "cong_viec": "Cần nghỉ ngơi để tránh kiệt sức.",
+        "hoc_tap": "Nghỉ ngơi hợp lý giúp trí nhớ tốt hơn; đừng học dồn.",
+        "tai_chinh": "Tạm dừng quyết định tài chính lớn.",
+        "suc_khoe": "Lá của sự nghỉ ngơi: ngủ đủ, thư giãn, thiền định để cơ thể và tinh thần hồi phục.",
+        "cam_xuc": "Người kia đang dành thời gian sắp xếp lại cảm xúc dành cho bạn.",
+        "loi_khuyen": "Nghỉ ngơi là một phần của tiến lên."
+      },
+      "nguoc": {
+        "tu_khoa": "kiệt sức, bồn chồn, không chịu nghỉ, im lặng kéo dài, lo âu",
+        "y_nghia": "Bạn không cho phép mình nghỉ, hoặc nghỉ quá lâu thành trì trệ.",
+        "tinh_yeu": "Khoảng cách kéo dài quá lâu, hoặc im lặng bị dùng để tránh né.",
+        "gia_dinh": "Chiến tranh lạnh trong nhà kéo dài; cần mở lời.",
+        "cong_viec": "Nguy cơ kiệt sức vì làm việc quá tải mà không nghỉ.",
+        "hoc_tap": "Học quá sức, thiếu ngủ làm giảm hiệu quả.",
+        "tai_chinh": "Quyết định tài chính khi đang mệt mỏi hoặc căng thẳng.",
+        "suc_khoe": "Cơ thể cạn kiệt, bồn chồn khó ngủ; nghỉ ngơi thật sự là ưu tiên.",
+        "cam_xuc": "Người kia bồn chồn, lo âu về cảm xúc của mình.",
+        "loi_khuyen": "Dừng lại trước khi cơ thể buộc bạn dừng."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Hermit",
+            "Four of Swords"
+          ],
+          "chu_de": "Nghỉ ngơi",
+          "y_nghia": "Nhấn mạnh việc tạm dừng, nghỉ ngơi và rút lui.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=54",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/four-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 54,
+      "ten_tieng_anh": "Five of Swords",
+      "ten_tieng_viet": "Năm Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 5,
+      "con_so_va_bieu_tuong": "Số 5 – xung đột. Người đàn ông nhếch mép ôm ba thanh kiếm, hai người khác bỏ đi: chiến thắng phải trả giá.",
+      "xuoi": {
+        "tu_khoa": "xung đột, thắng thua, cái tôi, thủ đoạn, chiến thắng cay đắng",
+        "y_nghia": "Xung đột mà ai cũng muốn thắng; chiến thắng có thể phải trả giá bằng mối quan hệ.",
+        "tinh_yeu": "Cãi vã mà cả hai đều muốn thắng; lời nói làm tổn thương nhau.",
+        "gia_dinh": "Tranh cãi trong nhà, ai cũng muốn mình đúng; dễ để lại vết rạn.",
+        "cong_viec": "Cạnh tranh gay gắt, mâu thuẫn với đồng nghiệp hoặc thủ đoạn công sở.",
+        "hoc_tap": "Cạnh tranh không lành mạnh với bạn học; tránh gian lận.",
+        "tai_chinh": "Tranh chấp tài chính, hoặc cố giành lợi tối đa làm tổn hại các mối quan hệ.",
+        "suc_khoe": "Căng thẳng do xung đột làm bạn mệt; chọn hòa bình cho tinh thần.",
+        "cam_xuc": "Người kia cảm thấy căng thẳng, có tâm lý hơn thua trong mối quan hệ.",
+        "loi_khuyen": "Hỏi mình: thắng cuộc tranh cãi này có đáng không?"
+      },
+      "nguoc": {
+        "tu_khoa": "hòa giải, rút lui, buông tranh chấp, hối hận, làm lành",
+        "y_nghia": "Xung đột dịu xuống; có cơ hội làm lành hoặc rút lui khỏi cuộc chiến vô ích.",
+        "tinh_yeu": "Hai người có thể làm lành sau cãi vã.",
+        "gia_dinh": "Gia đình làm hòa sau mâu thuẫn; cần lời xin lỗi chân thành.",
+        "cong_viec": "Mâu thuẫn ngầm, nói xấu sau lưng, bè phái – hoặc xung đột đang được hóa giải.",
+        "hoc_tap": "Bỏ qua hơn thua, tập trung vào tiến bộ của mình.",
+        "tai_chinh": "Cơ hội giải quyết tranh chấp tài chính.",
+        "suc_khoe": "Tinh thần nhẹ nhõm khi buông bỏ xung đột.",
+        "cam_xuc": "Người kia chuyển từ xung đột sang mong muốn hòa giải với bạn.",
+        "loi_khuyen": "Chủ động làm lành."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=55",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/five-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 55,
+      "ten_tieng_anh": "Six of Swords",
+      "ten_tieng_viet": "Sáu Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 6,
+      "con_so_va_bieu_tuong": "Số 6 – sự chuyển tiếp. Người lái đò chở người phụ nữ và đứa trẻ qua sông, sáu thanh kiếm cắm trên thuyền: rời khỏi sóng gió hướng đến bình yên.",
+      "xuoi": {
+        "tu_khoa": "chuyển tiếp, rời đi, hồi phục, đi xa, hướng tới bình yên",
+        "y_nghia": "Bạn đang rời khỏi giai đoạn khó khăn, hướng tới vùng nước bình yên hơn.",
+        "tinh_yeu": "Mối quan hệ vượt qua sóng gió để đến giai đoạn bình yên hơn.",
+        "gia_dinh": "Gia đình chuyển nhà, chuyển nơi ở, hoặc dần vượt qua giai đoạn khó khăn.",
+        "cong_viec": "Chuyển việc, chuyển bộ phận hoặc thoát khỏi dự án căng thẳng.",
+        "hoc_tap": "Chuyển trường, chuyển môi trường học hoặc du học; khó khăn dần qua.",
+        "tai_chinh": "Tài chính dần ổn định sau khó khăn.",
+        "suc_khoe": "Hồi phục dần dần; một chuyến đi hay thay đổi môi trường giúp tinh thần nhẹ nhõm.",
+        "cam_xuc": "Người kia thấy nhẹ nhõm, hy vọng khi để quá khứ khó khăn lại phía sau.",
+        "loi_khuyen": "Rời bờ cũ, đi chậm mà chắc."
+      },
+      "nguoc": {
+        "tu_khoa": "mắc kẹt, không thể rời đi, trì hoãn chuyển đổi, vướng víu quá khứ, sóng gió còn đó",
+        "y_nghia": "Bạn chưa thể rời khỏi tình huống khó, hoặc mang theo gánh nặng cũ sang chỗ mới.",
+        "tinh_yeu": "Chưa dứt khoát với người cũ hoặc mối quan hệ không lành mạnh.",
+        "gia_dinh": "Kế hoạch chuyển nhà bị hoãn; chuyện cũ vẫn đeo bám.",
+        "cong_viec": "Sự chuyển đổi bị trì hoãn, vẫn vướng víu với công việc cũ.",
+        "hoc_tap": "Khó thích nghi với môi trường học mới.",
+        "tai_chinh": "Khoản chi gắn với quá khứ, tiền bị phân tán quá nhiều nơi.",
+        "suc_khoe": "Quá trình hồi phục bị chậm; kiên nhẫn và tìm hỗ trợ.",
+        "cam_xuc": "Người kia bối rối, còn vướng víu chuyện cũ.",
+        "loi_khuyen": "Để lại phía sau những gì không cần mang theo."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Eight of Cups",
+            "Six of Swords"
+          ],
+          "chu_de": "Chuyển tiếp",
+          "y_nghia": "Rời bỏ điều không còn nuôi dưỡng mình để sang giai đoạn bình yên hơn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=56",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/six-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 56,
+      "ten_tieng_anh": "Seven of Swords",
+      "ten_tieng_viet": "Bảy Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 7,
+      "con_so_va_bieu_tuong": "Số 7 – mưu lược. Người đàn ông rón rén ôm năm thanh kiếm rời trại, ngoái nhìn hai thanh còn lại: chiến lược, lén lút, thiếu trung thực.",
+      "xuoi": {
+        "tu_khoa": "lén lút, thiếu trung thực, mưu mẹo, chiến lược, đường vòng",
+        "y_nghia": "Có ai đó (hoặc chính bạn) đang hành động lén lút; cũng có thể bạn cần chiến lược khéo léo thay vì đối đầu.",
+        "tinh_yeu": "Cảnh báo thiếu trung thực, giấu giếm hoặc lừa dối.",
+        "gia_dinh": "Có chuyện bị giấu giếm trong nhà; thiếu minh bạch gây mất lòng tin.",
+        "cong_viec": "Cẩn thận người lấy cắp ý tưởng, nhận vơ công lao.",
+        "hoc_tap": "Cảnh báo học tủ, đi đường tắt hay gian lận; kiến thức thật mới bền.",
+        "tai_chinh": "Cảnh báo lừa đảo, điều khoản ẩn, giao dịch không minh bạch.",
+        "suc_khoe": "Đừng giấu vấn đề sức khỏe hay né tránh việc chăm sóc bản thân.",
+        "cam_xuc": "Người kia thận trọng, giữ kín cảm xúc, có phần đề phòng.",
+        "loi_khuyen": "Thành thật là chiến lược bền vững nhất."
+      },
+      "nguoc": {
+        "tu_khoa": "bị lộ, thú nhận, minh bạch, hối lỗi, sự thật phơi bày",
+        "y_nghia": "Những điều giấu giếm có thể bị lộ; đây là lúc thành thật.",
+        "tinh_yeu": "Điều bị giấu giếm có thể được nói ra.",
+        "gia_dinh": "Bí mật trong nhà được nói ra; cơ hội để minh bạch và hàn gắn.",
+        "cong_viec": "Sai phạm hay thủ đoạn có thể bị phát hiện.",
+        "hoc_tap": "Gian lận bị phát hiện; quay lại học thật.",
+        "tai_chinh": "Khoản giấu giếm có thể bị lộ.",
+        "suc_khoe": "Thẳng thắn với bản thân về thói quen xấu là bước đầu thay đổi.",
+        "cam_xuc": "Người kia chuyển sang thành thật và minh bạch hơn với bạn.",
+        "loi_khuyen": "Nói ra sự thật trước khi bị phát hiện."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Seven of Cups",
+            "Seven of Swords"
+          ],
+          "chu_de": "Cảnh báo tình cảm",
+          "y_nghia": "Ảo tưởng lẫn sự né tránh, thiếu thật lòng; cần đòi hỏi sự minh bạch trước khi đầu tư thêm cảm xúc.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "Seven of Swords",
+            "Five of Pentacles"
+          ],
+          "chu_de": "Cảnh báo tài chính",
+          "y_nghia": "Bẫy trong hợp đồng hoặc dòng tiền căng thẳng; kiểm tra kỹ các con số trước khi ký.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "The Moon",
+            "Seven of Swords"
+          ],
+          "chu_de": "Cảnh báo",
+          "y_nghia": "Có thông tin bị che giấu; cần kiểm chứng trước khi tin.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=57",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/seven-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 57,
+      "ten_tieng_anh": "Eight of Swords",
+      "ten_tieng_viet": "Tám Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 8,
+      "con_so_va_bieu_tuong": "Số 8 – sự giam hãm do chính mình. Người phụ nữ bị trói lỏng và bịt mắt, đứng giữa tám thanh kiếm cắm quanh: cảm giác bất lực đến từ suy nghĩ.",
+      "xuoi": {
+        "tu_khoa": "mắc kẹt, bất lực, tự giới hạn, nạn nhân, sợ hãi",
+        "y_nghia": "Bạn cảm thấy mắc kẹt và bất lực, nhưng phần lớn rào cản đến từ chính suy nghĩ của bạn.",
+        "tinh_yeu": "Mắc kẹt trong một mối quan hệ, hoặc tự ngăn mình đến với tình yêu vì sợ.",
+        "gia_dinh": "Cảm thấy bị gò bó bởi kỳ vọng gia đình; nghĩ rằng mình không có lựa chọn.",
+        "cong_viec": "Cảm thấy kẹt trong công việc, không có lối thoát hay cơ hội phát triển.",
+        "hoc_tap": "Tự nghĩ mình kém, bị giới hạn bởi nỗi sợ thi cử.",
+        "tai_chinh": "Cảm thấy mắc kẹt với nợ nần hoặc khó khăn tài chính.",
+        "suc_khoe": "Lo âu và suy nghĩ tiêu cực làm bạn mệt mỏi; tìm người hỗ trợ tinh thần.",
+        "cam_xuc": "Người kia cảm thấy bị giới hạn, bối rối, chưa dám bày tỏ.",
+        "loi_khuyen": "Tháo khăn bịt mắt – lối ra gần hơn bạn nghĩ."
+      },
+      "nguoc": {
+        "tu_khoa": "giải thoát, nhìn rõ, thoát giới hạn, tự do, góc nhìn mới",
+        "y_nghia": "Bạn bắt đầu thoát khỏi suy nghĩ giới hạn và nhìn thấy lựa chọn.",
+        "tinh_yeu": "Dần thoát khỏi mối quan hệ gò bó, hoặc vượt nỗi sợ để mở lòng.",
+        "gia_dinh": "Bạn dám nói lên mong muốn của mình với gia đình.",
+        "cong_viec": "Tìm ra lối thoát cho tình huống bế tắc.",
+        "hoc_tap": "Tự tin hơn, phá bỏ niềm tin \"mình không làm được\".",
+        "tai_chinh": "Tìm được cách thoát khỏi khó khăn tài chính.",
+        "suc_khoe": "Tinh thần nhẹ nhõm, lo âu giảm dần.",
+        "cam_xuc": "Người kia đang thoát khỏi những rào cản cũ, rõ ràng hơn với bạn.",
+        "loi_khuyen": "Bước từng bước ra khỏi vòng kiếm."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=58",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/eight-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 58,
+      "ten_tieng_anh": "Nine of Swords",
+      "ten_tieng_viet": "Chín Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 9,
+      "con_so_va_bieu_tuong": "Số 9 – nỗi lo cực điểm. Người ngồi bật dậy trên giường, ôm mặt, chín thanh kiếm treo trên tường tối: lo âu và mất ngủ.",
+      "xuoi": {
+        "tu_khoa": "lo âu, mất ngủ, sợ hãi, ám ảnh, tự trách",
+        "y_nghia": "Nỗi lo và suy nghĩ tiêu cực đang lớn hơn thực tế; đêm dài nhất cũng sẽ qua.",
+        "tinh_yeu": "Lo lắng, nghi ngờ hoặc sợ hãi về mối quan hệ.",
+        "gia_dinh": "Lo lắng cho người thân, hoặc mang cảm giác tội lỗi với gia đình.",
+        "cong_viec": "Căng thẳng và áp lực ảnh hưởng sức khỏe tinh thần.",
+        "hoc_tap": "Lo âu thi cử, mất ngủ trước kỳ thi; cần giải tỏa.",
+        "tai_chinh": "Lo lắng về tài chính đến mất ngủ.",
+        "suc_khoe": "Giấc ngủ kém, lo âu kéo dài; chăm sóc sức khỏe tinh thần, tìm người tâm sự hoặc chuyên gia khi cần.",
+        "cam_xuc": "Người kia lo âu, sợ hãi về mối quan hệ với bạn.",
+        "loi_khuyen": "Nói nỗi lo thành lời – nó sẽ nhỏ lại."
+      },
+      "nguoc": {
+        "tu_khoa": "giải tỏa lo âu, tìm giúp đỡ, đối diện, hy vọng, vượt qua",
+        "y_nghia": "Nỗi lo đang dần được giải tỏa; bạn tìm được sự giúp đỡ hoặc đối diện thực tế.",
+        "tinh_yeu": "Lo lắng, nghi ngờ trong tình cảm dần được giải tỏa.",
+        "gia_dinh": "Chia sẻ với gia đình giúp bạn nhẹ lòng.",
+        "cong_viec": "Áp lực giảm, hoặc bạn tìm ra cách đối mặt.",
+        "hoc_tap": "Bớt lo âu thi cử, tinh thần vững hơn.",
+        "tai_chinh": "Đối diện thực tế tài chính thay vì né tránh.",
+        "suc_khoe": "Giấc ngủ cải thiện, tinh thần sáng sủa hơn.",
+        "cam_xuc": "Người kia đang buông bỏ nỗi sợ quanh mối quan hệ.",
+        "loi_khuyen": "Tiếp tục tìm sự hỗ trợ, đừng ôm nỗi lo một mình."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Nine of Swords",
+            "The Moon"
+          ],
+          "chu_de": "Tinh thần",
+          "y_nghia": "Lo âu, đầu óc bất an; cần chăm sóc giấc ngủ và tinh thần.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=59",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/nine-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 59,
+      "ten_tieng_anh": "Ten of Swords",
+      "ten_tieng_viet": "Mười Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 10,
+      "con_so_va_bieu_tuong": "Số 10 – tận cùng. Người nằm sấp với mười thanh kiếm cắm trên lưng, nhưng phía chân trời bình minh đang lên: chạm đáy và kết thúc.",
+      "xuoi": {
+        "tu_khoa": "chạm đáy, kết thúc đau đớn, thất bại, phản bội, không thể tệ hơn",
+        "y_nghia": "Một giai đoạn đau đớn kết thúc; đã chạm đáy thì chỉ còn đi lên.",
+        "tinh_yeu": "Kết thúc mối quan hệ hoặc tổn thương sâu sắc.",
+        "gia_dinh": "Gia đình trải qua chuyện rất buồn; đây là đáy của giai đoạn khó.",
+        "cong_viec": "Thất bại hoặc kết thúc: dự án đổ vỡ, mất việc.",
+        "hoc_tap": "Thất bại trong kỳ thi; kết thúc một chặng để làm lại từ đầu.",
+        "tai_chinh": "Tổn thất tài chính nghiêm trọng; cần làm lại từ nền tảng.",
+        "suc_khoe": "Kiệt quệ về thể chất và tinh thần; nghỉ ngơi triệt để và tìm hỗ trợ.",
+        "cam_xuc": "Người kia cảm thấy bị tổn thương, thất vọng sâu sắc.",
+        "loi_khuyen": "Chấp nhận kết thúc – bình minh ở ngay phía trước."
+      },
+      "nguoc": {
+        "tu_khoa": "hồi phục, đứng dậy, sống sót, làm lại, tái sinh",
+        "y_nghia": "Bạn đang hồi phục và đứng dậy sau thời điểm tồi tệ nhất.",
+        "tinh_yeu": "Hồi phục sau chia tay hay tổn thương.",
+        "gia_dinh": "Gia đình dần đứng dậy sau biến cố.",
+        "cong_viec": "Vực dậy sau thất bại.",
+        "hoc_tap": "Lấy lại tinh thần, bắt đầu học lại.",
+        "tai_chinh": "Dần phục hồi sau tổn thất.",
+        "suc_khoe": "Năng lượng quay trở lại từng chút; tiếp tục chăm sóc bản thân.",
+        "cam_xuc": "Người kia đang buông bỏ nỗi đau, sẵn sàng làm lại.",
+        "loi_khuyen": "Đứng dậy từng bước một."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Three of Swords",
+            "Ten of Swords"
+          ],
+          "chu_de": "Đau lòng",
+          "y_nghia": "Nỗi đau chạm đáy; một kết thúc đau đớn trong tình cảm hay công việc.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Death",
+            "Ten of Swords"
+          ],
+          "chu_de": "Kết thúc",
+          "y_nghia": "Cả hai đều nói về kết thúc: một điều đã thật sự khép lại.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Ten of Swords",
+            "The Sun"
+          ],
+          "chu_de": "Hồi phục",
+          "y_nghia": "Sự an ủi sau khoảnh khắc tối tăm nhất: mọi thứ sẽ ổn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=60",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/ten-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 60,
+      "ten_tieng_anh": "Page of Swords",
+      "ten_tieng_viet": "Người hầu Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 11,
+      "con_so_va_bieu_tuong": "Lá Tiểu Đồng – người học trò của Khí. Chàng trai trẻ cầm kiếm đứng trên đồi lộng gió, cảnh giác quan sát: tò mò, ham học và nhanh trí.",
+      "xuoi": {
+        "tu_khoa": "tò mò, ham học, nhanh trí, quan sát, ý tưởng mới",
+        "y_nghia": "Tinh thần ham học và tò mò; hãy đặt câu hỏi và thu thập thông tin.",
+        "tinh_yeu": "Giai đoạn tìm hiểu, trò chuyện để khám phá lẫn nhau.",
+        "gia_dinh": "Người trẻ trong nhà ham học hỏi, nhiều câu hỏi; giao tiếp cởi mở.",
+        "cong_viec": "Thuận cho học hỏi, nghiên cứu, phát triển ý tưởng mới.",
+        "hoc_tap": "Rất tốt cho học tập: tò mò, nhanh hiểu, hợp nghiên cứu và tranh biện.",
+        "tai_chinh": "Tìm hiểu kỹ trước khi quyết định tài chính.",
+        "suc_khoe": "Tìm hiểu thông tin đúng đắn về sức khỏe; đầu óc linh hoạt nhưng nhớ nghỉ ngơi.",
+        "cam_xuc": "Người kia tò mò, bị cuốn hút bởi trí tuệ và cách nói chuyện của bạn.",
+        "loi_khuyen": "Hỏi nhiều, học nhiều, nhưng nói có chừng mực."
+      },
+      "nguoc": {
+        "tu_khoa": "nói nhiều làm ít, tin đồn, soi mói, thiếu suy nghĩ, ba hoa",
+        "y_nghia": "Lời nói vội vàng, tin đồn hoặc sự tò mò thành soi mói.",
+        "tinh_yeu": "Lời nói sắc bén, nghi ngờ hoặc soi mói quá mức.",
+        "gia_dinh": "Lời ra tiếng vào, chuyện nhà bị nói ra ngoài.",
+        "cong_viec": "Tin đồn công sở, lời nói thiếu chuyên nghiệp, ý tưởng thiếu chín chắn.",
+        "hoc_tap": "Học hời hợt, nói nhiều hơn làm.",
+        "tai_chinh": "Mẹo đầu tư, lời khuyên thiếu căn cứ.",
+        "suc_khoe": "Suy nghĩ quá nhiều làm bồn chồn; tránh tin thông tin sức khỏe không rõ nguồn.",
+        "cam_xuc": "Người kia bối rối, bị suy nghĩ của mình làm choáng ngợp.",
+        "loi_khuyen": "Nghĩ kỹ trước khi nói."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=61",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/page-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 61,
+      "ten_tieng_anh": "Knight of Swords",
+      "ten_tieng_viet": "Hiệp sĩ Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 12,
+      "con_so_va_bieu_tuong": "Lá Hiệp Sĩ – sự chuyển động của Khí. Chàng hiệp sĩ phi ngựa lao vút ngược gió, kiếm giơ cao: hành động dứt khoát và tốc độ.",
+      "xuoi": {
+        "tu_khoa": "quyết đoán, tốc độ, thẳng thắn, tham vọng, hành động nhanh",
+        "y_nghia": "Hành động dứt khoát và nhanh chóng; bạn có quyết tâm cao để theo đuổi mục tiêu.",
+        "tinh_yeu": "Một người chủ động, thẳng thắn và nhiệt tình nhưng đôi khi vội vàng.",
+        "gia_dinh": "Bạn đứng ra giải quyết nhanh việc nhà, nhưng cần nói năng mềm mỏng.",
+        "cong_viec": "Thuận cho việc cần tốc độ và quyết đoán: chốt hợp đồng, giải quyết khủng hoảng.",
+        "hoc_tap": "Học nhanh, quyết tâm cao; hợp ôn thi nước rút.",
+        "tai_chinh": "Có thể cần quyết định tài chính nhanh.",
+        "suc_khoe": "Năng lượng cao nhưng dễ căng thẳng vì vội vàng; nhớ nghỉ giữa giờ.",
+        "cam_xuc": "Người kia có cảm xúc mạnh và gấp gáp, muốn tiến tới nhanh với bạn.",
+        "loi_khuyen": "Nhanh nhưng đừng ẩu."
+      },
+      "nguoc": {
+        "tu_khoa": "nóng nảy, gây hấn, thiếu suy nghĩ, vội vàng, lời nói làm tổn thương",
+        "y_nghia": "Hành động vội và lời nói nóng nảy có thể gây hậu quả.",
+        "tinh_yeu": "Cãi vã gay gắt, lời nói thiếu suy nghĩ hoặc nóng nảy.",
+        "gia_dinh": "Nóng giận dễ gây xung đột trong nhà.",
+        "cong_viec": "Quyết định vội, xung đột với đồng nghiệp, email gay gắt.",
+        "hoc_tap": "Học vội, làm bài ẩu, thiếu kiên nhẫn.",
+        "tai_chinh": "Quyết định tài chính bốc đồng gây thua lỗ.",
+        "suc_khoe": "Căng thẳng, dễ đau đầu, chấn thương do vội vàng.",
+        "cam_xuc": "Người kia bối rối, cảm xúc hỗn loạn về bạn.",
+        "loi_khuyen": "Hít thở sâu trước khi hành động."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=62",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/knight-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 62,
+      "ten_tieng_anh": "Queen of Swords",
+      "ten_tieng_viet": "Hoàng hậu Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 13,
+      "con_so_va_bieu_tuong": "Lá Hoàng Hậu – phần nuôi dưỡng của Khí. Nữ hoàng ngồi thẳng trên ngai, tay giơ kiếm, tay kia đưa ra như mời đối thoại: trí tuệ sắc sảo và độc lập.",
+      "xuoi": {
+        "tu_khoa": "sắc sảo, độc lập, thẳng thắn, khách quan, ranh giới rõ ràng",
+        "y_nghia": "Trí tuệ sắc sảo và khả năng phán đoán khách quan giúp bạn; thẳng thắn nhưng công bằng.",
+        "tinh_yeu": "Bạn biết mình muốn gì, không chấp nhận mập mờ.",
+        "gia_dinh": "Bạn là người giữ lý trí trong nhà, đưa ra lời khuyên thẳng thắn.",
+        "cong_viec": "Chuyên nghiệp, sắc sảo và đáng tin cậy.",
+        "hoc_tap": "Tư duy phản biện tốt; hợp với môn cần phân tích.",
+        "tai_chinh": "Quản lý tài chính tỉnh táo và độc lập.",
+        "suc_khoe": "Đặt ranh giới để bảo vệ năng lượng; nói \"không\" với điều làm bạn kiệt sức.",
+        "cam_xuc": "Người kia trân trọng sự thẳng thắn và trí tuệ của bạn.",
+        "loi_khuyen": "Nói thẳng nhưng tử tế."
+      },
+      "nguoc": {
+        "tu_khoa": "lạnh lùng, cay nghiệt, chỉ trích, cô lập, oán giận",
+        "y_nghia": "Sự sắc sảo thành lạnh lùng, chỉ trích hoặc oán giận.",
+        "tinh_yeu": "Lạnh lùng, chỉ trích hoặc khoảng cách cảm xúc.",
+        "gia_dinh": "Lời nói cay nghiệt làm tổn thương người thân.",
+        "cong_viec": "Phê bình gay gắt, thiếu tế nhị.",
+        "hoc_tap": "Quá khắt khe với bản thân.",
+        "tai_chinh": "Quá cứng nhắc trong đàm phán, làm mất lòng đối tác.",
+        "suc_khoe": "Kìm nén cảm xúc làm cơ thể căng thẳng; mềm mỏng với chính mình.",
+        "cam_xuc": "Người kia có cảm xúc phức tạp, có thể lạnh nhạt hoặc phòng thủ.",
+        "loi_khuyen": "Lý trí cần đi cùng lòng trắc ẩn."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=63",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/queen-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 63,
+      "ten_tieng_anh": "King of Swords",
+      "ten_tieng_viet": "Đức vua Kiếm",
+      "nhom_bai": "Ẩn Phụ – Bộ Kiếm (Swords)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 14,
+      "con_so_va_bieu_tuong": "Lá Vị Vua – sự làm chủ của Khí. Nhà vua ngồi uy nghiêm trên ngai, thanh kiếm dựng thẳng: trí tuệ, quyền uy và công bằng.",
+      "xuoi": {
+        "tu_khoa": "trí tuệ, khách quan, quyền uy, nguyên tắc, sáng suốt",
+        "y_nghia": "Hãy dùng lý trí và nguyên tắc để quyết định; một chuyên gia hay người có quyền uy có thể giúp bạn.",
+        "tinh_yeu": "Mối quan hệ dựa trên sự tôn trọng, rõ ràng và trưởng thành.",
+        "gia_dinh": "Người lớn trong nhà có tiếng nói công bằng, giúp phân xử.",
+        "cong_viec": "Vai trò lãnh đạo, chuyên gia hoặc cố vấn.",
+        "hoc_tap": "Tư duy logic xuất sắc; tìm thầy giỏi hướng dẫn.",
+        "tai_chinh": "Quản lý tài chính theo nguyên tắc rõ ràng.",
+        "suc_khoe": "Nghe lời khuyên chuyên môn; giữ đầu óc minh mẫn bằng lối sống điều độ.",
+        "cam_xuc": "Người kia tôn trọng trí tuệ và sự rõ ràng của bạn.",
+        "loi_khuyen": "Quyết định dựa trên sự thật, không phải cảm xúc nhất thời."
+      },
+      "nguoc": {
+        "tu_khoa": "độc đoán, lạm quyền, lạnh lùng, thao túng, thiếu minh bạch",
+        "y_nghia": "Quyền lực và trí tuệ bị dùng sai: độc đoán, áp đặt hoặc thiếu minh bạch.",
+        "tinh_yeu": "Kiểm soát, lạnh lùng hoặc áp đặt.",
+        "gia_dinh": "Người lớn trong nhà áp đặt, nói lý mà thiếu tình.",
+        "cong_viec": "Cấp trên độc đoán, quy định cứng nhắc, quyết định thiếu minh bạch.",
+        "hoc_tap": "Áp lực kỳ vọng hoặc cách dạy quá cứng nhắc.",
+        "tai_chinh": "Quyết định tài chính thiếu minh bạch, lách luật.",
+        "suc_khoe": "Căng thẳng đầu óc do áp lực; cho phép mình thư giãn.",
+        "cam_xuc": "Người kia bối rối, mâu thuẫn trong cảm xúc của mình.",
+        "loi_khuyen": "Lý lẽ cần đi kèm sự công bằng."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=64",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/king-of-swords-meaning-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    }
+  ]
+}

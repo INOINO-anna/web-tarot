@@ -1,0 +1,98 @@
+{
+  "mo_ta": "Kiến thức bổ trợ cho việc giải bài: thời gian, nguyên tố, chiêm tinh, Có/Không, trải bài, lá chủ mệnh, lá Hoàng Gia. Viết lại bằng tiếng Việt, ghi nguồn từng mục.",
+  "thoi_gian_theo_bo": {
+    "nguon": [{"ten": "Biddy Tarot – Timing techniques in Tarot", "url": "https://biddytarot.com/blog/timing-techniques-in-tarot/"}],
+    "cach_dung": "Với lá số (Át đến 10): ghép bộ với con số, ví dụ Năm Gậy ≈ khoảng 5 ngày hoặc rộng hơn là mùa xuân. Lá Hoàng Gia: thời điểm phụ thuộc vào một người khác, vẫn có thể ước lượng theo bộ. Lá ngược thường báo sự việc chưa xảy ra cho tới khi người hỏi thay đổi điều gì đó.",
+    "bang": {
+      "Wands": {"don_vi": "ngày", "mua": "mùa xuân"},
+      "Swords": {"don_vi": "tuần", "mua": "mùa thu"},
+      "Cups": {"don_vi": "tháng", "mua": "mùa hè"},
+      "Pentacles": {"don_vi": "năm", "mua": "mùa đông"}
+    },
+    "ghi_chu": "Các tài liệu khác nhau có thể gán khác (ví dụ có người cho Kiếm = tháng). Nên coi là gợi ý, không phải lời khẳng định."
+  },
+  "bo_va_cung_hoang_dao": {
+    "nguon": [{"ten": "Biddy Tarot – Timing techniques in Tarot", "url": "https://biddytarot.com/blog/timing-techniques-in-tarot/"}],
+    "bang": {
+      "Wands (Lửa)": ["Bạch Dương", "Sư Tử", "Nhân Mã"],
+      "Cups (Nước)": ["Cự Giải", "Bọ Cạp", "Song Ngư"],
+      "Swords (Khí)": ["Song Tử", "Thiên Bình", "Bảo Bình"],
+      "Pentacles (Đất)": ["Kim Ngưu", "Xử Nữ", "Ma Kết"]
+    }
+  },
+  "cung_hoang_dao_va_an_chinh": {
+    "nguon": [{"ten": "Hệ tương ứng Golden Dawn (kiến thức phổ biến)", "url": "https://www.tarotcard.top/blog/tarot-card-astrology-correspondences.html", "trang_thai": "KHÔNG ĐỌC ĐƯỢC – chứng chỉ SSL của trang đã hết hạn; bảng dưới đây là kiến thức phổ biến, chưa đối chiếu được với trang này"}],
+    "bang": {
+      "Bạch Dương": "The Emperor", "Kim Ngưu": "The Hierophant", "Song Tử": "The Lovers", "Cự Giải": "The Chariot",
+      "Sư Tử": "Strength", "Xử Nữ": "The Hermit", "Thiên Bình": "Justice", "Bọ Cạp": "Death",
+      "Nhân Mã": "Temperance", "Ma Kết": "The Devil", "Bảo Bình": "The Star", "Song Ngư": "The Moon"
+    }
+  },
+  "tuong_tac_nguyen_to": {
+    "nguon": [{"ten": "themystica.com – Tarot card combinations (có nhắc tới 'elemental dignity' khi đọc cặp lá)", "url": "https://www.themystica.com/tarot-card-combinations/"}],
+    "quy_tac": {
+      "cung_nguyen_to": "Cùng nguyên tố: năng lượng được khuếch đại, thông điệp mạnh hơn.",
+      "than_thien": "Lửa – Khí và Nước – Đất: hỗ trợ nhau, dễ dung hòa.",
+      "doi_lap": "Lửa – Nước và Khí – Đất: kéo về hai hướng, làm yếu nhau, báo hiệu giằng co.",
+      "trung_tinh": "Các cặp còn lại (Lửa – Đất, Khí – Nước): ảnh hưởng nhẹ, tùy ngữ cảnh."
+    },
+    "ghi_chu": "Trang nguồn chỉ nói có dùng 'elemental dignity'; quy tắc cụ thể ở đây là quy ước phổ biến trong Tarot, không phải trích từ trang."
+  },
+  "co_khong": {
+    "nguon": [
+      {"ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá", "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations"},
+      {"ten": "themystica.com – Tarot card combinations", "url": "https://www.themystica.com/tarot-card-combinations/"}
+    ],
+    "thong_ke_78_la_xuoi": {"Có": 48, "Không": 16, "Tùy điều kiện": 14},
+    "quy_tac_3_la": "3 lá Có = Có rõ ràng; 2 Có + 1 Không = Có nhưng còn trở ngại vượt được; 2 Không + 1 Có = Chưa phải lúc / nên điều chỉnh kế hoạch; 3 Không = nên tạm dừng hoặc từ chối. Lá Tùy điều kiện cho biết thời điểm hoặc thông tin còn thiếu sẽ quyết định kết quả.",
+    "quy_tac_2_la": "Hai lá Có = Có; một Có một Không = Có thể.",
+    "la_nguoc": "Lá Có bị ngược thường mang nghĩa trì hoãn, chuẩn bị chưa đủ hoặc còn do dự – hiếm khi là Không tuyệt đối.",
+    "luu_y": "Đặt câu hỏi ở thể khẳng định, tránh phủ định kép. Không dùng Có/Không cho chuyện y tế, pháp lý."
+  },
+  "trai_bai": {
+    "ba_la": {
+      "nguon": [{"ten": "Shinkofa – Tarot spreads", "url": "https://www.shinkofa.com/en/library/tarot/tarot-spreads"}],
+      "bien_the": [
+        ["Quá khứ", "Hiện tại", "Tương lai"],
+        ["Tình huống", "Hành động nên làm", "Kết quả có thể xảy ra"],
+        ["Thân", "Tâm", "Tinh thần"]
+      ],
+      "cach_doc": "Nhìn cả ba lá cùng lúc trước khi đọc từng lá: bộ nào chiếm ưu thế, các lá có 'nói chuyện' với nhau không."
+    },
+    "chu_thap_celtic": {
+      "nguon": [
+        {"ten": "Arcana (myarcana.me) – Chữ thập Celtic", "url": "https://myarcana.me/vi/tarot/spreads/celtic-cross"},
+        {"ten": "Shinkofa – Tarot spreads", "url": "https://www.shinkofa.com/en/library/tarot/tarot-spreads"}
+      ],
+      "vi_tri": [
+        {"so": 1, "ten": "Hiện tại", "y_nghia": "Điều đang diễn ra, cốt lõi của câu hỏi."},
+        {"so": 2, "ten": "Thử thách", "y_nghia": "Ảnh hưởng cắt ngang, điều đang cản trở hoặc thử thách tình huống."},
+        {"so": 3, "ten": "Mục tiêu / Tiềm năng", "y_nghia": "Điều bạn hướng tới, kết quả tốt nhất có thể đạt."},
+        {"so": 4, "ten": "Nền tảng", "y_nghia": "Gốc rễ, điều kiện ngầm mà câu hỏi dựa vào."},
+        {"so": 5, "ten": "Quá khứ gần", "y_nghia": "Điều đang lùi xa nhưng vẫn ảnh hưởng hiện tại."},
+        {"so": 6, "ten": "Tương lai gần", "y_nghia": "Điều sắp đến nếu giữ đà hiện tại."},
+        {"so": 7, "ten": "Bản thân / Thái độ", "y_nghia": "Lập trường và cách bạn đang đối diện tình huống."},
+        {"so": 8, "ten": "Môi trường", "y_nghia": "Con người và hoàn cảnh xung quanh."},
+        {"so": 9, "ten": "Hy vọng và nỗi sợ", "y_nghia": "Mong ước và nỗi lo – thường là hai mặt của cùng một điều."},
+        {"so": 10, "ten": "Kết quả", "y_nghia": "Điểm hội tụ của tất cả vị trí trước, không phải phán quyết đứng riêng."}
+      ],
+      "ghi_chu": "A. E. Waite công bố cách trải 10 vị trí này năm 1910."
+    },
+    "trai_bai_tham_khao_khac": [
+      {"ten": "Tarot Huyền Bí – Trải bài Celtic Cross", "url": "https://www.tarothuyenbi.info/2016/04/trai-bai-celtic-cross-voi-black-cat.html?m=1", "trang_thai": "đọc được (HTTP 200), dùng để đối chiếu"},
+      {"ten": "Llewellyn – Celtic Cross spread", "url": "https://www.llewellyn.com/blog/2014/01/celtic-cross-spread/", "trang_thai": "đọc được (HTTP 200), dùng để đối chiếu"}
+    ]
+  },
+  "la_chu_menh": {
+    "nguon": [{"ten": "Phương pháp Tarot Birth Card (kiến thức phổ biến)", "trang_thai": "CHƯA CÓ NGUỒN trong danh sách được cung cấp"}],
+    "cach_tinh": "Cộng ngày + tháng + năm sinh, rồi cộng các chữ số của tổng cho tới khi được số ≤ 22. Số 22 tương ứng Kẻ Khờ (0). Ví dụ 14/5/1998: 14 + 5 + 1998 = 2017 → 2+0+1+7 = 10 → Wheel of Fortune."
+  },
+  "la_hoang_gia_va_nang_luong": {
+    "nguon": [{"ten": "tarot.vn – Phân biệt năng lượng giới trong các lá bài Hoàng Gia", "url": "https://tarot.vn/phan-biet-nang-luong-gioi-trong-cac-la-bai-hoang-gia/", "trang_thai": "CHƯA ĐỌC ĐƯỢC – lỗi giao thức HTTP/2 khi tải; nội dung dưới đây là quy ước phổ biến"}],
+    "quy_uoc": "Vua và Hiệp Sĩ mang năng lượng dương (chủ động, hướng ngoại); Hoàng Hậu và Tiểu Đồng mang năng lượng âm (tiếp nhận, hướng nội). Lá Hoàng Gia có thể chỉ một người cụ thể hoặc phong thái người hỏi cần có – không phụ thuộc giới tính thật của người đó."
+  },
+  "suc_khoe": {
+    "nguon": [{"ten": "ZaloPay – Bói bài Tarot", "url": "https://zalopay.vn/boi-bai-tarot-4908"}],
+    "nguyen_tac": "Tarot chỉ là công cụ tham khảo về năng lượng, thói quen và tinh thần; không dùng để chẩn đoán hay thay thế lời khuyên của bác sĩ. Khi lo lắng về sức khỏe, hãy gặp chuyên gia y tế."
+  }
+}
