@@ -210,6 +210,32 @@
     .rtext h2,.rtext .sub,.rtext .keys{text-align:center}
   }
   .qline{text-align:center;font-style:italic;font-size:20px;color:#f3e7cc;margin-top:8px}
+
+  /* ===== Hồ sơ người hỏi: ngày sinh · giới tính · vấn đề · tình trạng ===== */
+  .prof{display:grid;gap:16px;margin-bottom:22px;text-align:left}
+  .field .flbl{font-family:'Playfair Display',serif;color:var(--gold);font-size:16px;letter-spacing:1px;margin-bottom:7px}
+  .dob{display:grid;grid-template-columns:1fr 1.3fr 1.2fr;gap:8px}
+  .ask select{width:100%;padding:10px 12px;font-family:'Cormorant Garamond',serif;font-size:18px;color:#f3e7cc;background:rgba(10,3,18,.7);
+    border:1px solid rgba(216,180,106,.5);border-radius:4px;outline:none;cursor:pointer;transition:.3s}
+  .ask select:focus{border-color:var(--gold-light);box-shadow:0 0 14px rgba(216,180,106,.3)}
+  .ask select:disabled{opacity:.45;cursor:not-allowed}
+  .ask select option{background:#1a0830;color:#f3e7cc}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{flex:1 1 0;min-width:96px;padding:9px 12px;font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--gold);
+    background:rgba(10,3,18,.6);border:1px solid rgba(216,180,106,.45);border-radius:30px;cursor:pointer;transition:.25s;white-space:nowrap}
+  .chip:hover{color:#fff;border-color:var(--gold-light)}
+  .chip.on{background:linear-gradient(180deg,#5a2590,#2a0f45);color:var(--gold-light);border-color:var(--gold-light);box-shadow:0 0 14px rgba(216,180,106,.35)}
+  .topics{display:grid;grid-template-columns:repeat(3,1fr)}
+  .topics .chip{min-width:0}
+  @media(max-width:520px){.topics{grid-template-columns:repeat(2,1fr)}}
+  .profline{text-align:center;color:#bba5d6;font-size:17px;margin-top:6px;line-height:1.5}
+  .profline b{color:var(--gold-light);font-weight:600}
+  .topicbox{margin-top:22px;border:1px solid rgba(216,180,106,.6);border-radius:4px;padding:18px 18px 16px;background:radial-gradient(ellipse at 50% 0%,rgba(216,180,106,.1),transparent 70%)}
+  .topicbox h3{font-family:'Playfair Display',serif;color:var(--gold-light);font-size:20px;font-weight:500;text-align:center;margin-bottom:8px;letter-spacing:1px}
+  .topicbox p{font-size:18.5px;line-height:1.65}
+  .topicbox p + p{margin-top:8px}
+  .topicbox .tip{color:#d9c9a8;font-style:italic}
+  .note{margin-top:14px;font-size:15px;color:#8c78a8;font-style:italic;text-align:center}
 </style>
 </head>
 <body>
@@ -247,6 +273,38 @@
   </header>
 
   <section class="ask" id="ask">
+    <div class="prof">
+      <div class="field">
+        <div class="flbl">Ngày / tháng / năm sinh</div>
+        <div class="dob">
+          <select id="dobD" aria-label="Ngày sinh"><option value="">Ngày</option></select>
+          <select id="dobM" aria-label="Tháng sinh"><option value="">Tháng</option></select>
+          <select id="dobY" aria-label="Năm sinh"><option value="">Năm</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <div class="flbl">Giới tính</div>
+        <div class="chips" id="gender">
+          <button type="button" class="chip" data-v="nam">♂&#xFE0E; Nam</button>
+          <button type="button" class="chip" data-v="nu">♀&#xFE0E; Nữ</button>
+        </div>
+      </div>
+      <div class="field">
+        <div class="flbl">Vấn đề muốn hỏi</div>
+        <div class="chips topics" id="topic">
+          <button type="button" class="chip" data-v="tinh_duyen">♥&#xFE0E; Tình duyên</button>
+          <button type="button" class="chip" data-v="gia_dinh">⌂&#xFE0E; Gia đình</button>
+          <button type="button" class="chip" data-v="cong_viec">⚒&#xFE0E; Công việc</button>
+          <button type="button" class="chip" data-v="hoc_tap">✎&#xFE0E; Học tập</button>
+          <button type="button" class="chip" data-v="tai_chinh">☉&#xFE0E; Tài chính</button>
+          <button type="button" class="chip" data-v="suc_khoe">✚&#xFE0E; Sức khoẻ</button>
+        </div>
+      </div>
+      <div class="field">
+        <label class="flbl" for="status">Tâm sự về hoàn cảnh của bạn</label>
+        <textarea id="status" rows="3" maxlength="400" placeholder="Hãy kể ngắn gọn hoàn cảnh hiện tại của bạn…"></textarea>
+      </div>
+    </div>
     <label for="q">✦ Câu Hỏi Của Bạn ✦</label>
     <textarea id="q" rows="2" maxlength="220" placeholder="Ví dụ: Chuyện tình cảm của tôi trong ba tháng tới sẽ ra sao?"></textarea>
     <div class="ask-msg" id="askMsg">Hãy nhập câu hỏi để mở khoá bộ bài</div>
@@ -266,6 +324,7 @@
 
 <footer>“Những gì ở trên cũng như những gì ở dưới” — Hermes Trismegistus</footer>
 
+<script src="data/tarot/kho-tarot.js"></script>
 <script>
 /* =====================================================================
    DỮ LIỆU 78 LÁ
@@ -687,11 +746,78 @@ const MIN_Q=5;
 const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
+/* ================== HỒ SƠ NGƯỜI HỎI ================== */
+const TOPICS={
+  tinh_duyen:{t:'Tình duyên',ic:'♥',st:['Đang độc thân','Đang tìm hiểu một người','Đang yêu','Đã kết hôn','Vừa chia tay / đổ vỡ','Mối quan hệ phức tạp, chưa rõ ràng']},
+  gia_dinh:{t:'Gia đình',ic:'⌂',st:['Đang sống cùng bố mẹ','Đã có gia đình riêng','Đang sống xa nhà','Trong nhà đang có mâu thuẫn','Gia đình đang có biến cố']},
+  cong_viec:{t:'Công việc',ic:'⚒',st:['Đang đi làm ổn định','Đang tìm việc','Muốn đổi việc','Đang kinh doanh / làm chủ','Mới bắt đầu đi làm','Công việc đang áp lực']},
+  hoc_tap:{t:'Học tập',ic:'✎',st:['Đang đi học bình thường','Sắp đi thi','Đang ôn thi lại','Đang học thêm kỹ năng / chứng chỉ','Đang phân vân chọn ngành']},
+  tai_chinh:{t:'Tài chính',ic:'☉',st:['Thu nhập ổn định','Đang thiếu hụt, khó khăn','Đang có khoản nợ','Đang muốn đầu tư','Đang tiết kiệm cho mục tiêu lớn']},
+  suc_khoe:{t:'Sức khoẻ',ic:'✚',st:['Khoẻ, nhiều năng lượng','Hay mệt mỏi, uể oải','Căng thẳng, khó ngủ','Đang trong giai đoạn hồi phục','Muốn thay đổi thói quen sống']}
+};
+const prof={d:'',m:'',y:'',gender:'',topic:'',status:''};
+const dD=$('dobD'),dM=$('dobM'),dY=$('dobY'),stEl=$('status');
+for(let i=1;i<=31;i++)dD.add(new Option(i,i));
+for(let i=1;i<=12;i++)dM.add(new Option('Tháng '+i,i));
+{const now=new Date().getFullYear();for(let y=now;y>=now-100;y--)dY.add(new Option(y,y))}
+function fixDays(){
+  const m=+dM.value,y=+dY.value||2000,max=m?new Date(y,m,0).getDate():31;
+  [...dD.options].forEach(o=>{if(o.value)o.disabled=+o.value>max});
+  if(+dD.value>max)dD.value='';
+}
+[dD,dM,dY].forEach(el=>el.addEventListener('change',()=>{fixDays();prof.d=dD.value;prof.m=dM.value;prof.y=dY.value;checkQ()}));
+function chipGroup(id,key,after){
+  const g=$(id);
+  g.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
+    g.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));
+    prof[key]=b.dataset.v;after&&after();checkQ();
+  }));
+}
+chipGroup('gender','gender');
+chipGroup('topic','topic',()=>{
+  stEl.placeholder={tinh_duyen:'Ví dụ: Mình đang tìm hiểu một người được hai tháng nhưng chưa biết người ấy nghĩ gì…',
+    gia_dinh:'Ví dụ: Dạo này mình và bố mẹ hay bất đồng chuyện công việc, không khí trong nhà khá nặng nề…',
+    cong_viec:'Ví dụ: Mình làm ở công ty hiện tại 3 năm, thấy áp lực và đang tính chuyện đổi việc…',
+    hoc_tap:'Ví dụ: Mình sắp thi cuối kỳ, ôn bài mãi mà vẫn thấy chưa chắc…',
+    tai_chinh:'Ví dụ: Thu nhập của mình ổn nhưng chi tiêu nhiều, đang muốn tiết kiệm để mua nhà…',
+    suc_khoe:'Ví dụ: Mấy tháng nay mình hay mệt, ngủ không sâu, muốn thay đổi nếp sinh hoạt…'}[prof.topic];
+  qEl.placeholder={tinh_duyen:'Ví dụ: Chuyện tình cảm của tôi trong ba tháng tới sẽ ra sao?',gia_dinh:'Ví dụ: Làm sao để không khí trong nhà êm ấm hơn?',
+    cong_viec:'Ví dụ: Tôi có nên đổi việc trong năm nay không?',hoc_tap:'Ví dụ: Kỳ thi sắp tới của tôi sẽ thế nào?',
+    tai_chinh:'Ví dụ: Tình hình tiền bạc của tôi vài tháng tới ra sao?',suc_khoe:'Ví dụ: Tôi nên chăm sóc năng lượng của mình thế nào?'}[prof.topic];
+});
+stEl.addEventListener('input',()=>{prof.status=stEl.value.trim().length>=MIN_Q?stEl.value.trim():'';checkQ()});
+
+/* Lá bài chủ mệnh (birth card): cộng ngày + tháng + năm, rồi cộng các chữ số tới khi ≤ 22 (22 = Kẻ Khờ) */
+function birthCard(){
+  let n=+prof.d + +prof.m + +prof.y;
+  while(n>22) n=String(n).split('').reduce((a,b)=>a+ +b,0);
+  return n===22?0:n;
+}
+/* Cung hoàng đạo + lá Ẩn Chính tương ứng theo hệ Golden Dawn */
+const ZODIAC=[ // [tháng, ngày bắt đầu, tên, nguyên tố, số lá Ẩn Chính]
+  [1,20,'Bảo Bình','Khí',17],[2,19,'Song Ngư','Nước',18],[3,21,'Bạch Dương','Lửa',4],[4,20,'Kim Ngưu','Đất',5],
+  [5,21,'Song Tử','Khí',6],[6,22,'Cự Giải','Nước',7],[7,23,'Sư Tử','Lửa',8],[8,23,'Xử Nữ','Đất',9],
+  [9,23,'Thiên Bình','Khí',11],[10,24,'Bọ Cạp','Nước',13],[11,23,'Nhân Mã','Lửa',14],[12,22,'Ma Kết','Đất',15]];
+function zodiac(){
+  const m=+prof.m,d=+prof.d;let z=ZODIAC[11];
+  for(const r of ZODIAC) if(m>r[0]||(m===r[0]&&d>=r[1])) z=r;
+  if(m===1&&d<20) z=ZODIAC[11];
+  return {name:z[2],el:z[3],card:z[4]};
+}
+const SUIT_EL={wands:'Lửa',cups:'Nước',swords:'Khí',pentacles:'Đất'};
+const profileOK=()=>prof.d&&prof.m&&prof.y&&prof.gender&&prof.topic&&prof.status;
+
 function checkQ(){
-  const n=qEl.value.trim().length, ok=n>=MIN_Q;
+  const n=qEl.value.trim().length, qok=n>=MIN_Q, ok=qok&&profileOK();
   goBtn.disabled=!ok;
   askMsg.classList.toggle('ok',ok);
-  askMsg.textContent= ok ? '✦ Câu hỏi đã được các vì sao lắng nghe – hãy trải bài ✦'
+  const miss=[];
+  if(!(prof.d&&prof.m&&prof.y))miss.push('ngày sinh');
+  if(!prof.gender)miss.push('giới tính');
+  if(!prof.topic)miss.push('vấn đề muốn hỏi');
+  if(!prof.status)miss.push('tâm sự về hoàn cảnh');
+  askMsg.textContent= ok ? '✦ Các vì sao đã lắng nghe bạn – hãy trải bài ✦'
+    : miss.length ? 'Hãy chọn thêm: '+miss.join(', ')
     : (n===0 ? 'Hãy nhập câu hỏi để mở khoá bộ bài' : 'Hãy viết câu hỏi rõ ràng hơn một chút…');
 }
 qEl.addEventListener('input',checkQ);
@@ -700,9 +826,9 @@ goBtn.addEventListener('click',start);
 
 function start(){
   question=qEl.value.trim();
-  if(question.length<MIN_Q){checkQ();qEl.focus();return}
+  if(question.length<MIN_Q||!profileOK()){checkQ();return}
   askEl.classList.add('hide');
-  qShow.innerHTML=`<span>CÂU HỎI CỦA BẠN</span>« ${esc(question)} »`;
+  qShow.innerHTML=`<span>CÂU HỎI CỦA BẠN · ${TOPICS[prof.topic].t.toUpperCase()}</span>« ${esc(question)} »<div class="profline">${profileLine()}</div>`;
   qShow.classList.add('show');
   drawn=shuffle([...DECK]).slice(0,3).map(card=>({card,rev:Math.random()<0.35}));
   picks=[];busy=false;
@@ -787,6 +913,37 @@ function burst(el){
 }
 
 /* ================== LỜI GIẢI ================== */
+/* Kho kiến thức: data/tarot/kho-tarot.js (sinh từ các file JSON trong data/tarot/) */
+const KB=window.TAROT_KB||{};
+function kbOf(c,rev){const k=KB[c.en];return k?(rev?k.nguoc:k.xuoi):null}
+const TOPIC_FIELD={tinh_duyen:'tinh_yeu',gia_dinh:'gia_dinh',cong_viec:'cong_viec',hoc_tap:'hoc_tap',tai_chinh:'tai_chinh',suc_khoe:'suc_khoe'};
+const TOPIC_FALLBACK={tinh_duyen:'l',cong_viec:'w',tai_chinh:'money'};
+function topicText(c,rev){
+  const k=kbOf(c,rev),d=rev?c.rv:c.up;
+  if(k&&k[TOPIC_FIELD[prof.topic]]) return k[TOPIC_FIELD[prof.topic]];
+  return TOPIC_FALLBACK[prof.topic]?d[TOPIC_FALLBACK[prof.topic]]:d.m;
+}
+function profileLine(){
+  const z=zodiac(),bc=DECK[birthCard()];
+  return `${prof.gender==='nam'?'Nam':'Nữ'} · sinh ngày ${prof.d}/${prof.m}/${prof.y} · cung <b>${z.name}</b> (nguyên tố ${z.el}) · lá chủ mệnh <b>${bc.vi}</b><br>Tâm sự: <i>« ${esc(prof.status)} »</i>`;
+}
+/* Lá Hoàng Gia: Vua & Hiệp Sĩ mang năng lượng dương, Hoàng Hậu & Tiểu Đồng mang năng lượng âm */
+function courtNote(c){
+  if(c.major||!/^(Page|Knight|Queen|King)/.test(c.en)) return '';
+  const yang=/^(Knight|King)/.test(c.en);
+  if(prof.topic!=='tinh_duyen') return `Lá Hoàng Gia thường chỉ một người cụ thể quanh bạn – ${yang?'mang năng lượng dương: chủ động, quyết đoán':'mang năng lượng âm: mềm mỏng, tiếp nhận'} – hoặc chính phong thái bạn cần có lúc này.`;
+  const self=(prof.gender==='nam')===yang;
+  return self?`Lá Hoàng Gia này mang năng lượng ${yang?'dương':'âm'} giống bạn – nhiều khả năng nó phản chiếu chính cách bạn đang yêu.`
+    :`Lá Hoàng Gia này mang năng lượng ${yang?'dương':'âm'} – có thể nó đang nói về <b>người ấy</b> trong câu chuyện của bạn.`;
+}
+function topicBox(p,pos){
+  const T=TOPICS[prof.topic],k=kbOf(p.card,p.rev);
+  const tips=[topicText(p.card,p.rev)];
+  if(prof.topic==='tinh_duyen'&&k&&k.cam_xuc) tips.push('Về phía người ấy: '+k.cam_xuc);
+  const cn=courtNote(p.card); if(cn) tips.push(cn);
+  const adv=k&&k.loi_khuyen?`<p class="tip">✦ Lời khuyên: ${k.loi_khuyen}</p>`:'';
+  return `<div class="topicbox"><h3>${T.ic}&#xFE0E; ${T.t} · ${pos.t}</h3>${tips.map(t=>`<p>${t}</p>`).join('')}${adv}</div>`;
+}
 function cardBlock(p,pos){
   const c=p.card,d=p.rev?c.rv:c.up;
   const sub=c.major?`ẨN CHÍNH · ${c.top}`:`ẨN PHỤ · ${c.suit.en.toUpperCase()} · NGUYÊN TỐ ${c.suit.el.toUpperCase()}`;
@@ -803,15 +960,20 @@ function cardBlock(p,pos){
       </div>
     </div>
     <div class="advice">
-      <div class="box"><span class="ic">♥&#xFE0E;</span><h3>Tình Yêu</h3><p>${d.l}</p></div>
-      <div class="box"><span class="ic">⚒&#xFE0E;</span><h3>Công Việc</h3><p>${d.w}</p></div>
-      <div class="box"><span class="ic">☉&#xFE0E;</span><h3>Tiền Bạc</h3><p>${d.money}</p></div>
-    </div></article>`;
+    </div>
+    ${topicBox(p,pos)}</article>`;
 }
 
 function summary(){
   const names=picks.map(p=>`<b>${p.card.en}${p.rev?' (ngược)':''}</b>`),out=[];
-  out.push(`Với câu hỏi <i>« ${esc(question)} »</i>, câu chuyện của bạn đi từ ${names[0]} trong quá khứ, qua ${names[1]} ở hiện tại, và đang hướng tới ${names[2]} trong tương lai.`);
+  const T=TOPICS[prof.topic];
+  out.push(`Với câu hỏi về <b>${T.t.toLowerCase()}</b> <i>« ${esc(question)} »</i>, câu chuyện của bạn đi từ ${names[0]} trong quá khứ, qua ${names[1]} ở hiện tại, và đang hướng tới ${names[2]} trong tương lai.`);
+  out.push(statusLine());
+  const z=zodiac(),bcN=birthCard(),bc=DECK[bcN];
+  const same=picks.filter(p=>!p.card.major&&SUIT_EL[p.card.suit.key]===z.el).length;
+  if(picks.some(p=>p.card===bc)) out.push(`Lá chủ mệnh của bạn – <b>${bc.vi}</b> – xuất hiện trong trải bài: đây là thông điệp đặc biệt gắn với chính con người bạn, hãy đọc nó thật kỹ.`);
+  else if(picks.some(p=>p.card===DECK[z.card])) out.push(`Lá <b>${DECK[z.card].vi}</b> – lá bài của cung ${z.name} – xuất hiện: năng lượng bẩm sinh của bạn đang được gọi tên.`);
+  if(same>=1) out.push(`Bạn thuộc cung <b>${z.name}</b> (nguyên tố ${z.el}); ${same>1?'nhiều lá':'một lá'} trong trải bài cùng nguyên tố với bạn – đây là thế mạnh tự nhiên, bạn sẽ dễ thuận theo dòng chảy này.`);
   const majors=picks.filter(p=>p.card.major).length;
   if(majors===0) out.push('Không có lá Ẩn Chính nào xuất hiện – mọi việc nằm trong tầm tay bạn, được định đoạt bởi chính những lựa chọn hằng ngày.');
   else if(majors===1){const i=picks.findIndex(p=>p.card.major);out.push(`Một lá Ẩn Chính xuất hiện ở vị trí <b>${POS3[i].t}</b> – đó là bài học lớn của linh hồn mà bạn cần lưu tâm nhất.`)}
@@ -822,6 +984,18 @@ function summary(){
     swords:'Nguyên tố <b>Khí</b> (Swords) chiếm ưu thế: suy nghĩ, lựa chọn và những sự thật cần đối diện.',
     pentacles:'Nguyên tố <b>Đất</b> (Pentacles) chiếm ưu thế: công việc, tiền bạc và nền tảng vật chất được nhấn mạnh.'};
   for(const k in cnt) if(cnt[k]>=2) out.push(SUIT_MSG[k]);
+  /* Các cặp lá kết hợp đã học (kho dữ liệu) */
+  const seen=new Set();
+  picks.forEach(p=>(KB[p.card.en]?.ket_hop||[]).forEach(kh=>{
+    const other=kh.la.find(n=>n!==p.card.en);
+    if(picks.some(q=>q.card.en===other)&&!seen.has(kh.la.join('+'))){seen.add(kh.la.join('+'));
+      out.push(`Cặp <b>${kh.la.map(n=>KB[n]?.vi||n).join(' + ')}</b> cùng xuất hiện: ${kh.y}`)}
+  }));
+  /* Gợi ý thời gian theo bộ của lá Tương Lai (Biddy Tarot) */
+  const f=picks[2].card;
+  if(!f.major){const TM={wands:['ngày','mùa xuân'],swords:['tuần','mùa thu'],cups:['tháng','mùa hè'],pentacles:['năm','mùa đông']}[f.suit.key];
+    const n=['ACE','II','III','IV','V','VI','VII','VIII','IX','X'].indexOf(f.top)+1;
+    out.push(`Về thời điểm: lá Tương Lai thuộc bộ ${f.suit.vi}, gợi ý mốc ${n?`khoảng ${n} ${TM[0]}`:`tính theo ${TM[0]} (lá Hoàng Gia – còn tuỳ vào một người khác)`} hoặc rộng hơn là ${TM[1]}${picks[2].rev?'; lá ngược cho thấy việc có thể đến chậm hơn cho tới khi bạn thay đổi điều gì đó':''}.`)}
   const revs=picks.filter(p=>p.rev).length;
   if(revs===0) out.push('Cả ba lá đều xuôi – năng lượng đang chảy thông suốt, hãy tự tin tiến bước.');
   else if(revs===1){const i=picks.findIndex(p=>p.rev);out.push(`Lá ngược ở vị trí <b>${POS3[i].t}</b> chỉ ra nơi năng lượng đang bị tắc nghẽn – hãy dành cho nó sự chú ý đặc biệt.`)}
@@ -833,10 +1007,49 @@ function summary(){
     <section class="summary"><h2>Lời Kết Của Các Vì Sao</h2>${out.map(s=>`<p>${s}</p>`).join('')}</section>`;
 }
 
+/* Lời nhắn theo tình trạng: dựa vào số lá xuôi và lá ở vị trí Tương Lai */
+function statusLine(){
+  const T=TOPICS[prof.topic].t.toLowerCase();
+  /* Điểm thuận/nghịch: lá "Có" xuôi +1, "Không" xuôi −1, "Tùy điều kiện" 0; lá ngược thường là trì hoãn nên −0.5 (bảng Có/Không 78 lá) */
+  const yn=p=>{const k=KB[p.card.en];const v=k?{'Có':1,'Không':-1}[k.co_khong]||0:(p.rev?-1:1);return p.rev?Math.min(v,0)-.5:v};
+  const score=picks.reduce((a,p,i)=>a+yn(p)*(i===2?1.5:1),0);
+  const tone=score>=1.5?'thuận':score<=-1.5?'nghịch':'giữa';
+  const msg={
+    'thuận':`năng lượng của trải bài đang mở ra theo hướng tích cực. Hãy chủ động nắm lấy cơ hội trong chuyện ${T}.`,
+    'giữa':`năng lượng của trải bài đan xen thuận và nghịch: có cơ hội nhưng cũng có điều cần điều chỉnh. Hãy đi chậm và quan sát kỹ.`,
+    'nghịch':`trải bài cho thấy nhiều trở lực. Đây chưa phải lúc vội vàng – hãy chăm sóc bản thân và gỡ từng nút thắt trong chuyện ${T}.`}[tone];
+  const sit=situationNote(tone);
+  return `Với hoàn cảnh bạn đã tâm sự, ${msg}`+(sit?' '+sit:'')+(prof.topic==='suc_khoe'?' <i>(Tarot chỉ nói về năng lượng và thói quen, không thay thế lời khuyên của bác sĩ.)</i>':'');
+}
+
+/* Đọc lời tâm sự: tìm từ khoá về hoàn cảnh để nói thêm một câu sát với người hỏi.
+   Mỗi mục: [mẫu tìm, lời khi bài thuận, lời khi bài giữa, lời khi bài nghịch] */
+const SITUATIONS=[
+  [/chia tay|đổ vỡ|ly hôn|li hôn|bỏ nhau|người cũ|ex/,'Chuyện đã qua đang khép lại để nhường chỗ cho điều mới; bạn có thể mở lòng trở lại.','Vết thương cũ cần thêm thời gian; đừng vội quay lại hay vội bắt đầu khi lòng chưa yên.','Bài khuyên bạn buông dần chuyện cũ và chăm sóc chính mình trước khi nghĩ tới ai khác.'],
+  [/crush|thầm thương|tìm hiểu|thích (một|1) người|tỏ tình|chưa biết người ấy/,'Tín hiệu khá sáng: một bước chủ động, chân thành từ bạn có thể được đón nhận.','Mọi thứ còn mập mờ; hãy quan sát thêm hành động của người ấy thay vì chỉ đoán.','Lúc này chưa thuận để tỏ bày; giữ khoảng cách vừa phải sẽ bảo vệ cảm xúc của bạn.'],
+  [/cãi|mâu thuẫn|bất đồng|ghen|lạnh nhạt|xa cách|người thứ ba|ngoại tình/,'Mâu thuẫn có thể gỡ được nếu hai bên chịu nói thẳng và lắng nghe.','Cần một cuộc nói chuyện bình tĩnh; ai cũng có phần đúng phần sai.','Căng thẳng còn kéo dài; tránh quyết định lúc nóng giận, hãy để mọi thứ lắng xuống trước.'],
+  [/đổi việc|nghỉ việc|chuyển việc|xin nghỉ|nhảy việc/,'Thời điểm khá thuận cho một bước chuyển, miễn là bạn đã có kế hoạch rõ ràng.','Hãy chuẩn bị kỹ (tìm hiểu nơi mới, dự phòng tài chính) trước khi rời chỗ cũ.','Chưa nên rời đi vội; hãy tìm cách giảm áp lực ở chỗ hiện tại trong lúc chuẩn bị.'],
+  [/tìm việc|thất nghiệp|phỏng vấn|xin việc|nộp hồ sơ|mất việc/,'Cơ hội đang tới gần; hãy chủ động gửi hồ sơ và giữ tinh thần tự tin.','Có thể phải thử nhiều nơi; mỗi lần phỏng vấn là một lần rút kinh nghiệm.','Đường tìm việc còn chậm; dùng thời gian này để học thêm kỹ năng sẽ giúp bạn về sau.'],
+  [/áp lực|sếp|đồng nghiệp|quá tải|stress|căng thẳng|bị chèn ép/,'Áp lực sẽ dịu dần khi bạn sắp xếp lại việc ưu tiên.','Hãy đặt giới hạn rõ ràng và chia bớt việc; đừng ôm hết một mình.','Năng lượng đang cạn; nghỉ ngơi và tìm người tin cậy để chia sẻ là việc cần làm trước.'],
+  [/kinh doanh|buôn bán|mở quán|mở shop|khởi nghiệp|làm chủ/,'Việc kinh doanh có đà đi lên; giữ chữ tín và kiểm soát chi phí.','Lời lãi còn chập chờn; hãy thử từng bước nhỏ thay vì dồn hết vốn.','Thận trọng với việc mở rộng hay bỏ thêm vốn lúc này.'],
+  [/thi|đi thi|ôn thi|ôn bài|kiểm tra|điểm|đại học|tốt nghiệp|học lại|thi trượt/,'Công sức ôn luyện sẽ được đền đáp; giữ nhịp học đều tay.','Kết quả phụ thuộc vào sự đều đặn những ngày tới; tập trung vào phần còn yếu.','Đừng hoảng; lập lại kế hoạch ôn tập rõ ràng và ngủ đủ sẽ giúp bạn hơn là thức khuya.'],
+  [/nợ|vay|thiếu tiền|hết tiền|khó khăn|cháy túi/,'Tình hình tiền bạc có dấu hiệu dễ thở hơn; ưu tiên trả dần các khoản nợ.','Hãy ghi chép chi tiêu và cắt bớt khoản chưa cần thiết.','Tránh vay thêm hay đầu tư liều; giữ chặt những khoản thiết yếu.'],
+  [/đầu tư|chứng khoán|coin|vàng|đất|mua nhà|tiết kiệm/,'Kế hoạch tài chính có nền tảng tốt; kiên nhẫn sẽ mang lại kết quả.','Hãy tìm hiểu kỹ và chia nhỏ rủi ro trước khi xuống tiền.','Chưa phải lúc mạo hiểm; bảo toàn vốn quan trọng hơn lợi nhuận nhanh.'],
+  [/bố|mẹ|ba|má|anh chị|em trai|em gái|con cái|mẹ chồng|bố chồng|nhà chồng|nhà vợ/,'Không khí gia đình có thể ấm lại nếu bạn chủ động một lời hỏi han.','Mỗi người một suy nghĩ; hãy nói chuyện nhẹ nhàng và chấp nhận khác biệt.','Tạm giữ khoảng cách để mọi người bình tâm, rồi hãy nói chuyện lại.'],
+  [/mệt|mất ngủ|khó ngủ|ngủ không|uể oải|kiệt sức|lo âu|buồn/,'Năng lượng đang hồi phục; duy trì giấc ngủ và vận động nhẹ mỗi ngày.','Cơ thể đang nhắc bạn chậm lại; điều chỉnh giờ ngủ và bớt màn hình buổi tối.','Đây là tín hiệu cần nghỉ ngơi thật sự; nếu kéo dài, hãy đi khám để yên tâm.']
+];
+function situationNote(tone){
+  const t=(prof.status||'').toLowerCase(),i={'thuận':1,'giữa':2,'nghịch':3}[tone];
+  /* chỉ khớp nguyên từ (tránh 'thi' khớp nhầm trong 'thích', 'ôn' trong 'không') */
+  const hits=SITUATIONS.filter(r=>new RegExp('(?<![\\p{L}])(?:'+r[0].source+')(?![\\p{L}])','u').test(t)).slice(0,2);
+  return hits.map(r=>r[i]).join(' ');
+}
+
 function showReading(){
   readingEl.innerHTML=`<div class="seal">☿</div>
-    <div class="rtitle">Trải bài Quá Khứ · Hiện Tại · Tương Lai</div>
+    <div class="rtitle">Trải bài Quá Khứ · Hiện Tại · Tương Lai · ${TOPICS[prof.topic].t}</div>
     <div class="qline">« ${esc(question)} »</div>
+    <div class="profline">${profileLine()}</div>
     <div class="divider"><span>❦</span></div>
     ${picks.map((p,i)=>cardBlock(p,POS3[i])).join('<div class="divider"><span>✧ ✦ ✧</span></div>')}
     ${summary()}

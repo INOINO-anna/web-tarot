@@ -1,0 +1,1851 @@
+{
+  "nhom": "Ẩn Chính (Major Arcana)",
+  "so_la": 22,
+  "cards": [
+    {
+      "id": 0,
+      "ten_tieng_anh": "The Fool",
+      "ten_tieng_viet": "Kẻ Khờ",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 0,
+      "con_so_va_bieu_tuong": "Số 0 – con số của tiềm năng chưa định hình. Chàng trai đứng ở mép vực, tay cầm bông hồng trắng, chú chó nhỏ chạy theo: niềm tin ngây thơ trước hành trình mới.",
+      "xuoi": {
+        "tu_khoa": "khởi đầu mới, tự do, hồn nhiên, phiêu lưu, tin vào cuộc sống",
+        "y_nghia": "Một chương mới đang mở ra. Bạn được mời bước đi bằng niềm tin và sự tò mò, dù chưa có đủ kinh nghiệm hay kế hoạch hoàn hảo.",
+        "tinh_yeu": "Tình cảm có làn gió mới: người độc thân dễ gặp một mối duyên bất ngờ, người đang yêu nên cùng nhau thử những điều chưa từng làm.",
+        "gia_dinh": "Gia đình có một khởi đầu mới – chuyển nhà, có thành viên mới hoặc một thay đổi khiến không khí nhẹ nhõm, vui tươi hơn.",
+        "cong_viec": "Thời điểm thuận để nhận việc mới, rẽ hướng nghề hay khởi động dự án riêng; dám thử là điểm cộng.",
+        "hoc_tap": "Hợp để bắt đầu một môn học, khóa học hay lĩnh vực hoàn toàn mới; học với tâm thế tò mò sẽ tiến bộ nhanh.",
+        "tai_chinh": "Tiền bạc đang ở giai đoạn phóng khoáng; có thể chi cho trải nghiệm mới, nhưng nên giữ lại một khoản dự phòng.",
+        "suc_khoe": "Năng lượng tươi mới, hợp để bắt đầu một thói quen tốt như vận động nhẹ, đi bộ, thay đổi nếp sinh hoạt; chú ý tránh bất cẩn, va chạm.",
+        "cam_xuc": "Người kia thấy hào hứng, thích sự tự nhiên và tinh thần phiêu lưu ở bạn, muốn cùng bạn khám phá điều mới.",
+        "loi_khuyen": "Hãy bước bước đầu tiên, nhưng nhớ nhìn đường dưới chân."
+      },
+      "nguoc": {
+        "tu_khoa": "liều lĩnh, bốc đồng, cả tin, do dự, sợ bắt đầu",
+        "y_nghia": "Bạn có thể đang lao vào việc mới mà chưa nhìn hậu quả, hoặc ngược lại vì sợ mà mãi đứng yên ở mép vực.",
+        "tinh_yeu": "Cẩn thận với việc yêu vội hay quá ngây thơ, tô hồng người kia; cũng có thể một trong hai chưa đủ chín chắn để cam kết.",
+        "gia_dinh": "Trong nhà có người hành động bốc đồng hoặc thiếu trách nhiệm, khiến người khác lo lắng; nên bàn bạc trước khi quyết định chung.",
+        "cong_viec": "Tránh nhảy việc hay khởi nghiệp khi chưa chuẩn bị; một quyết định vội có thể khiến bạn mất nhiều hơn được.",
+        "hoc_tap": "Dễ mất tập trung, học lan man hoặc bỏ dở giữa chừng; cần một kế hoạch học cụ thể hơn.",
+        "tai_chinh": "Cảnh báo chi tiêu bốc đồng, vay mượn hay đầu tư theo cảm hứng; đừng tin những lời mời làm giàu nhanh.",
+        "suc_khoe": "Dễ bất cẩn với cơ thể: thức khuya, ăn uống thất thường, coi nhẹ an toàn khi di chuyển hay chơi thể thao.",
+        "cam_xuc": "Người kia còn do dự, chưa chắc chắn và có phần sợ hãi, nên giữ khoảng cách thay vì tiến tới.",
+        "loi_khuyen": "Dừng lại một nhịp, kiểm tra kỹ trước khi nhảy."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Fool",
+            "The World"
+          ],
+          "chu_de": "Chu kỳ",
+          "y_nghia": "Điểm đầu và điểm cuối của hành trình: kết thúc một vòng, bắt đầu vòng mới.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=1",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-fool-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 1,
+      "ten_tieng_anh": "The Magician",
+      "ten_tieng_viet": "Nhà Ảo Thuật",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 1,
+      "con_so_va_bieu_tuong": "Số 1 – khởi nguồn và ý chí. Một tay chỉ trời, một tay chỉ đất; trên bàn đủ bốn biểu tượng gậy, cốc, kiếm, tiền: bạn có trong tay mọi công cụ cần thiết.",
+      "xuoi": {
+        "tu_khoa": "ý chí, kỹ năng, chủ động, biến ý tưởng thành hiện thực, tự tin",
+        "y_nghia": "Bạn có đủ năng lực và công cụ để biến điều mình muốn thành sự thật. Đây là lúc tập trung và hành động.",
+        "tinh_yeu": "Bạn có sức hút và sự chủ động; một mối quan hệ có thể bắt đầu từ chính bước đi đầu tiên của bạn.",
+        "gia_dinh": "Bạn là người có khả năng giải quyết việc nhà, kết nối các thành viên; một lời nói khéo léo có thể gỡ được nút thắt.",
+        "cong_viec": "Lá của người làm được việc: kỹ năng của bạn được thể hiện rõ, hợp để trình bày ý tưởng, đàm phán, bắt đầu dự án.",
+        "hoc_tap": "Khả năng tiếp thu tốt, biết vận dụng kiến thức vào thực tế; hợp để thuyết trình, làm dự án, thi kỹ năng.",
+        "tai_chinh": "Có thể kiếm tiền từ chính tài năng và tay nghề của mình; cơ hội thu nhập đến khi bạn chủ động.",
+        "suc_khoe": "Năng lượng dồi dào và tinh thần tập trung; khi đặt ý chí vào một thói quen tốt, bạn sẽ duy trì được.",
+        "cam_xuc": "Người kia thấy bạn cuốn hút, tràn đầy tiềm năng và có cảm giác bị bạn truyền cảm hứng.",
+        "loi_khuyen": "Tin vào khả năng của mình và bắt tay làm ngay."
+      },
+      "nguoc": {
+        "tu_khoa": "thao túng, lừa dối, tài năng bị lãng phí, thiếu tự tin, mưu mẹo",
+        "y_nghia": "Năng lực đang bị tắc hoặc dùng sai hướng: có tài mà để phí, hoặc có người đang dùng lời lẽ khéo léo để điều khiển bạn.",
+        "tinh_yeu": "Cảnh giác những lời đường mật hay \"màn trình diễn\" trong tình cảm; hãy nhìn hành động thật thay vì lời nói.",
+        "gia_dinh": "Trong nhà có thể có sự giấu giếm hoặc dùng lời lẽ để điều khiển người khác; cần nói thật và minh bạch.",
+        "cong_viec": "Bạn đang làm dưới sức mình hoặc chưa dám triển khai ý tưởng; cũng có thể gặp người hứa nhiều làm ít.",
+        "hoc_tap": "Học thiếu tập trung, kiến thức chưa đi vào thực hành; cẩn thận với lối tắt, gian lận.",
+        "tai_chinh": "Cảnh giác những lời mời lợi nhuận cao bất thường, cam kết \"chắc thắng\"; dễ bị lừa nếu ham nhanh.",
+        "suc_khoe": "Năng lượng bị phân tán, dễ mệt vì ôm nhiều việc; tránh tin vào những phương pháp \"thần kỳ\".",
+        "cam_xuc": "Người kia có phần bối rối, thiếu tự tin, hoặc chưa thật lòng với cảm xúc của mình.",
+        "loi_khuyen": "Dùng tài năng của bạn một cách trung thực và đúng chỗ."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Magician",
+            "Ace of Wands"
+          ],
+          "chu_de": "Khởi nghiệp",
+          "y_nghia": "Thời điểm vàng để biến một ý tưởng táo bạo thành dự án thật.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "The Magician",
+            "Ace of Pentacles"
+          ],
+          "chu_de": "Hiện thực hóa",
+          "y_nghia": "Biến ý tưởng thành kết quả vật chất cụ thể.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=2",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-magician-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 2,
+      "ten_tieng_anh": "The High Priestess",
+      "ten_tieng_viet": "Nữ Tư Tế",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 2,
+      "con_so_va_bieu_tuong": "Số 2 – sự đối cực và chiều sâu. Nữ tư tế ngồi giữa hai cột đen trắng, tay cầm cuộn sách, dưới chân là vầng trăng: tri thức ẩn giấu và trực giác.",
+      "xuoi": {
+        "tu_khoa": "trực giác, tiềm thức, bí ẩn, lắng nghe bên trong, tĩnh lặng",
+        "y_nghia": "Chưa phải lúc hành động ồn ào. Hãy lắng nghe trực giác; câu trả lời bạn cần đang nằm bên trong bạn.",
+        "tinh_yeu": "Tình cảm sâu lắng và có phần bí ẩn; có những điều chưa được nói ra, hãy để mọi việc tự hé lộ.",
+        "gia_dinh": "Có những điều trong nhà chưa được nói thành lời; sự tinh tế và lắng nghe sẽ giúp bạn hiểu người thân hơn.",
+        "cong_viec": "Chưa nên quyết định lớn; hãy quan sát, thu thập thông tin và giữ kín kế hoạch.",
+        "hoc_tap": "Rất hợp để tự học, đọc sâu, nghiên cứu; trực giác giúp bạn nắm bản chất vấn đề.",
+        "tai_chinh": "Giữ kín chuyện tiền bạc, đừng chạy theo đám đông; nghe trực giác trước khi xuống tiền.",
+        "suc_khoe": "Cơ thể đang gửi tín hiệu nhỏ; hãy dành thời gian nghỉ ngơi, ngủ đủ, thiền hay ở một mình để lấy lại cân bằng.",
+        "cam_xuc": "Người kia bị cuốn hút bởi sự bí ẩn của bạn, cảm nhận một kết nối sâu nhưng chưa bày tỏ.",
+        "loi_khuyen": "Im lặng lắng nghe, rồi tin vào tiếng nói bên trong."
+      },
+      "nguoc": {
+        "tu_khoa": "kìm nén trực giác, bí mật, động cơ ẩn, hời hợt, hoang mang",
+        "y_nghia": "Bạn đang gạt bỏ trực giác hoặc có thông tin đang bị che giấu khiến bạn hoang mang.",
+        "tinh_yeu": "Có điều chưa được nói ra hoặc bị giấu đi; khoảng cách cảm xúc khiến hai người khó hiểu nhau.",
+        "gia_dinh": "Bí mật hoặc những lời nói sau lưng có thể gây hiểu lầm giữa các thành viên.",
+        "cong_viec": "Có thông tin bị che giấu hoặc tin đồn sai lệch nơi làm việc; kiểm chứng trước khi tin.",
+        "hoc_tap": "Học hời hợt, dễ bỏ qua phần cốt lõi; cần quay lại nền tảng.",
+        "tai_chinh": "Cảnh giác điều khoản ẩn, phí phát sinh không được nói trước hoặc người thiếu minh bạch.",
+        "suc_khoe": "Bạn đang phớt lờ tín hiệu của cơ thể và cảm xúc; căng thẳng dồn nén có thể khiến bạn mệt mỏi.",
+        "cam_xuc": "Người kia bối rối, mất kết nối với chính cảm xúc của họ nên khó bày tỏ với bạn.",
+        "loi_khuyen": "Đừng tự lừa mình – hãy nhìn thẳng vào điều bạn đã linh cảm."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The High Priestess",
+            "The Moon"
+          ],
+          "chu_de": "Trực giác",
+          "y_nghia": "Trực giác và những điều chưa biết được khuếch đại; đi chậm, tin linh cảm.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=3",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-high-priestess-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 3,
+      "ten_tieng_anh": "The Empress",
+      "ten_tieng_viet": "Nữ Hoàng",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Đất",
+      "so_thu_tu": 3,
+      "con_so_va_bieu_tuong": "Số 3 – sự sinh sôi, sáng tạo. Người phụ nữ ngồi giữa cánh đồng lúa chín, dòng suối và rừng cây: năng lượng nuôi dưỡng và đủ đầy.",
+      "xuoi": {
+        "tu_khoa": "nuôi dưỡng, sung túc, sáng tạo, ấm áp, thai nghén",
+        "y_nghia": "Một giai đoạn sinh sôi: những gì bạn chăm chút đang đơm hoa kết trái. Hãy tận hưởng và nuôi dưỡng bản thân.",
+        "tinh_yeu": "Một trong những lá ấm áp nhất: tình yêu được vun đắp, gần gũi, có thể nói về chuyện gắn bó lâu dài hay có con.",
+        "gia_dinh": "Gia đình ấm êm, đủ đầy; vai trò chăm sóc được trân trọng, có thể có tin vui về con cái hay thành viên mới.",
+        "cong_viec": "Thành quả đang chín dần; hợp với công việc sáng tạo, chăm sóc, nuôi dưỡng dự án dài hơi.",
+        "hoc_tap": "Học trong môi trường thoải mái sẽ hiệu quả; khả năng sáng tạo và cảm thụ được phát huy.",
+        "tai_chinh": "Tài chính sung túc, ổn định; có thể tận hưởng nhưng vẫn nên tích lũy.",
+        "suc_khoe": "Năng lượng hồi phục tốt; hãy chăm sóc cơ thể bằng ăn uống lành mạnh, ngủ đủ và dành thời gian với thiên nhiên.",
+        "cam_xuc": "Người kia dành cho bạn sự ấm áp, trìu mến, muốn chăm sóc và che chở bạn.",
+        "loi_khuyen": "Hãy nuôi dưỡng bản thân như cách bạn chăm sóc người khác."
+      },
+      "nguoc": {
+        "tu_khoa": "bất an, chăm sóc quá mức, kiểm soát, bỏ bê bản thân, ngột ngạt",
+        "y_nghia": "Năng lượng nuôi dưỡng bị lệch: hoặc bạn ôm đồm, kiểm soát người khác, hoặc bỏ bê chính mình.",
+        "tinh_yeu": "Sự chăm sóc trở nên ngột ngạt hoặc một bên cảm thấy bị bỏ rơi; cần cân bằng cho và nhận.",
+        "gia_dinh": "Có người trong nhà chăm lo quá tay khiến người khác ngột ngạt, hoặc ngược lại cảm thấy thiếu quan tâm.",
+        "cong_viec": "Làm nhiều mà chưa thấy kết quả, sáng tạo bị bí; cần nghỉ để nạp lại năng lượng.",
+        "hoc_tap": "Dễ chán học, thiếu cảm hứng; môi trường học chưa thoải mái.",
+        "tai_chinh": "Cảnh báo chi tiêu theo cảm xúc, mua sắm để bù đắp; cân nhắc lại ngân sách.",
+        "suc_khoe": "Bạn đang bỏ bê bản thân, ăn uống thất thường hoặc kiệt sức vì lo cho người khác.",
+        "cam_xuc": "Người kia có cảm giác bất an, thiếu tự tin trong mối quan hệ hoặc thấy mình chưa được quan tâm.",
+        "loi_khuyen": "Chăm cho mình trước, rồi mới đủ sức chăm cho người."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Empress",
+            "The Emperor"
+          ],
+          "chu_de": "Đôi lứa / cộng sự",
+          "y_nghia": "Một cặp đôi cân bằng: một bên ấm áp, sáng tạo; một bên vững vàng, che chở.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "The Empress",
+            "Ace of Cups"
+          ],
+          "chu_de": "Nuôi dưỡng",
+          "y_nghia": "Tràn đầy yêu thương, sáng tạo; có thể là tin vui về con cái.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=4",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-empress-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 4,
+      "ten_tieng_anh": "The Emperor",
+      "ten_tieng_viet": "Hoàng Đế",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 4,
+      "con_so_va_bieu_tuong": "Số 4 – nền móng và cấu trúc. Vị vua ngồi trên ngai đá khắc đầu cừu, tay cầm quyền trượng: trật tự, kỷ luật và trách nhiệm.",
+      "xuoi": {
+        "tu_khoa": "ổn định, cấu trúc, kỷ luật, bảo vệ, lãnh đạo",
+        "y_nghia": "Đây là lúc dựng khung: đặt kế hoạch, quy tắc và nhận trách nhiệm để mọi thứ vững vàng.",
+        "tinh_yeu": "Tình cảm ổn định, có cam kết; người kia đáng tin, muốn bảo vệ và xây dựng lâu dài.",
+        "gia_dinh": "Gia đình có trụ cột vững vàng, nề nếp rõ ràng; một người cha hay người lớn đóng vai trò quan trọng.",
+        "cong_viec": "Lá của người lãnh đạo và quy trình: hợp để nhận vai trò quản lý, sắp xếp lại công việc, làm việc có hệ thống.",
+        "hoc_tap": "Học có kỷ luật, lịch học rõ ràng sẽ mang lại kết quả; hợp với môn cần logic và quy tắc.",
+        "tai_chinh": "Quản lý tiền chặt chẽ như điều hành một vương quốc nhỏ: ngân sách rõ ràng, chi tiêu có kế hoạch.",
+        "suc_khoe": "Nề nếp sinh hoạt đều đặn là chìa khóa; giờ giấc, vận động và ăn uống có kỷ luật giúp bạn khỏe bền.",
+        "cam_xuc": "Người kia xem bạn là chỗ dựa vững vàng, tôn trọng và muốn che chở bạn.",
+        "loi_khuyen": "Lập kế hoạch rõ ràng và giữ kỷ luật với nó."
+      },
+      "nguoc": {
+        "tu_khoa": "độc đoán, cứng nhắc, kiểm soát, thiếu kỷ luật, lạm quyền",
+        "y_nghia": "Quyền lực bị lệch: hoặc kiểm soát thái quá, áp đặt, hoặc thiếu người cầm lái khiến mọi thứ rối loạn.",
+        "tinh_yeu": "Mất cân bằng quyền lực trong tình yêu; một bên áp đặt, gia trưởng hoặc lạnh lùng.",
+        "gia_dinh": "Không khí gia đình nặng nề vì có người quá nghiêm khắc, gia trưởng hoặc thiếu người gánh vác.",
+        "cong_viec": "Cấp trên độc đoán, quy trình cứng nhắc hoặc tổ chức lỏng lẻo; bạn cảm thấy bị gò bó.",
+        "hoc_tap": "Thiếu kỷ luật, lịch học lộn xộn hoặc áp lực từ phía gia đình, thầy cô quá lớn.",
+        "tai_chinh": "Tài chính mất kiểm soát, thiếu kế hoạch; cần đặt lại nguyên tắc chi tiêu.",
+        "suc_khoe": "Sinh hoạt thất thường hoặc ép bản thân quá mức; căng thẳng do áp lực trách nhiệm.",
+        "cam_xuc": "Người kia thấy bất an, mất kiểm soát hoặc có xu hướng muốn chiếm hữu.",
+        "loi_khuyen": "Giữ kỷ luật nhưng mềm dẻo; lãnh đạo bằng sự tôn trọng."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Empress",
+            "The Emperor"
+          ],
+          "chu_de": "Đôi lứa / cộng sự",
+          "y_nghia": "Một cặp đôi cân bằng: một bên ấm áp, sáng tạo; một bên vững vàng, che chở.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=5",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-emperor-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 5,
+      "ten_tieng_anh": "The Hierophant",
+      "ten_tieng_viet": "Giáo Hoàng",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Đất",
+      "so_thu_tu": 5,
+      "con_so_va_bieu_tuong": "Số 5 – sự kết nối giữa con người và niềm tin. Vị giáo chủ ban phước cho hai môn đồ, dưới chân là đôi chìa khóa: truyền thống và tri thức được trao truyền.",
+      "xuoi": {
+        "tu_khoa": "truyền thống, chuẩn mực, thầy trò, niềm tin, tổ chức",
+        "y_nghia": "Hãy đi theo con đường đã được kiểm chứng và học hỏi từ người đi trước; giá trị chung và nghi lễ có ý nghĩa lúc này.",
+        "tinh_yeu": "Hướng tới cam kết nghiêm túc, có thể là cưới hỏi; hai người cùng chung giá trị sống.",
+        "gia_dinh": "Gia đình coi trọng nề nếp, lễ nghĩa; dịp sum họp, giỗ chạp, cưới hỏi; lời khuyên của người lớn có giá trị.",
+        "cong_viec": "Đề cao quy trình, nguyên tắc; hợp làm trong tổ chức lớn, tìm người hướng dẫn (mentor).",
+        "hoc_tap": "Rất tốt cho học tập chính quy, thi cử, theo thầy giỏi; học bài bản sẽ thành công.",
+        "tai_chinh": "Chọn cách quản lý tiền an toàn, đã được kiểm chứng; hỏi ý kiến chuyên gia hay người có kinh nghiệm.",
+        "suc_khoe": "Theo các phương pháp chăm sóc sức khỏe bài bản, nghe lời khuyên chuyên môn; sinh hoạt theo nề nếp.",
+        "cam_xuc": "Người kia tôn trọng, ngưỡng mộ bạn và nhìn mối quan hệ một cách nghiêm túc.",
+        "loi_khuyen": "Học từ người đi trước, tôn trọng giá trị chung."
+      },
+      "nguoc": {
+        "tu_khoa": "nổi loạn, phá lệ, giáo điều, khác biệt giá trị, cách làm mới",
+        "y_nghia": "Truyền thống trở thành gánh nặng hoặc bạn đang muốn phá khuôn để tìm con đường riêng.",
+        "tinh_yeu": "Khác biệt về giá trị sống, quan niệm; áp lực từ gia đình hay xã hội lên mối quan hệ.",
+        "gia_dinh": "Bất đồng thế hệ, quan niệm cũ – mới va chạm; bạn muốn sống theo cách riêng.",
+        "cong_viec": "Quy trình cũ cản trở, không hợp văn hóa tổ chức; có thể muốn đi con đường riêng.",
+        "hoc_tap": "Không hợp với cách dạy truyền thống; hợp tự học hoặc tìm phương pháp mới.",
+        "tai_chinh": "Đừng tin mù quáng vào danh nghĩa hay \"thầy\" tài chính; tự kiểm chứng.",
+        "suc_khoe": "Hãy lắng nghe cơ thể mình thay vì làm theo khuôn mẫu; tìm cách chăm sóc phù hợp riêng.",
+        "cam_xuc": "Người kia có phần nổi loạn, bối rối giữa kỳ vọng của người khác và cảm xúc thật.",
+        "loi_khuyen": "Giữ điều tốt của truyền thống, dám đổi mới điều không còn hợp."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=6",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-hierophant-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 6,
+      "ten_tieng_anh": "The Lovers",
+      "ten_tieng_viet": "Người Tình",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 6,
+      "con_so_va_bieu_tuong": "Số 6 – sự hòa hợp và lựa chọn. Hai người đứng dưới thiên thần, phía sau là cây tri thức và cây sự sống: tình yêu và quyết định từ trái tim.",
+      "xuoi": {
+        "tu_khoa": "tình yêu, hòa hợp, gắn kết, lựa chọn, giá trị",
+        "y_nghia": "Một mối gắn kết quan trọng hoặc một lựa chọn lớn cần được quyết định bằng cả trái tim và giá trị của bạn.",
+        "tinh_yeu": "Một trong những lá đẹp nhất: hòa hợp, đồng điệu, tình cảm sâu sắc và có thể tiến tới cam kết.",
+        "gia_dinh": "Gia đình gắn bó, thấu hiểu; các thành viên đồng lòng trước một quyết định chung.",
+        "cong_viec": "Hợp tác ăn ý; đứng trước lựa chọn nghề nghiệp quan trọng – hãy chọn điều phù hợp với giá trị của bạn.",
+        "hoc_tap": "Học nhóm, học cùng bạn hiệu quả; đứng trước lựa chọn ngành học – nghe theo đam mê thật sự.",
+        "tai_chinh": "Quyết định tài chính chung (vợ chồng, góp vốn) thuận lợi nếu minh bạch và đồng thuận.",
+        "suc_khoe": "Cân bằng giữa thân và tâm; tinh thần vui vẻ nhờ các mối quan hệ tốt giúp cơ thể khỏe hơn.",
+        "cam_xuc": "Người kia cảm thấy một kết nối sâu sắc, bị bạn thu hút và coi bạn là người quan trọng.",
+        "loi_khuyen": "Chọn bằng trái tim, nhưng phải trung thực với giá trị của mình."
+      },
+      "nguoc": {
+        "tu_khoa": "bất hòa, mất cân bằng, do dự, lựa chọn sai, lệch giá trị",
+        "y_nghia": "Có sự lệch nhịp giữa hai người hoặc giữa lý trí và trái tim; bạn chần chừ trước một lựa chọn.",
+        "tinh_yeu": "Rạn nứt, thiếu đồng điệu, có thể có người thứ ba hoặc sự cám dỗ; cần nói chuyện thẳng thắn.",
+        "gia_dinh": "Bất đồng trong nhà, mỗi người một ý; khó đi đến quyết định chung.",
+        "cong_viec": "Lệch pha với đồng nghiệp hoặc không còn hợp với công việc; lựa chọn đang khiến bạn băn khoăn.",
+        "hoc_tap": "Phân vân chọn ngành, học theo ý người khác hơn là ý mình; dễ mất động lực.",
+        "tai_chinh": "Bất đồng tiền bạc trong các mối quan hệ, chi tiêu vì cảm xúc.",
+        "suc_khoe": "Mất cân bằng cảm xúc ảnh hưởng tới giấc ngủ và năng lượng; cần tự chăm sóc.",
+        "cam_xuc": "Người kia đang giằng xé, mất cân bằng trong cảm xúc, chưa biết chọn thế nào.",
+        "loi_khuyen": "Nói thật với nhau trước khi quyết định."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Lovers",
+            "Two of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hai người cùng chung tình cảm và sẵn sàng cam kết, không còn mập mờ.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "The Devil",
+            "The Lovers"
+          ],
+          "chu_de": "Cảnh báo tình cảm",
+          "y_nghia": "Mặt tối của tình yêu: sức hút mạnh nhưng dễ thành ràng buộc, cần tỉnh táo về giá trị.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Death",
+            "The Lovers"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Mối quan hệ chuyển hóa sang giai đoạn mới, hoặc một lựa chọn lớn dựa trên giá trị.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Tower",
+            "The Lovers"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Một sự kiện bất ngờ làm rung chuyển mối quan hệ hay một lựa chọn quan trọng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Knight of Cups",
+            "The Lovers"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Cặp rất lãng mạn: lời tỏ tình hay lời cầu hôn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=7",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-lovers-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 7,
+      "ten_tieng_anh": "The Chariot",
+      "ten_tieng_viet": "Chiến Xa",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 7,
+      "con_so_va_bieu_tuong": "Số 7 – chiến thắng nhờ nỗ lực. Người chiến binh trên cỗ xe kéo bởi hai nhân sư đen trắng, không cần dây cương: làm chủ hai thế lực đối lập bằng ý chí.",
+      "xuoi": {
+        "tu_khoa": "quyết tâm, chiến thắng, ý chí, tự chủ, tiến lên",
+        "y_nghia": "Bạn có thể vượt qua trở ngại nếu giữ vững mục tiêu và tự chủ; đây là lá của sự bứt phá.",
+        "tinh_yeu": "Chủ động và quyết tâm trong tình cảm; vượt qua khác biệt để đến với nhau.",
+        "gia_dinh": "Bạn đứng ra giải quyết việc nhà một cách quyết đoán; gia đình có thể có chuyến đi hay chuyển chỗ ở.",
+        "cong_viec": "Thành tích và bứt phá; dự án tiến nhanh, hợp để cạnh tranh, giành vị trí.",
+        "hoc_tap": "Quyết tâm cao giúp vượt qua kỳ thi khó; giữ tập trung đến cùng sẽ thắng.",
+        "tai_chinh": "Có thể đạt mục tiêu tài chính nhờ kỷ luật và kiên định.",
+        "suc_khoe": "Năng lượng mạnh, hợp với vận động, thể thao; ý chí giúp bạn duy trì thói quen tốt.",
+        "cam_xuc": "Người kia có quyết tâm và động lực mạnh mẽ với bạn, muốn vượt qua trở ngại để ở bên bạn.",
+        "loi_khuyen": "Giữ chặt mục tiêu, đừng để cảm xúc kéo bạn hai hướng."
+      },
+      "nguoc": {
+        "tu_khoa": "mất kiểm soát, lạc hướng, hung hăng, trì trệ, phân tán",
+        "y_nghia": "Bạn bị kéo về nhiều hướng, mục tiêu phân tán hoặc nóng vội đến mức mất lái.",
+        "tinh_yeu": "Giằng co, tranh phần thắng trong tình cảm; cái tôi lớn khiến cả hai mệt mỏi.",
+        "gia_dinh": "Tranh cãi, ai cũng muốn thắng; gia đình thiếu một hướng đi chung.",
+        "cong_viec": "Dự án trì trệ, mục tiêu mơ hồ hoặc ôm quá nhiều việc cùng lúc.",
+        "hoc_tap": "Mất tập trung, kế hoạch học bị phá vỡ; áp lực khiến bạn nản.",
+        "tai_chinh": "Quyết định tài chính nóng vội; cần kiềm chế trước khi xuống tiền.",
+        "suc_khoe": "Căng thẳng, nóng nảy, cố quá sức; chú ý an toàn khi đi lại.",
+        "cam_xuc": "Người kia bối rối, thiếu phương hướng, chưa biết mình muốn gì với bạn.",
+        "loi_khuyen": "Dừng lại, xác định lại hướng đi rồi mới tăng tốc."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Strength",
+            "The Chariot"
+          ],
+          "chu_de": "Bản lĩnh",
+          "y_nghia": "Làm chủ cả bên trong lẫn bên ngoài; vượt qua thử thách.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Chariot",
+            "Six of Wands"
+          ],
+          "chu_de": "Chiến thắng",
+          "y_nghia": "Cặp chiến thắng mạnh: thành công và được công nhận.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=8",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-chariot-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 8,
+      "ten_tieng_anh": "Strength",
+      "ten_tieng_viet": "Sức Mạnh",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 8,
+      "con_so_va_bieu_tuong": "Số 8 – sức mạnh nội tâm. Người phụ nữ nhẹ nhàng khép miệng sư tử, trên đầu là biểu tượng vô cực: chế ngự bản năng bằng sự dịu dàng và kiên nhẫn.",
+      "xuoi": {
+        "tu_khoa": "nội lực, can đảm, kiên nhẫn, trắc ẩn, tự chủ",
+        "y_nghia": "Bạn mạnh mẽ hơn mình nghĩ. Sự bình tĩnh, kiên nhẫn và lòng trắc ẩn sẽ giúp bạn vượt qua khó khăn.",
+        "tinh_yeu": "Tình yêu kiên nhẫn và bao dung; sự dịu dàng giúp hai người vượt qua thử thách.",
+        "gia_dinh": "Bạn là người giữ bình tĩnh cho cả nhà; sự mềm mỏng hóa giải được căng thẳng.",
+        "cong_viec": "Có khả năng xử lý áp lực và tình huống khó; thuyết phục người khác bằng sự điềm tĩnh.",
+        "hoc_tap": "Kiên trì từng chút sẽ thắng; đừng nản trước môn khó.",
+        "tai_chinh": "Kiên định với kế hoạch tài chính, không để cảm xúc chi phối.",
+        "suc_khoe": "Sức bền và khả năng hồi phục tốt; hãy chăm sóc cơ thể bằng sự kiên nhẫn, không ép buộc.",
+        "cam_xuc": "Người kia ngưỡng mộ và tôn trọng sự mạnh mẽ, kiên cường của bạn.",
+        "loi_khuyen": "Mềm mà không yếu – hãy kiên nhẫn với chính mình."
+      },
+      "nguoc": {
+        "tu_khoa": "nghi ngờ bản thân, yếu đuối, bất an, nóng giận, kiệt sức",
+        "y_nghia": "Bạn đang mệt mỏi, thiếu tự tin hoặc bị cảm xúc lấn át; dễ nổi nóng hoặc buông xuôi.",
+        "tinh_yeu": "Cảm xúc mạnh mất kiểm soát: ghen tuông, giận dữ, sợ bị bỏ rơi.",
+        "gia_dinh": "Căng thẳng dễ bùng nổ thành cãi vã; cần học cách kiềm chế và nhường nhịn.",
+        "cong_viec": "Áp lực vượt sức chịu đựng; bạn nghi ngờ năng lực của mình.",
+        "hoc_tap": "Thiếu tự tin trước kỳ thi, dễ bỏ cuộc; cần tự động viên.",
+        "tai_chinh": "Quyết định tài chính theo cảm xúc: mua sắm giải tỏa, đầu tư liều để gỡ.",
+        "suc_khoe": "Năng lượng cạn, dễ kiệt sức; nghỉ ngơi và giảm áp lực là ưu tiên.",
+        "cam_xuc": "Người kia đang vật lộn với cảm xúc, thiếu tự tin để bày tỏ.",
+        "loi_khuyen": "Hãy dịu dàng với chính mình trước khi đòi hỏi sức mạnh."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Strength",
+            "The Chariot"
+          ],
+          "chu_de": "Bản lĩnh",
+          "y_nghia": "Làm chủ cả bên trong lẫn bên ngoài; vượt qua thử thách.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=9",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/strength-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 9,
+      "ten_tieng_anh": "The Hermit",
+      "ten_tieng_viet": "Ẩn Sĩ",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Đất",
+      "so_thu_tu": 9,
+      "con_so_va_bieu_tuong": "Số 9 – sự hoàn tất của một vòng tìm kiếm. Ông lão đứng trên đỉnh núi, tay cầm đèn có ngôi sao sáu cánh: ánh sáng trí tuệ soi đường trong cô tịch.",
+      "xuoi": {
+        "tu_khoa": "chiêm nghiệm, trí tuệ, tìm lại mình, rút lui, hướng dẫn",
+        "y_nghia": "Tạm lùi khỏi ồn ào để lắng nghe chính mình; câu trả lời đến từ sự suy ngẫm.",
+        "tinh_yeu": "Bạn cần thời gian cho riêng mình; người độc thân có thể chưa vội tìm ai.",
+        "gia_dinh": "Bạn cần không gian riêng trong nhà; một người lớn tuổi có thể cho lời khuyên sâu sắc.",
+        "cong_viec": "Đề cao tập trung và chiều sâu chuyên môn; hợp làm việc độc lập, nghiên cứu.",
+        "hoc_tap": "Rất hợp để tự học, đọc sâu, ôn tập một mình; tìm thầy giỏi để hỏi.",
+        "tai_chinh": "Tự mình xem xét tình hình tài chính một cách bình tĩnh, không theo đám đông.",
+        "suc_khoe": "Cơ thể cần nghỉ ngơi và yên tĩnh; thiền, đi bộ một mình giúp bạn hồi phục.",
+        "cam_xuc": "Người kia đang suy ngẫm sâu về cảm xúc và mối quan hệ với bạn.",
+        "loi_khuyen": "Dành thời gian một mình để thấy rõ con đường."
+      },
+      "nguoc": {
+        "tu_khoa": "cô lập, cô đơn, trốn tránh, khép kín, lạc lối",
+        "y_nghia": "Sự rút lui đã thành trốn chạy; bạn tự cô lập dù không thật sự muốn.",
+        "tinh_yeu": "Khoảng cách lớn dần; một bên khép kín khiến người kia thấy cô đơn.",
+        "gia_dinh": "Có người trong nhà thu mình, ít chia sẻ; cần chủ động kết nối.",
+        "cong_viec": "Làm việc quá biệt lập, thiếu kết nối, bỏ lỡ thông tin quan trọng.",
+        "hoc_tap": "Học một mình quá lâu dễ bế tắc; nên hỏi thầy, học nhóm.",
+        "tai_chinh": "Né tránh thực tế tài chính; cần đối diện các con số.",
+        "suc_khoe": "Cô đơn ảnh hưởng tâm trạng và giấc ngủ; hãy ra ngoài và gặp gỡ mọi người.",
+        "cam_xuc": "Người kia bối rối, thu mình, cảm thấy xa cách và chưa rõ mình muốn gì.",
+        "loi_khuyen": "Rút lui để hồi phục, không phải để trốn tránh."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Hermit",
+            "Eight of Cups"
+          ],
+          "chu_de": "Rút lui",
+          "y_nghia": "Rời xa để tìm ý nghĩa sâu xa hơn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Hermit",
+            "Four of Swords"
+          ],
+          "chu_de": "Nghỉ ngơi",
+          "y_nghia": "Nhấn mạnh việc tạm dừng, nghỉ ngơi và rút lui.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=10",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-hermit-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 10,
+      "ten_tieng_anh": "Wheel of Fortune",
+      "ten_tieng_viet": "Bánh Xe Số Phận",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 10,
+      "con_so_va_bieu_tuong": "Số 10 – một vòng mới bắt đầu. Bánh xe khắc chữ TARO giữa bầu trời, bốn sinh vật ở bốn góc: chu kỳ, vận may và luật nhân quả.",
+      "xuoi": {
+        "tu_khoa": "vận may, bước ngoặt, chu kỳ, định mệnh, nhân quả",
+        "y_nghia": "Một bước ngoặt đang đến, thường theo hướng tốt; hãy nắm lấy khi bánh xe quay về phía bạn.",
+        "tinh_yeu": "Chuyển biến bất ngờ trong tình cảm; một cuộc gặp như có duyên.",
+        "gia_dinh": "Gia đình có thay đổi lớn theo chiều hướng tốt; vận nhà đang lên.",
+        "cong_viec": "Vận may nghề nghiệp tới: cơ hội mới, thăng tiến, thay đổi bất ngờ có lợi.",
+        "hoc_tap": "Có may mắn trong thi cử, nhưng cũng là lúc gặt quả của việc học trước đó.",
+        "tai_chinh": "Dòng tiền khởi sắc, có cơ hội tài chính bất ngờ.",
+        "suc_khoe": "Sức khỏe chuyển biến tốt, năng lượng đang lên; thời điểm hợp để thay đổi thói quen.",
+        "cam_xuc": "Cảm xúc của người kia đang thay đổi, họ thấy như có duyên số giữa hai người.",
+        "loi_khuyen": "Thuận theo dòng chảy và sẵn sàng nắm cơ hội."
+      },
+      "nguoc": {
+        "tu_khoa": "vận rủi, trì trệ, lặp lại sai lầm, chống lại thay đổi, mất kiểm soát",
+        "y_nghia": "Giai đoạn kém may, mọi việc lặp lại rắc rối cũ; có bài học bạn chưa học xong.",
+        "tinh_yeu": "Tình cảm trắc trở, lặp lại kiểu quan hệ cũ; cần nhìn lại mình.",
+        "gia_dinh": "Gia đình gặp chuyện không như ý; đừng đổ lỗi, hãy cùng nhau vượt qua.",
+        "cong_viec": "Trở ngại ngoài dự tính: dự án hoãn, cơ hội vuột mất phút chót.",
+        "hoc_tap": "Kết quả chưa như mong đợi; xem lại cách học thay vì trách vận may.",
+        "tai_chinh": "Biến động bất lợi: khoản chi bất ngờ, thu nhập giảm; cần dự phòng.",
+        "suc_khoe": "Năng lượng thất thường, thói quen xấu lặp lại; cần phá vỡ vòng lặp.",
+        "cam_xuc": "Người kia cảm thấy bất ổn, không chắc chắn vì hoàn cảnh nằm ngoài tầm tay.",
+        "loi_khuyen": "Điều bạn không kiểm soát được, hãy để nó qua; điều kiểm soát được, hãy sửa."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Wheel of Fortune",
+            "Ten of Pentacles"
+          ],
+          "chu_de": "Tài sản",
+          "y_nghia": "Vận may thuận chiều giúp tài sản lâu dài và sự an ổn của gia đình được mở rộng.",
+          "nguon": "Thầy Ứng Khiêm – Top 10 kết hợp 2 lá"
+        },
+        {
+          "la": [
+            "Wheel of Fortune",
+            "The Star"
+          ],
+          "chu_de": "May mắn",
+          "y_nghia": "Vận may chuyển hướng kèm hy vọng và sự đổi mới.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=11",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-wheel-of-fortune-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 11,
+      "ten_tieng_anh": "Justice",
+      "ten_tieng_viet": "Công Lý",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 11,
+      "con_so_va_bieu_tuong": "Số 11 – sự cân bằng giữa hai nửa. Nữ thần ngồi giữa hai cột, một tay cầm kiếm, một tay cầm cán cân: sự thật, công bằng và trách nhiệm.",
+      "xuoi": {
+        "tu_khoa": "công bằng, sự thật, trách nhiệm, nhân quả, rõ ràng",
+        "y_nghia": "Sự thật sẽ được làm sáng tỏ; mọi việc trở về đúng vị trí. Bạn nhận lại điều tương xứng với việc mình làm.",
+        "tinh_yeu": "Tình yêu công bằng, thẳng thắn; quyết định về mối quan hệ cần dựa trên sự thật.",
+        "gia_dinh": "Việc nhà được giải quyết công bằng; có thể liên quan giấy tờ, thừa kế, phân chia tài sản.",
+        "cong_viec": "Được công nhận xứng đáng; thuận lợi cho hợp đồng, thủ tục pháp lý.",
+        "hoc_tap": "Kết quả phản ánh đúng công sức; thi cử công bằng, học thật sẽ được ghi nhận.",
+        "tai_chinh": "Rõ ràng, sòng phẳng trong tiền bạc; giấy tờ, hợp đồng thuận lợi.",
+        "suc_khoe": "Cơ thể phản ánh lối sống của bạn; cân bằng giữa làm việc và nghỉ ngơi sẽ giữ sức khỏe ổn định.",
+        "cam_xuc": "Người kia nhìn mối quan hệ một cách lý trí, cân nhắc kỹ cảm xúc của mình dành cho bạn.",
+        "loi_khuyen": "Trung thực và chịu trách nhiệm với lựa chọn của mình."
+      },
+      "nguoc": {
+        "tu_khoa": "bất công, thiếu trung thực, thiên vị, trốn tránh trách nhiệm, mất cân bằng",
+        "y_nghia": "Có điều gì đó đang không công bằng, hoặc ai đó trốn tránh hậu quả việc mình làm.",
+        "tinh_yeu": "Mất cân bằng cho – nhận; một bên thiếu trung thực.",
+        "gia_dinh": "Cảm giác bị đối xử không công bằng trong nhà; tranh chấp quyền lợi.",
+        "cong_viec": "Bị đánh giá thấp, đổ lỗi oan hoặc quy trình thiếu minh bạch.",
+        "hoc_tap": "Kết quả chưa phản ánh đúng năng lực, hoặc bạn đang học đối phó.",
+        "tai_chinh": "Khoản tiền không minh bạch, chia không đều, nợ không được trả; kiểm tra giấy tờ.",
+        "suc_khoe": "Lối sống mất cân bằng đang để lại hậu quả; cần điều chỉnh thói quen.",
+        "cam_xuc": "Người kia cảm thấy có sự bất công hoặc mất cân bằng trong mối quan hệ.",
+        "loi_khuyen": "Đối diện sự thật, sửa sai thay vì đổ lỗi."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Justice",
+            "Two of Swords"
+          ],
+          "chu_de": "Quyết định",
+          "y_nghia": "Một quyết định cần được đưa ra công bằng, không né tránh.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=12",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/justice-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 12,
+      "ten_tieng_anh": "The Hanged Man",
+      "ten_tieng_viet": "Người Treo",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 12,
+      "con_so_va_bieu_tuong": "Số 12 – sự đảo ngược góc nhìn. Người bị treo ngược bằng một chân, nét mặt bình thản, quanh đầu có vầng sáng: tạm dừng để thấy điều mới.",
+      "xuoi": {
+        "tu_khoa": "tạm dừng, buông bỏ, thay đổi góc nhìn, chấp nhận, hy sinh",
+        "y_nghia": "Chưa phải lúc hành động; hãy chấp nhận tạm dừng và nhìn vấn đề từ một góc khác.",
+        "tinh_yeu": "Mối quan hệ đang lơ lửng, chưa tiến chưa lùi; hãy kiên nhẫn và thay đổi cách nhìn.",
+        "gia_dinh": "Một bên trong nhà cần nhường nhịn, hy sinh một chút để giữ hòa khí.",
+        "cong_viec": "Trì hoãn, chờ đợi: dự án tạm ngưng, quyết định chưa duyệt; dùng thời gian để nhìn lại.",
+        "hoc_tap": "Đổi phương pháp học có thể giúp bạn vượt qua chỗ bế tắc.",
+        "tai_chinh": "Chưa nên quyết định tài chính lớn; chờ thêm thông tin.",
+        "suc_khoe": "Cơ thể cần nghỉ ngơi, chậm lại; giãn cơ, yoga, ngủ đủ giúp bạn hồi phục.",
+        "cam_xuc": "Người kia đang suy ngẫm, chấp nhận buông bớt kiểm soát trong cảm xúc dành cho bạn.",
+        "loi_khuyen": "Buông bớt, chờ đợi và nhìn lại từ góc khác."
+      },
+      "nguoc": {
+        "tu_khoa": "bế tắc, trì trệ, hy sinh vô ích, không chịu thay đổi, bất mãn",
+        "y_nghia": "Sự tạm dừng thành bế tắc; bạn biết cách cũ không ổn nhưng vẫn không chịu thay đổi.",
+        "tinh_yeu": "Hy sinh không được đáp lại; mối quan hệ dậm chân tại chỗ.",
+        "gia_dinh": "Ai đó trong nhà hy sinh quá nhiều mà không được ghi nhận.",
+        "cong_viec": "Dồn sức vào việc đã không còn triển vọng.",
+        "hoc_tap": "Học mãi không vào vì cách học không phù hợp.",
+        "tai_chinh": "Ôm khoản lỗ quá lâu vì tiếc, tiếp tục đổ tiền vào thứ không đáng.",
+        "suc_khoe": "Trì trệ, uể oải kéo dài; cần một thay đổi nhỏ để phá vỡ trạng thái này.",
+        "cam_xuc": "Người kia thấy bế tắc, nóng ruột, không biết làm sao để tiến tới.",
+        "loi_khuyen": "Đã đến lúc dừng chờ đợi và đưa ra quyết định."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=13",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-hanged-man-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 13,
+      "ten_tieng_anh": "Death",
+      "ten_tieng_viet": "Tử Thần",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 13,
+      "con_so_va_bieu_tuong": "Số 13 – kết thúc để chuyển hóa. Kỵ sĩ xương trắng cưỡi ngựa trắng, cầm cờ hoa hồng, phía xa mặt trời mọc giữa hai tháp: một chương khép lại, chương khác bắt đầu.",
+      "xuoi": {
+        "tu_khoa": "kết thúc, chuyển hóa, tái sinh, buông bỏ, khởi đầu mới",
+        "y_nghia": "Một giai đoạn đang khép lại để mở đường cho điều mới. Lá này hầu như không nói về cái chết thể xác mà về sự thay đổi sâu sắc.",
+        "tinh_yeu": "Một giai đoạn tình cảm kết thúc: có thể là chia tay, hoặc mối quan hệ chuyển sang hình thức mới trưởng thành hơn.",
+        "gia_dinh": "Gia đình bước vào giai đoạn mới: con cái ra ở riêng, thay đổi nơi ở, khép lại một chuyện cũ.",
+        "cong_viec": "Thay đổi lớn: kết thúc dự án, nghỉ việc, chuyển ngành hay tái cấu trúc.",
+        "hoc_tap": "Kết thúc một cấp học hoặc từ bỏ cách học cũ để bắt đầu hướng mới.",
+        "tai_chinh": "Cách quản lý tiền cũ cần thay đổi; khép lại một khoản đầu tư hay thói quen tiêu xài.",
+        "suc_khoe": "Thời điểm bỏ một thói quen xấu và bắt đầu lối sống mới; năng lượng chuyển hóa tích cực.",
+        "cam_xuc": "Người kia cảm thấy mối quan hệ đang chuyển mình, khép lại điều cũ để đổi mới.",
+        "loi_khuyen": "Buông điều đã hết để nhận điều mới."
+      },
+      "nguoc": {
+        "tu_khoa": "níu kéo, sợ thay đổi, trì trệ, không chịu buông, mắc kẹt quá khứ",
+        "y_nghia": "Bạn đang níu kéo điều đã kết thúc, chống lại thay đổi dù trong lòng đã biết.",
+        "tinh_yeu": "Níu kéo một mối quan hệ đã hết, chưa buông được người cũ.",
+        "gia_dinh": "Gia đình khó chấp nhận thay đổi; chuyện cũ chưa được giải quyết dứt điểm.",
+        "cong_viec": "Bám vào công việc, vai trò hay dự án đã hết thời.",
+        "hoc_tap": "Ngại thay đổi cách học dù kết quả không tốt.",
+        "tai_chinh": "Giữ thói quen tài chính cũ dù biết không hiệu quả.",
+        "suc_khoe": "Khó bỏ thói quen xấu; trì trệ làm năng lượng đi xuống.",
+        "cam_xuc": "Người kia đang chống lại sự thay đổi, còn vướng víu với quá khứ.",
+        "loi_khuyen": "Chấp nhận kết thúc thì mới có khởi đầu."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Death",
+            "The Tower"
+          ],
+          "chu_de": "Biến chuyển",
+          "y_nghia": "Hai lá đáng sợ nhất đi cùng nhau nhưng thông điệp chung là chuyển hóa: một khuôn mẫu cũ kết thúc đột ngột.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Death",
+            "Ten of Swords"
+          ],
+          "chu_de": "Kết thúc",
+          "y_nghia": "Cả hai đều nói về kết thúc: một điều đã thật sự khép lại.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Death",
+            "The Lovers"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Mối quan hệ chuyển hóa sang giai đoạn mới, hoặc một lựa chọn lớn dựa trên giá trị.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=14",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/death-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 14,
+      "ten_tieng_anh": "Temperance",
+      "ten_tieng_viet": "Tiết Chế",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 14,
+      "con_so_va_bieu_tuong": "Số 14 – sự hòa trộn và điều độ. Thiên thần một chân trên đất, một chân dưới nước, rót nước qua lại giữa hai chiếc cốc: cân bằng và kiên nhẫn.",
+      "xuoi": {
+        "tu_khoa": "cân bằng, điều độ, hài hòa, kiên nhẫn, phối hợp",
+        "y_nghia": "Mọi việc đang tiến triển nhờ sự cân bằng và kiên nhẫn; tìm \"liều lượng\" vừa đủ cho từng việc.",
+        "tinh_yeu": "Tình cảm hòa hợp, êm ả; hai người biết dung hòa khác biệt.",
+        "gia_dinh": "Không khí gia đình êm ấm; bạn là người hòa giải, kết nối các thành viên.",
+        "cong_viec": "Phối hợp tốt, cân bằng công việc; tiến độ đều đặn.",
+        "hoc_tap": "Học đều đặn, xen kẽ nghỉ ngơi sẽ hiệu quả hơn học dồn.",
+        "tai_chinh": "Quản lý tài chính cân đối thu chi; tránh cực đoan.",
+        "suc_khoe": "Lối sống điều độ: ăn uống cân bằng, ngủ đủ, vận động vừa sức; năng lượng hồi phục.",
+        "cam_xuc": "Người kia cảm thấy hài hòa, bình yên khi ở bên bạn.",
+        "loi_khuyen": "Không quá đà, không thiếu hụt – tìm điểm cân bằng."
+      },
+      "nguoc": {
+        "tu_khoa": "mất cân bằng, thái quá, thiếu kiên nhẫn, xung đột, cực đoan",
+        "y_nghia": "Sự cân bằng bị phá vỡ: làm quá sức rồi buông thả, lúc thừa lúc thiếu.",
+        "tinh_yeu": "Mối quan hệ mất cân bằng, một bên cho quá nhiều.",
+        "gia_dinh": "Xung đột vì khác biệt chưa được dung hòa; cần người đứng giữa.",
+        "cong_viec": "Quá tải, thiếu phối hợp; dễ kiệt sức.",
+        "hoc_tap": "Học dồn, thức khuya trước kỳ thi; thiếu kiên nhẫn.",
+        "tai_chinh": "Chi tiêu thiếu kiểm soát, lúc thừa lúc thiếu.",
+        "suc_khoe": "Ăn uống, sinh hoạt thất thường, thái quá; cần trở lại nhịp sống điều độ.",
+        "cam_xuc": "Người kia thấy mất cân bằng, bất hòa trong cảm xúc của mình.",
+        "loi_khuyen": "Chậm lại và điều chỉnh liều lượng cuộc sống."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Temperance",
+            "Two of Cups"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Hòa hợp và đồng hành; mối quan hệ cân bằng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=15",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/temperance-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 15,
+      "ten_tieng_anh": "The Devil",
+      "ten_tieng_viet": "Ác Quỷ",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Đất",
+      "so_thu_tu": 15,
+      "con_so_va_bieu_tuong": "Số 15 – sự trói buộc của vật chất. Quỷ dữ ngồi trên bệ, hai người bị xích lỏng ở cổ: họ hoàn toàn có thể tự tháo xích nếu muốn.",
+      "xuoi": {
+        "tu_khoa": "trói buộc, cám dỗ, nghiện, ham muốn, thói quen xấu",
+        "y_nghia": "Bạn có thể đang bị ràng buộc bởi cám dỗ, thói quen hay nỗi sợ; xiềng xích thường lỏng hơn bạn nghĩ.",
+        "tinh_yeu": "Đam mê mãnh liệt, sức hút thể xác mạnh, nhưng cảnh báo sự ràng buộc không lành mạnh, ghen tuông, chiếm hữu.",
+        "gia_dinh": "Gia đình có những ràng buộc nặng nề: nợ nần, kiểm soát, hay một thói quen xấu của ai đó ảnh hưởng cả nhà.",
+        "cong_viec": "Mắc kẹt trong công việc chỉ vì tiền hay vì sợ mất ổn định.",
+        "hoc_tap": "Bị xao nhãng bởi game, mạng xã hội; cám dỗ khiến bạn lơ là việc học.",
+        "tai_chinh": "Cảnh báo cám dỗ tài chính: mua sắm bốc đồng, trả góp tràn lan, vay nóng, cờ bạc.",
+        "suc_khoe": "Cảnh báo thói quen có hại (thức khuya, chất kích thích, ăn uống quá độ); cần nhận ra và tiết chế.",
+        "cam_xuc": "Người kia bị bạn cuốn hút mãnh liệt, nhưng cảm xúc có phần chiếm hữu, khó kiểm soát.",
+        "loi_khuyen": "Nhận ra điều đang trói buộc bạn – bước đầu để tự do."
+      },
+      "nguoc": {
+        "tu_khoa": "giải thoát, phá xiềng, lấy lại quyền kiểm soát, cai bỏ, tỉnh ngộ",
+        "y_nghia": "Tin vui: sợi xích đang lỏng dần. Bạn đang thoát khỏi thói quen xấu hay mối quan hệ độc hại.",
+        "tinh_yeu": "Thoát khỏi một mối quan hệ độc hại hoặc kiểu yêu không lành mạnh.",
+        "gia_dinh": "Gia đình dần thoát khỏi áp lực, nợ nần hay sự kiểm soát; không khí nhẹ nhõm hơn.",
+        "cong_viec": "Dần thoát khỏi công việc hay môi trường gò bó.",
+        "hoc_tap": "Bạn đang lấy lại kỷ luật, bỏ dần thói xao nhãng.",
+        "tai_chinh": "Lấy lại quyền kiểm soát tài chính, trả dần nợ.",
+        "suc_khoe": "Thời điểm tốt để bỏ thói quen xấu; năng lượng phục hồi khi bạn tự giải phóng.",
+        "cam_xuc": "Người kia đang thoát khỏi những ràng buộc cũ, cảm xúc dành cho bạn trở nên rõ ràng hơn.",
+        "loi_khuyen": "Tiếp tục bước ra khỏi điều đã giam giữ bạn."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Devil",
+            "The Lovers"
+          ],
+          "chu_de": "Cảnh báo tình cảm",
+          "y_nghia": "Mặt tối của tình yêu: sức hút mạnh nhưng dễ thành ràng buộc, cần tỉnh táo về giá trị.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=16",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-devil-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 16,
+      "ten_tieng_anh": "The Tower",
+      "ten_tieng_viet": "Tòa Tháp",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 16,
+      "con_so_va_bieu_tuong": "Số 16 – sự sụp đổ để làm lại. Tia sét đánh vào đỉnh tháp, vương miện rơi, người rơi xuống: những gì xây trên nền móng sai sẽ đổ.",
+      "xuoi": {
+        "tu_khoa": "biến động đột ngột, sụp đổ, chấn động, sự thật phơi bày, giải phóng",
+        "y_nghia": "Thay đổi đột ngột phá vỡ những gì không còn vững; đau nhưng mở đường cho sự thật và làm lại.",
+        "tinh_yeu": "Cú sốc trong tình cảm: cãi vã lớn, bí mật bị lộ hoặc tan vỡ đột ngột.",
+        "gia_dinh": "Biến cố bất ngờ trong gia đình; cần bình tĩnh và đoàn kết để vượt qua.",
+        "cong_viec": "Biến động lớn: tái cấu trúc, cắt giảm, dự án đổ bể.",
+        "hoc_tap": "Kết quả bất ngờ hoặc thay đổi đột ngột trong kế hoạch học; đừng hoảng, hãy làm lại từ nền.",
+        "tai_chinh": "Cú sốc tài chính: mất khoản lớn, chi phí phát sinh đột ngột; cần quỹ dự phòng.",
+        "suc_khoe": "Căng thẳng bùng phát hoặc cơ thể \"đình công\" vì bị ép quá lâu; dừng lại và nghỉ ngơi thật sự.",
+        "cam_xuc": "Người kia đang trải qua một cơn bão cảm xúc, bị choáng ngợp bởi những gì xảy ra.",
+        "loi_khuyen": "Để cái cũ sụp đổ, rồi xây lại trên nền móng thật."
+      },
+      "nguoc": {
+        "tu_khoa": "né tránh biến cố, sợ thay đổi, vết nứt bị che giấu, thoát hiểm, hồi phục sau sụp đổ",
+        "y_nghia": "Những vết nứt đã có từ lâu nhưng bị che đi; bạn có thể đang trì hoãn một thay đổi không tránh được.",
+        "tinh_yeu": "Mối quan hệ có vết nứt mà cả hai cố làm ngơ.",
+        "gia_dinh": "Mâu thuẫn âm ỉ trong nhà chưa được nói ra; nên giải quyết trước khi bùng nổ.",
+        "cong_viec": "Vấn đề bị giấu kín có thể bùng nổ bất cứ lúc nào.",
+        "hoc_tap": "Lỗ hổng kiến thức bị bỏ qua; hãy vá trước kỳ thi.",
+        "tai_chinh": "Né tránh một vấn đề tài chính nghiêm trọng, hoặc vừa thoát một tổn thất lớn.",
+        "suc_khoe": "Bạn đang gồng mình chịu đựng; hãy giải tỏa căng thẳng trước khi quá tải.",
+        "cam_xuc": "Người kia vừa qua biến động và đang dần tìm lại sự rõ ràng.",
+        "loi_khuyen": "Đối diện vết nứt sớm để tránh sụp đổ lớn."
+      },
+      "co_khong": {
+        "xuoi": "Không",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Death",
+            "The Tower"
+          ],
+          "chu_de": "Biến chuyển",
+          "y_nghia": "Hai lá đáng sợ nhất đi cùng nhau nhưng thông điệp chung là chuyển hóa: một khuôn mẫu cũ kết thúc đột ngột.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Tower",
+            "The Star"
+          ],
+          "chu_de": "Chữa lành",
+          "y_nghia": "Câu chuyện kinh điển: sụp đổ rồi chữa lành; sau biến động là hướng đi rõ ràng hơn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Tower",
+            "The Lovers"
+          ],
+          "chu_de": "Tình yêu",
+          "y_nghia": "Một sự kiện bất ngờ làm rung chuyển mối quan hệ hay một lựa chọn quan trọng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=17",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-tower-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 17,
+      "ten_tieng_anh": "The Star",
+      "ten_tieng_viet": "Ngôi Sao",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Khí",
+      "so_thu_tu": 17,
+      "con_so_va_bieu_tuong": "Số 17 – hy vọng sau giông bão. Người phụ nữ rót nước xuống hồ và đất, trên trời một ngôi sao lớn và bảy ngôi sao nhỏ: chữa lành và niềm tin.",
+      "xuoi": {
+        "tu_khoa": "hy vọng, chữa lành, cảm hứng, bình yên, niềm tin",
+        "y_nghia": "Sau khó khăn, hy vọng trở lại; đây là giai đoạn chữa lành và tin vào tương lai.",
+        "tinh_yeu": "Tình cảm được chữa lành, hy vọng mới; một mối quan hệ chân thành, nhẹ nhàng.",
+        "gia_dinh": "Gia đình bình yên trở lại sau giai đoạn khó khăn; mọi người nâng đỡ nhau.",
+        "cong_viec": "Cảm hứng trở lại, mục tiêu rõ ràng; hợp với công việc sáng tạo, truyền cảm hứng.",
+        "hoc_tap": "Có cảm hứng học và niềm tin vào bản thân; mục tiêu học tập sáng rõ.",
+        "tai_chinh": "Tài chính hồi phục dần, có hy vọng sau giai đoạn eo hẹp.",
+        "suc_khoe": "Giai đoạn hồi phục, năng lượng được chữa lành; nghỉ ngơi, uống đủ nước, ở gần thiên nhiên.",
+        "cam_xuc": "Người kia cảm thấy hy vọng và cảm hứng khi nghĩ về bạn.",
+        "loi_khuyen": "Giữ niềm tin – điều tốt đẹp đang đến."
+      },
+      "nguoc": {
+        "tu_khoa": "tuyệt vọng, mất niềm tin, chán nản, mất phương hướng, bi quan",
+        "y_nghia": "Ánh sao mờ đi trong mắt bạn; bạn mất niềm tin và không thấy lý do để cố gắng.",
+        "tinh_yeu": "Thất vọng về tình yêu, khó tin vào ai đó lần nữa.",
+        "gia_dinh": "Không khí trong nhà thiếu hy vọng; mọi người mệt mỏi, cần động viên nhau.",
+        "cong_viec": "Mất động lực, chán nản, nghi ngờ con đường đã chọn.",
+        "hoc_tap": "Chán học, mất niềm tin vào khả năng của mình.",
+        "tai_chinh": "Lo lắng, bi quan về tiền bạc.",
+        "suc_khoe": "Năng lượng tinh thần xuống thấp; hãy tìm người để chia sẻ và chăm sóc cảm xúc.",
+        "cam_xuc": "Người kia cảm thấy vỡ mộng, thất vọng trong mối quan hệ.",
+        "loi_khuyen": "Tìm lại một điều nhỏ để tin vào."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Tower",
+            "The Star"
+          ],
+          "chu_de": "Chữa lành",
+          "y_nghia": "Câu chuyện kinh điển: sụp đổ rồi chữa lành; sau biến động là hướng đi rõ ràng hơn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Wheel of Fortune",
+            "The Star"
+          ],
+          "chu_de": "May mắn",
+          "y_nghia": "Vận may chuyển hướng kèm hy vọng và sự đổi mới.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Star",
+            "Ace of Cups"
+          ],
+          "chu_de": "Chữa lành",
+          "y_nghia": "Chữa lành sâu sắc và đầy hy vọng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=18",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-star-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 18,
+      "ten_tieng_anh": "The Moon",
+      "ten_tieng_viet": "Mặt Trăng",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Nước",
+      "so_thu_tu": 18,
+      "con_so_va_bieu_tuong": "Số 18 – vùng tối của tiềm thức. Mặt trăng chiếu xuống con đường giữa hai tháp, chó và sói tru, tôm hùm bò lên từ nước: ảo ảnh, nỗi sợ và trực giác.",
+      "xuoi": {
+        "tu_khoa": "mơ hồ, ảo ảnh, lo âu, trực giác, điều chưa rõ",
+        "y_nghia": "Mọi thứ chưa rõ ràng; nỗi sợ và tưởng tượng có thể làm bạn nhìn sai. Hãy đi chậm và tin trực giác.",
+        "tinh_yeu": "Mơ hồ, hiểu lầm trong tình cảm; có điều chưa được nói rõ.",
+        "gia_dinh": "Hiểu lầm, lo âu trong nhà; tránh đoán ý, hãy hỏi thẳng.",
+        "cong_viec": "Nhiều điều chưa rõ: thông tin bị che, động cơ người khác khó đoán.",
+        "hoc_tap": "Dễ mông lung, học không vào; cần làm rõ mục tiêu và kiến thức nền.",
+        "tai_chinh": "Cảnh báo rủi ro khó thấy: lừa đảo, thông tin sai lệch, đầu tư mập mờ.",
+        "suc_khoe": "Lo âu, giấc ngủ chập chờn, mộng mị; chăm sóc sức khỏe tinh thần và giấc ngủ.",
+        "cam_xuc": "Người kia bối rối, bị bạn thu hút nhưng chưa rõ cảm xúc của chính mình.",
+        "loi_khuyen": "Đừng quyết định khi đang sợ hãi; chờ sương tan."
+      },
+      "nguoc": {
+        "tu_khoa": "sương tan, sự thật lộ ra, vượt qua nỗi sợ, giải tỏa, rõ ràng dần",
+        "y_nghia": "Màn sương bắt đầu tan; hiểu lầm được làm rõ và bạn nhìn mọi thứ đúng bản chất.",
+        "tinh_yeu": "Bí mật hay hiểu lầm được làm sáng tỏ.",
+        "gia_dinh": "Hiểu lầm trong gia đình dần được hóa giải.",
+        "cong_viec": "Những điều mơ hồ trong công việc đang rõ ràng dần.",
+        "hoc_tap": "Bạn bắt đầu hiểu ra phần kiến thức khó; tự tin hơn.",
+        "tai_chinh": "Nhìn rõ tình hình tài chính thật, phát hiện điều bất thường kịp lúc.",
+        "suc_khoe": "Lo âu giảm dần, giấc ngủ cải thiện.",
+        "cam_xuc": "Người kia vẫn còn mơ hồ, đang vật lộn để hiểu cảm xúc của mình.",
+        "loi_khuyen": "Tiếp tục làm rõ, đừng để nỗi sợ cũ quay lại."
+      },
+      "co_khong": {
+        "xuoi": "Tùy điều kiện",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Moon",
+            "Seven of Swords"
+          ],
+          "chu_de": "Cảnh báo",
+          "y_nghia": "Có thông tin bị che giấu; cần kiểm chứng trước khi tin.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The High Priestess",
+            "The Moon"
+          ],
+          "chu_de": "Trực giác",
+          "y_nghia": "Trực giác và những điều chưa biết được khuếch đại; đi chậm, tin linh cảm.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Nine of Swords",
+            "The Moon"
+          ],
+          "chu_de": "Tinh thần",
+          "y_nghia": "Lo âu, đầu óc bất an; cần chăm sóc giấc ngủ và tinh thần.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=19",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-moon-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 19,
+      "ten_tieng_anh": "The Sun",
+      "ten_tieng_viet": "Mặt Trời",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 19,
+      "con_so_va_bieu_tuong": "Số 19 – sức sống rực rỡ. Đứa trẻ cưỡi ngựa trắng dưới mặt trời lớn, phía sau là hàng hướng dương: niềm vui, sự rõ ràng và thành công.",
+      "xuoi": {
+        "tu_khoa": "niềm vui, thành công, sức sống, lạc quan, rõ ràng",
+        "y_nghia": "Ánh sáng trở lại: niềm vui, thành công và mọi thứ sáng tỏ.",
+        "tinh_yeu": "Dấu hiệu tuyệt vời: hạnh phúc, cởi mở, có thể có tin vui về cưới hỏi hay con cái.",
+        "gia_dinh": "Gia đình vui vẻ, hạnh phúc, có tin vui; con trẻ mang lại niềm vui.",
+        "cong_viec": "Thành công và được công nhận; năng lượng tích cực lan tỏa.",
+        "hoc_tap": "Kết quả học tập tốt, thi đỗ, tự tin thể hiện.",
+        "tai_chinh": "Tài chính dồi dào và ổn định.",
+        "suc_khoe": "Năng lượng tràn đầy, sức sống mạnh; ra nắng, vận động ngoài trời giúp bạn khỏe hơn.",
+        "cam_xuc": "Người kia thấy bạn là nguồn vui, ấm áp và hạnh phúc khi bên bạn.",
+        "loi_khuyen": "Hãy tỏa sáng và chia sẻ niềm vui."
+      },
+      "nguoc": {
+        "tu_khoa": "buồn bã, chậm trễ, bi quan, thiếu nhiệt, niềm vui bị che khuất",
+        "y_nghia": "Ánh nắng bị mây che; mọi việc chậm hơn mong đợi nhưng vẫn có ánh sáng phía sau.",
+        "tinh_yeu": "Mối quan hệ thiếu ấm áp, hứng khởi.",
+        "gia_dinh": "Niềm vui trong nhà bị lu mờ bởi lo toan; cần dành thời gian vui vẻ bên nhau.",
+        "cong_viec": "Chậm trễ, kết quả không như kỳ vọng hoặc mất động lực.",
+        "hoc_tap": "Kết quả chưa như mong muốn; tự tin quá mức hoặc thiếu tự tin.",
+        "tai_chinh": "Chi tiêu để giữ hình ảnh, so sánh với người khác.",
+        "suc_khoe": "Năng lượng giảm, dễ uể oải; cần ánh nắng, vận động và nghỉ ngơi.",
+        "cam_xuc": "Người kia có phần thất vọng hoặc bối rối về cảm xúc dành cho bạn.",
+        "loi_khuyen": "Tìm lại niềm vui đơn giản mỗi ngày."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Sun",
+            "The World"
+          ],
+          "chu_de": "Thành công",
+          "y_nghia": "Một trong những cặp tích cực nhất: thành công trọn vẹn, niềm vui rõ ràng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "Ten of Swords",
+            "The Sun"
+          ],
+          "chu_de": "Hồi phục",
+          "y_nghia": "Sự an ủi sau khoảnh khắc tối tăm nhất: mọi thứ sẽ ổn.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=20",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-sun-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 20,
+      "ten_tieng_anh": "Judgement",
+      "ten_tieng_viet": "Phán Xét",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Lửa",
+      "so_thu_tu": 20,
+      "con_so_va_bieu_tuong": "Số 20 – tiếng gọi thức tỉnh. Thiên thần thổi kèn, những người đứng dậy từ quan tài giơ tay đón ánh sáng: tái sinh và đánh giá lại.",
+      "xuoi": {
+        "tu_khoa": "thức tỉnh, đánh giá lại, tái sinh, tha thứ, tiếng gọi",
+        "y_nghia": "Thời điểm nhìn lại trung thực và đứng dậy cho một khởi đầu mới; bạn nghe thấy tiếng gọi của mình.",
+        "tinh_yeu": "Đánh giá lại mối quan hệ một cách trung thực; có thể là sự quay lại hoặc tha thứ.",
+        "gia_dinh": "Hòa giải, tha thứ trong gia đình; đoàn tụ sau xa cách.",
+        "cong_viec": "Bước chuyển lớn: tìm ra sứ mệnh, nhận lời mời quan trọng, được đánh giá lại xứng đáng.",
+        "hoc_tap": "Kết quả thi cử được công bố, tổng kết; hợp để chọn hướng đi mới.",
+        "tai_chinh": "Tổng kết và đánh giá lại tài chính trung thực.",
+        "suc_khoe": "Thức tỉnh về sức khỏe: thời điểm khám tổng quát, thay đổi lối sống.",
+        "cam_xuc": "Người kia đang nhìn lại quá khứ với bạn, cân nhắc kỹ cảm xúc và ý định.",
+        "loi_khuyen": "Nghe tiếng gọi bên trong và đứng dậy."
+      },
+      "nguoc": {
+        "tu_khoa": "tự nghi ngờ, chần chừ, tự trách, bỏ qua bài học, mắc kẹt quá khứ",
+        "y_nghia": "Bạn bịt tai trước tiếng gọi; nghi ngờ, sợ sai và tự trách khiến bạn không dám bước tiếp.",
+        "tinh_yeu": "Mắc kẹt trong quá khứ hoặc oán trách.",
+        "gia_dinh": "Khó tha thứ, chuyện cũ bị nhắc lại; cần buông bỏ để hòa giải.",
+        "cong_viec": "Lưỡng lự trước cơ hội, bị thất bại cũ chi phối.",
+        "hoc_tap": "Tự trách vì kết quả cũ, ngại thi lại; hãy học từ sai lầm.",
+        "tai_chinh": "Lặp lại sai lầm tài chính cũ vì chưa nhìn lại.",
+        "suc_khoe": "Phớt lờ lời nhắc của cơ thể; đừng trì hoãn việc chăm sóc bản thân.",
+        "cam_xuc": "Người kia bối rối, tự nghi ngờ về cảm xúc của mình.",
+        "loi_khuyen": "Tha thứ cho mình và bước tiếp."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "Judgement",
+            "Six of Cups"
+          ],
+          "chu_de": "Quá khứ",
+          "y_nghia": "Người hoặc chuyện cũ quay trở lại.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=21",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/judgement-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    },
+    {
+      "id": 21,
+      "ten_tieng_anh": "The World",
+      "ten_tieng_viet": "Thế Giới",
+      "nhom_bai": "Ẩn Chính (Major Arcana)",
+      "nguyen_to": "Đất",
+      "so_thu_tu": 21,
+      "con_so_va_bieu_tuong": "Số 21 – sự trọn vẹn. Người vũ công trong vòng nguyệt quế, bốn sinh vật ở bốn góc: hoàn thành một hành trình và hòa hợp với thế giới.",
+      "xuoi": {
+        "tu_khoa": "hoàn thành, viên mãn, thành tựu, trọn vẹn, du lịch",
+        "y_nghia": "Một chu kỳ khép lại trọn vẹn; bạn đạt điều mình hướng tới và sẵn sàng cho hành trình mới.",
+        "tinh_yeu": "Viên mãn và trọn vẹn; mối quan hệ đạt đến sự gắn kết lâu dài.",
+        "gia_dinh": "Gia đình trọn vẹn, hạnh phúc; có thể có chuyến đi xa hay sự đoàn tụ.",
+        "cong_viec": "Hoàn thành và thành công lớn; có thể có cơ hội làm việc ở nơi xa.",
+        "hoc_tap": "Tốt nghiệp, hoàn thành khóa học, đạt mục tiêu; có thể có cơ hội du học.",
+        "tai_chinh": "Đạt mục tiêu tài chính: trả xong nợ, tích lũy đủ cho kế hoạch lớn.",
+        "suc_khoe": "Cân bằng thân – tâm, cảm giác trọn vẹn; duy trì lối sống tốt hiện tại.",
+        "cam_xuc": "Người kia coi bạn là một phần quan trọng trong hành trình của họ, cảm thấy trọn vẹn.",
+        "loi_khuyen": "Ăn mừng thành quả rồi mở ra chương mới."
+      },
+      "nguoc": {
+        "tu_khoa": "dang dở, trì hoãn, thiếu kết thúc, gần đạt mà chưa đạt, bế tắc",
+        "y_nghia": "Mọi thứ cứ gần xong mãi mà không xong; cần một bước cuối để khép lại.",
+        "tinh_yeu": "Mối quan hệ lửng lơ, chưa tiến tới cũng chưa kết thúc.",
+        "gia_dinh": "Việc nhà còn dang dở; một chuyện cũ chưa được khép lại.",
+        "cong_viec": "Dự án bị trì hoãn ở giai đoạn cuối, mục tiêu gần đạt mà không đạt.",
+        "hoc_tap": "Còn thiếu một chút để hoàn thành; đừng bỏ cuộc ở chặng cuối.",
+        "tai_chinh": "Việc tài chính còn treo: nợ chưa tất toán, thủ tục chưa xong.",
+        "suc_khoe": "Thiếu kiên trì đến cùng với thói quen tốt; hãy hoàn tất lộ trình đã bắt đầu.",
+        "cam_xuc": "Người kia cảm thấy chưa trọn vẹn, có khoảng cách nào đó với bạn.",
+        "loi_khuyen": "Hoàn tất bước cuối cùng trước khi mở chương mới."
+      },
+      "co_khong": {
+        "xuoi": "Có",
+        "nguoc": "Thường là \"chưa phải lúc\" – trì hoãn hoặc cần chuẩn bị thêm, hiếm khi là \"không\" tuyệt đối",
+        "ghi_chu": "Theo bảng Có/Không 78 lá của Thầy Ứng Khiêm (thayungkhiem.vn)"
+      },
+      "ket_hop_voi_la_khac": [
+        {
+          "la": [
+            "The Sun",
+            "The World"
+          ],
+          "chu_de": "Thành công",
+          "y_nghia": "Một trong những cặp tích cực nhất: thành công trọn vẹn, niềm vui rõ ràng.",
+          "nguon": "themystica.com – Tarot card combinations"
+        },
+        {
+          "la": [
+            "The Fool",
+            "The World"
+          ],
+          "chu_de": "Chu kỳ",
+          "y_nghia": "Điểm đầu và điểm cuối của hành trình: kết thúc một vòng, bắt đầu vòng mới.",
+          "nguon": "themystica.com – Tarot card combinations"
+        }
+      ],
+      "nguon_tham_khao": [
+        {
+          "ten": "Thiên Tuệ – Giải mã ý nghĩa 78 lá bài Tarot",
+          "url": "https://thientue.vn/giai-ma-y-nghia-78-la-bai-tarot-chinh-xac-nhat.html?la=22",
+          "dung_cho": "từ khóa, nghĩa xuôi/ngược, tình yêu, công việc, tiền bạc, nguyên tố"
+        },
+        {
+          "ten": "Labyrinthos – Tarot Card Meanings",
+          "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list/the-world-meaning-major-arcana-tarot-card-meanings",
+          "dung_cho": "đối chiếu tình yêu, sự nghiệp, tài chính; mục cảm xúc (\"as feelings\")"
+        },
+        {
+          "ten": "Thầy Ứng Khiêm – Yes or No Tarot 78 lá",
+          "url": "https://thayungkhiem.vn/en/bai-viet/yes-or-no-tarot-78-cards-complete-table-and-top-combinations",
+          "dung_cho": "Có/Không, kết hợp 2 lá"
+        },
+        {
+          "ten": "Sao Ơi (fomumu.com) – Ý nghĩa 78 lá bản rút gọn",
+          "url": "https://fomumu.com/tarot/y-nghia/",
+          "dung_cho": "đối chiếu nghĩa xuôi/ngược (đã đối chiếu: khớp)"
+        },
+        {
+          "ten": "Hiểu Bản Thân (hieuban.com) – Danh sách lá bài",
+          "url": "https://hieuban.com/tarot/la-bai",
+          "dung_cho": "đối chiếu từ khóa xuôi/ngược"
+        }
+      ],
+      "ghi_chu_du_lieu": "Mọi câu chữ được viết lại bằng tiếng Việt, không chép nguyên văn. Các mục gia_dinh, hoc_tap, suc_khoe, loi_khuyen không có sẵn theo từng lá ở các nguồn đọc được: đây là phần SUY LUẬN từ nghĩa gốc của lá (từ khóa, nghĩa xuôi/ngược, tình yêu). Mục sức khỏe chỉ nói về năng lượng, thói quen, tinh thần – không chẩn đoán bệnh."
+    }
+  ]
+}
